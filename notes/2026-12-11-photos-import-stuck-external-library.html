@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060e">
+<title>照片 App 卡在「正在准备从 iPhone 导入」：图库在哪儿决定了它转不转得动 — Dola</title>
+<meta name="description" content="从 iPhone 导入照片时 Mac 上的照片 App 一直停在「正在准备导入」。真正的原因不在数据线，而在图库本身：它指向一块外置硬盘，而那块盘上还有一个同名库。">
+<link rel="canonical" href="https://dola.cn/notes/2026-12-11-photos-import-stuck-external-library.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dola.cn/notes/2026-12-11-photos-import-stuck-external-library.html">
+<meta property="og:title" content="照片 App 卡在「正在准备从 iPhone 导入」：图库在哪儿决定了它转不转得动">
+<meta property="og:description" content="导入卡住不一定是线的问题。查清照片 App 实际打开的是哪个图库，才知道它是在慢慢干活还是真的停住了。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="glow glow--b" aria-hidden="true"></div>
+
+<header class="site-header wrap">
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity=".28"/>
+      <circle cx="16" cy="16" r="8.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 14" transform="rotate(-70 16 16)"/>
+      <circle cx="16" cy="16" r="3.1" fill="currentColor"/>
+    </svg>
+    <span>Dola</span>
+  </a>
+  <nav class="nav" aria-label="站点导航">
+    <a href="../works.html">作品</a>
+    <a href="../notes.html" aria-current="page">笔记</a>
+    <a href="../github-trends.html">趋势</a>
+    <a href="../about.html">关于</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="kicker" data-reveal>2026-12-11 · 技术笔记 · 系统维护</p>
+    <h1 data-reveal style="--d:.06s">照片 App 卡在「正在准备从 iPhone 导入」<br>图库在哪儿决定了它转不转得动</h1>
+    <p class="lede" data-reveal style="--d:.14s">
+      插上手机，照片 App 认出设备了，却在「正在准备导入」上停住不动。
+      常识给出的答案（换线、换口、点信任）全试过也没用。
+      真正的原因不在连接，在图库——它指向一块外置硬盘，而那块盘上偏偏还躺着另一个同名图库。
+    </p>
+  </div>
+
+  <div class="prose">
+    <p data-reveal style="--d:.20s">
+      这台机器上同时接了两块外置硬盘，一块 1TB、一块 3TB。
+      照片 App 一直开着，图库设置里指着一个名字叫「2026」的库。
+      导入界面卡住之后，最自然的一轮排查是硬件：换数据线、换 USB 口、重新解锁手机、
+      确认信任提示。iPhone 的 USB 设备信息是正常的，照片 App 也确实在跑，
+      前面这一圈却始终没解决问题。
+    </p>
+
+    <section class="section" data-reveal style="--d:.24s">
+      <h2>先分清「卡住」和「慢」</h2>
+      <p>
+        界面停在「正在准备从 iPhone 导入」这句话上，它本身不说明任何事——
+        这一屏覆盖的是从读出设备照片列表到建立导入计划的整个过程，
+        而这一段没有任何进度条。经验上它要么是真的不动，要么是在做一件很慢但没显示出来的事。
+        要区分这两者，不能盯着界面看，得去看照片 App 到底打开了哪个文件。
+      </p>
+      <p>
+        查正在运行的进程打开了哪些文件，是最直接的办法：
+        进程列表里能看到照片 App 当时正握着某个图库的数据库文件，
+        路径会直接告诉你答案。图库在哪儿，界面并不知道，它只知道自己「打开了一个库」。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.28s">
+      <h2>答案是：它打开的不是你以为的那个</h2>
+      <p>
+        查出来的路径落在 1TB 那块盘上，而设置里记录的默认位置是另一块盘上的同名目录。
+        也就是说，系统里存在两个都叫「2026」的照片库，而实际在用的是其中一个，
+        另一个是早先留下的。
+      </p>
+      <p>
+        更要命的是，这两块盘上各有自己的数据库，大小还不一样：
+        1TB 上那个更大、更新；3TB 上那个更小、停在更早的时间点。
+        两边各自存着数万条资源记录。
+        对于界面来说这毫无异常——它只认路径，不认「你是不是我以为的那个库」。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.32s">
+      <h2>1.7GB 的数据库，和它每秒几百字节的写速</h2>
+      <p>
+        找到库之后，真正的问题浮出水面：这个库的索引数据库已经长到 1.7GB 上下，
+        里面是四万条资源记录和它们的各种派生数据。
+        「正在准备」这一步要做的事，正是读这份库、比对设备上的照片、判断哪些是新的——
+        在这样一份数据库上，这个过程本来就不可能快。
+      </p>
+      <p>
+        于是出现了最容易被误判的一幕：界面一动不动，看起来像死了，
+        但数据库文件在持续增长。连续采样半分钟，
+        索引文件确实在一点一点变大。**它是卡住了吗？不是，它是在干一件不出示进度条的苦活。**
+      </p>
+      <p>
+        外置硬盘是这里的关键变量。图库放在外置盘上，索引读写要走 USB，
+        随机读放大带来的延迟远高于内置盘；库又大，两头一叠加，
+        速度就掉到了肉眼看起来像停止的程度。
+        把图库搬到内置盘，或者接受第一次重建索引要等很久，是两个方向。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.36s">
+      <h2>给这类问题的一套通用查法</h2>
+      <p>
+        这次能查到根上，靠的是几步可以复用的动作。
+        <strong>第一，先排除最便宜的解释</strong>：换线、换口、重新解锁、确认信任提示。
+        这几步都无效，就别再在连接上耗时间了。
+        <strong>第二，去看进程真正打开了什么</strong>，
+        文件句柄比任何界面都诚实，它不会撒谎，也不会受当前窗口状态影响。
+        <strong>第三，找出「你以为的」和「实际的」是不是同一个东西</strong>——
+        这次的分歧就出在两个同名目录上，属于非常隐蔽的一类。
+        <strong>第四，用文件大小变化当进度条</strong>：
+        数据库或 WAL 文件在增长，就是还在干活；纹丝不动，才是真的卡死。
+      </p>
+      <p>
+        还有一条经验：图库迁移或者换盘之后，留意旧目录。
+        新旧两个同名库并存时，系统不会报错，界面也不会提示，
+        它只是安静地用了其中一个，而你在另一边等它。
+      </p>
+    </section>
+
+    <p class="tail" data-reveal style="--d:.40s">
+      本文依据 2026-12-11 的一次真实排查整理写成。
+      文中不写具体设备名、盘符路径和库容量以外的环境信息。
+      <a href="../notes.html">回到笔记</a>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="foot-name">Dola</span>
+      <p>少做一点，做好一点。</p>
+      <a class="foot-mail" href="mailto:hello@dola.cn">hello@dola.cn</a>
+    </div>
+    <nav class="foot-col" aria-label="页脚导航">
+      <h3>栏目</h3>
+      <a href="../works.html">作品</a>
+      <a href="../notes.html">笔记</a>
+      <a href="../github-trends.html">趋势</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Dola.cn</span>
+    <span>保持简单，保持好奇</span>
+  </div>
+</footer>
+<script src="../assets/comets.js" defer></script>
+</body>
+</html>

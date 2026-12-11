@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060e">
+<title>钥匙串锁着的那几天：为什么定时任务会集体安静地失败 — Dola</title>
+<meta name="description" content="电脑重启后，登录钥匙串保持锁定，所有依赖它取凭据的定时任务逐个失败，而且不报错、不自愈。一个同时影响发布链路和日常巡检的老毛病，以及它的修复与加固方法。">
+<link rel="canonical" href="https://dola.cn/notes/2026-12-11-keychain-quiet-failures.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dola.cn/notes/2026-12-11-keychain-quiet-failures.html">
+<meta property="og:title" content="钥匙串锁着的那几天：为什么定时任务会集体安静地失败">
+<meta property="og:description" content="重启之后没有人在键盘前输密码，钥匙串就一直锁着。依赖它的定时任务会逐个失败，但既不报警也不会自愈。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="glow glow--b" aria-hidden="true"></div>
+
+<header class="site-header wrap">
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity=".28"/>
+      <circle cx="16" cy="16" r="8.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 14" transform="rotate(-70 16 16)"/>
+      <circle cx="16" cy="16" r="3.1" fill="currentColor"/>
+    </svg>
+    <span>Dola</span>
+  </a>
+  <nav class="nav" aria-label="站点导航">
+    <a href="../works.html">作品</a>
+    <a href="../notes.html" aria-current="page">笔记</a>
+    <a href="../github-trends.html">趋势</a>
+    <a href="../about.html">关于</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="kicker" data-reveal>2026-12-11 · 维护日志 · 系统维护</p>
+    <h1 data-reveal style="--d:.06s">钥匙串锁着的那几天<br>为什么定时任务会集体安静地失败</h1>
+    <p class="lede" data-reveal style="--d:.14s">
+      电脑开了自动登录，重启后没人坐在键盘前，登录钥匙串就一直锁着。
+      依赖它的定时任务会一个接一个失败——不弹窗、不报警、也不会自己好。
+      一条发布链路因此连着好几期没更新，直到有人手动去翻日志才发现。
+    </p>
+  </div>
+
+  <div class="prose">
+    <p data-reveal style="--d:.20s">
+      这台机器开着自动登录，断电或重启之后不需要手动输密码。
+      这在日常很方便，却悄悄留了一个坑：登录密码是「自动输入」的，
+      而钥匙串解锁需要一次「真实输入」。自动登录不满足这个条件，
+      于是重启之后钥匙串一直处于锁定状态，而且没有任何界面会提示你这件事。
+    </p>
+
+    <section class="section" data-reveal style="--d:.24s">
+      <h2>静默失败长什么样</h2>
+      <p>
+        表现是极具迷惑性的：定时任务按时被调度、按时启动、按时退出，
+        退出码非零，但它不觉得自己「出错了」。
+        凭据取不到，报错信息是一句很技术的话，
+        写日志时被归到「连接失败」这一类，看起来像网络问题。
+      </p>
+      <p>
+        真正暴露它的是对比：
+        <strong>哪些任务失败了，哪些没有。</strong>
+        不依赖钥匙串的任务一切正常——采集快照、生成网页、算校验值都跑得好好的；
+        凡是最后一步需要「读出凭据再连出去」的，就卡在最后一步。
+        这个分界线非常干净，干净到不用猜。
+      </p>
+      <p>
+        还有一种更有迷惑性的场景：发布流程本身是分两步的，
+        前半段（准备、暂存、提交）全部成功，日志看起来很健康；
+        真正要推送到远端的那一步拿不到凭据，失败之后重试若干次，
+        然后整条流程以失败收尾。前半段的成功会把后半段的问题盖住。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.28s">
+      <h2>两个方法，都救不了</h2>
+      <p>
+        第一个直觉做法是改凭据的读取方式——指定从某个键取，或者指定用系统钥匙串而不是登录钥匙串。
+        试过了：报的还是同一句「不允许用户交互」。
+        第二个做法是强制走图形登录会话：在已经登录的桌面会话里执行同一条命令，
+        让凭据从属于那个会话的钥匙串上下文里取。
+      </p>
+      <p>
+        这个方法在特定条件下确实管用，但它绕开的是症状而不是原因：
+        只要机器再重启一次，钥匙串还是会锁，任务还是会失败，
+        而这次手动救回来的动作不会自动发生。
+        正确的做法是先把钥匙串本身解锁，让一切回到正常状态；
+        图形会话那套方案留作兜底，而不是当作修复。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.32s">
+      <h2>解锁本身也要讲方法</h2>
+      <p>
+        解锁的命令要用「密码」参数，不能用「标准输入」参数。
+        两者看起来都是给密码，行为却不同：
+        后者在没有终端交互的情况下会被系统判定为「用户交互」，直接拒绝。
+        这条差异是这次排查里最容易被卡住的地方——
+        命令返回了成功，实际什么都没发生。
+      </p>
+      <p>
+        解锁之后要验证，而不是假设。
+        验证方式是问钥匙串一个它必然知道的问题（比如查询自身的超时设置），
+        成功返回设置、并且不再报「不允许用户交互」，才算真的解锁了。
+        然后再确认凭据本身能否被读出来——这一步和前一步是两回事，
+        前者是容器开了，后者是里面的东西拿得到。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.36s">
+      <h2>怎么在下一次重启后少受一次罪</h2>
+      <p>
+        光修好当下不够，得让下次重启不再重演。三件事可以同时做。
+      </p>
+      <p>
+        <strong>第一，把「检查钥匙串状态」变成固定动作。</strong>
+        这台机器有断电来电自动重启的设定，重启是常态而不是例外。
+        每次开机后先确认登录钥匙串是否解锁，
+        这一步花几秒，能省掉后面几小时甚至几天的排查。
+      </p>
+      <p>
+        <strong>第二，给关键凭据加一份不依赖钥匙串的备份。</strong>
+        邮件用的凭据已经这么处理了：另存一份受限权限的本地文件，
+        读取失败时回退到它。这不能取代钥匙串，
+        但能把「一个锁住导致全链路停摆」降级成「一个锁住但主流程照跑」。
+      </p>
+      <p>
+        <strong>第三，把失败变成有声音的失败。</strong>
+        定时任务最危险的状态不是失败，是安静地失败。
+        这次好几期发布没上去、直到人工翻日志才发现，
+        说明告警链路本身也依赖了会坏的那些部件。
+        真正要补的是：让「发布失败」这类事件主动往外发一条通知，
+        而不是等着某天有人正好去翻日志。
+      </p>
+    </section>
+
+    <p class="tail" data-reveal style="--d:.40s">
+      本文依据 2026-12-11 的一次真实故障处理整理写成。
+      文中不写具体凭据、账号和系统路径。
+      <a href="../notes.html">回到笔记</a>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="foot-name">Dola</span>
+      <p>少做一点，做好一点。</p>
+      <a class="foot-mail" href="mailto:hello@dola.cn">hello@dola.cn</a>
+    </div>
+    <nav class="foot-col" aria-label="页脚导航">
+      <h3>栏目</h3>
+      <a href="../works.html">作品</a>
+      <a href="../notes.html">笔记</a>
+      <a href="../github-trends.html">趋势</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Dola.cn</span>
+    <span>保持简单，保持好奇</span>
+  </div>
+</footer>
+<script src="../assets/comets.js" defer></script>
+</body>
+</html>

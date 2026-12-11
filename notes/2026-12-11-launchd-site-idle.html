@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060e">
+<title>网站停更一个月：一次定时任务审计 - Dola</title>
+<meta name="description" content="笔记列表停在一个月前，趋势页面停在两期以前。查下来不是一个故障，而是一串各自看起来合理的小停摆累积到一起。以及怎么用一次审计把它们找出来。">
+<link rel="canonical" href="https://dola.cn/notes/2026-12-11-launchd-site-idle.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dola.cn/notes/2026-12-11-launchd-site-idle.html">
+<meta property="og:title" content="网站停更一个月：一次定时任务审计">
+<meta property="og:description" content="笔记列表停在一个月前，趋势页面停在两期以前。查下来不是一个故障，而是一串各自看起来合理的小停摆累积到一起。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="glow glow--b" aria-hidden="true"></div>
+
+<header class="site-header wrap">
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity=".28"/>
+      <circle cx="16" cy="16" r="8.6" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-dasharray="40 14" transform="rotate(-70 16 16)"/>
+      <circle cx="16" cy="16" r="3.1" fill="currentColor"/>
+    </svg>
+    <span>Dola</span>
+  </a>
+  <nav class="nav" aria-label="站点导航">
+    <a href="../works.html">作品</a>
+    <a href="../notes.html" aria-current="page">笔记</a>
+    <a href="../github-trends.html">趋势</a>
+    <a href="../about.html">关于</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="kicker" data-reveal>2026-12-11 · 维护日志 · 自动化</p>
+    <h1 data-reveal style="--d:.06s">网站停更一个月：一次定时任务审计</h1>
+    <p class="lede" data-reveal style="--d:.14s">
+      笔记列表停在一个月前，趋势页面停在两期以前，首页却还挂着"每天更新"。
+      这次停摆不是一个故障，而是一串各自看起来合理的小停摆累积到了一起。
+    </p>
+  </div>
+
+  <div class="prose">
+    <p data-reveal style="--d:.20s">
+      被问"帮我维护一下网站"之后，第一步是拉出线上实际状态，而不是先改东西。
+      三个数字很快出来了：笔记列表最后一篇是一个月前，趋势页面最后一期是两期以前，
+      而首页的说明文字还写着"每天 08:45 更新"。
+    </p>
+
+    <section class="section" data-reveal style="--d:.24s">
+      <h2>一、停更的不止一处，而且原因各不相同</h2>
+      <p>
+        趋势页面的定时发布日志翻到底，最后一次成功是 11 月 25 日，
+        从那之后连续十几天每天都在同一处失败、每天保留上一版。
+        但更早的地方也有洞：11 月 25 日之前的失败零零散散，分布在不同日期、不同错误码上，
+        说明不是某一天改坏了一个开关，而是问题一直在那儿，只是失败时好时坏。
+      </p>
+      <p>
+        视频文章那条线是另一回事。日志里每天两行 <code>SKIP</code>，
+        理由是当天没有可处理的视频，队列本身是空的——这条线没坏，
+        只是没有输入。而手写的笔记停在一个多月前，说明的是"没人写"，不是"写不上去"。
+      </p>
+      <p>
+        把三件事分开之后才看得清：自动化的部分有真故障，人工的部分是没投入，
+        还有一部分是被误判为故障的正常跳过。混在一起看，就只是"网站不更新了"。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.28s">
+      <h2>二、查调度，别只看日志</h2>
+      <p>
+        日志能看出失败，看不出为什么没跑。一个容易被忽略的情况是：
+        任务文件还在、脚本还在、配置还在，但调度器根本没加载它。
+      </p>
+      <p>
+        这次就撞上了：趋势栏目的写稿任务和发布任务，两个描述文件都在脚本目录里躺着，
+        但在任务列表里查不到对应条目。而日志显示它们最近还在按时执行——
+        说明有另一个来源在驱动它们，只是不在常规位置。
+      </p>
+      <p>
+        最后是顺着"改到没改"的时间点反查，才在另一个目录里找到它们被移走的原因：
+        那天上午做过一次任务审计，把一批任务整体挪到了停用目录，文件名统一加了日期后缀。
+        审计本身判断没错——写稿器确实在连续失败，发布闸门确实每天在拦——
+        但它把"这里有问题"直接处理成了"这个功能停用"，而不是"等修好了再恢复"。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.32s">
+      <h2>三、审计的价值：把"废弃"和"坏了"分开</h2>
+      <p>
+        那天审计停用的任务里，其实分三类，处理方式完全应该不同：
+      </p>
+      <p>
+        第一类是目标已经不存在了的——约稿任务每天往一台早已退役的机器发请求，
+        必然失败。这类直接停用是对的。
+      </p>
+      <p>
+        第二类是程序或应用已经被卸载的，留着只是每天报错。
+        这类停用也对。
+      </p>
+      <p>
+        第三类是还能修的——写稿器超时、发布闸门误伤。
+        这类如果也一并停用，症状确实会消失：日志不再报错，
+        告警不再响。但功能也就永久没了，而且失去的是"每天提醒你它坏了"这个信号。
+      </p>
+      <p>
+        审计之所以有价值，就在于它能一次性把这三类分清楚，
+        并把每一条的理由写下来。写下来的理由，比分类本身更重要——
+        半年后没人记得为什么停用，但有记录就能判断该不该恢复。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.36s">
+      <h2>四、恢复之前，先证明它真的能跑</h2>
+      <p>
+        把两个任务重新装回调度器之前，没有直接就开跑，而是按顺序做了三件事：
+      </p>
+      <p>
+        先用完整演练模式跑一遍发布链路——它会拉取远端最新版本、生成干净副本、
+        覆盖栏目文件、过扫描闸门、推到线上，每一步都做，只是不真的推上去。
+        这一步通过了，说明从"改代码"到"能上线"整条路是通的。
+      </p>
+      <p>
+        再单独验证写稿器本身能不能正常工作——它依赖一个命令行工具，
+        如果是网络或凭据的问题，演练是测不出来的。
+      </p>
+      <p>
+        最后才手动补跑一次完整流程，把今天该出的那一期补上。补跑同样要走完
+        校验、发布、线上核验，不是手工改一下页面文件了事。
+      </p>
+      <p>
+        这三步的顺序不能换。先恢复调度再验证，等于让一个没验证过的任务每天自动跑一遍。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.40s">
+      <h2>五、还有一个更早的洞</h2>
+      <p>
+        翻快照历史的时候发现，采集快照在某几天是断的——中间连着几天没有文件。
+        对照那几天的网络状况，能对上一次出网中断。也就是说趋势栏目的"没更新"，
+        有时根本不是写稿或发布的问题，而是第一步的采集就没拿到数据。
+      </p>
+      <p>
+        这一点值得单独记一笔，因为它是前面所有诊断的前提：
+        只有确认采集是通的，才轮到怀疑写稿和发布。
+        顺序反了，就会在下游找一个上游根本不存在的问题。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.44s">
+      <h2>六、"懒惰期"其实是个系统问题</h2>
+      <p>
+        说实话，"最近比较懒惰"不是这次维修的起点。真正拖了一个多月的是：
+        自动化的部分每天失败但每天都还在尝试，人工的部分没人接手，
+        两者都没人看一眼失败日志，于是失败状态维持了四十多天。
+      </p>
+      <p>
+        值得注意的是，站点里本来就有一个每 15 分钟检查关键日志、有异常就发邮件通知的任务。
+        但它显然没起到该起的作用——通知发到了没人会立刻打开的邮箱，
+        而真正的故障需要的是"看到就处理"，不是"收到就行"。
+      </p>
+      <p>
+        所以这次真正补上的东西，除了两个修好的任务，还有一份能让人随时接手的状态说明：
+        每个自动任务分别在做什么、上次成功是什么时候、失败的话该从哪查、
+        以及哪些是故意停用的、为什么停用。等到下一次"懒惰期"，
+        有人接手时不用重新把所有任务摸一遍。
+      </p>
+    </section>
+
+    <p class="tail" data-reveal style="--d:.48s">
+      继续读 <a href="2026-12-11-site-editor-false-positive.html">star 数 9229 被当成机密：一次内容扫描误伤的排查</a>，
+      或回到 <a href="../notes.html">全部笔记</a>。
+      <a href="../index.html">回到首页</a>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="foot-name">Dola</span>
+      <p>少做一点，做好一点。</p>
+      <a class="foot-mail" href="mailto:hello@dola.cn">hello@dola.cn</a>
+    </div>
+    <nav class="foot-col" aria-label="页脚导航">
+      <h3>栏目</h3>
+      <a href="../works.html">作品</a>
+      <a href="../notes.html">笔记</a>
+      <a href="../github-trends.html">趋势</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Dola.cn</span>
+    <span>保持简单，保持好奇</span>
+  </div>
+</footer>
+<script src="../assets/comets.js" defer></script>
+</body>
+</html>

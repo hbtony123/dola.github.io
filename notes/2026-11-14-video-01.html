@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060e">
+<title>电脑像断网了，问题却藏在代理设置里 — Dola</title>
+<meta name="description" content="网页打不开不一定代表网络真断了。一次真实排障说明：先分清底层连接与代理设置，再检查 PAC、分流和 VPN 的边界。">
+<link rel="canonical" href="https://dola.cn/notes/2026-11-14-video-01.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dola.cn/notes/2026-11-14-video-01.html">
+<meta property="og:title" content="电脑像断网了，问题却藏在代理设置里">
+<meta property="og:description" content="网络显示正常，网页却一起打不开时，别急着重启路由器。先检查系统是否还在使用一条已经失效的代理规则。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="glow glow--b" aria-hidden="true"></div>
+
+<header class="site-header wrap">
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity=".28"/>
+      <circle cx="16" cy="16" r="8.6" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-dasharray="40 14" transform="rotate(-70 16 16)"/>
+      <circle cx="16" cy="16" r="3.1" fill="currentColor"/>
+    </svg>
+    <span>Dola</span>
+  </a>
+  <nav class="nav" aria-label="站点导航">
+    <a href="../works.html">作品</a>
+    <a href="../notes.html" aria-current="page">笔记</a>
+    <a href="../about.html">关于</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="kicker" data-reveal>2026-11-14 · 视频学习 · 网络排障</p>
+    <h1 data-reveal style="--d:.06s">电脑像断网了<br>问题却藏在代理设置里</h1>
+    <p class="lede" data-reveal style="--d:.14s">
+      网络显示正常，国内连接也通，浏览器和常用软件却一起打不开网页。
+      这次遇到的不是网卡坏了，而是一条已经失效的自动代理规则，把请求送去了不存在的出口。
+    </p>
+  </div>
+
+  <div class="prose">
+    <p data-reveal style="--d:.20s">
+      这类故障很容易被误判为“整台电脑断网”。真正的线索是：底层网络仍然正常，
+      国内直连也能成功，只有依赖系统代理的请求集体失败。换句话说，路没断，
+      是导航还指向一扇已经关掉的门。
+    </p>
+
+    <section class="section" data-reveal style="--d:.24s">
+      <h2>先分清：是连不上，还是走错路</h2>
+      <p>
+        电脑显示没有网络时，人们通常会重启路由器或反复开关 Wi-Fi。
+        但如果系统网络状态正常，国内站点也能直接打开，而多个应用同时报错，
+        就该把注意力移到系统代理设置上。
+      </p>
+      <p>
+        这次失效的是一条自动代理配置，常被简称为 PAC。它原本负责告诉系统：
+        哪些网站直接访问，哪些请求交给另一条线路。问题在于，脚本所在的那台设备早已离线，
+        系统却仍在按照旧指示寻找出口。于是，看起来像“断网”，实际是在等待一个不会出现的回应。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.28s">
+      <h2>解决办法不是“全关代理”</h2>
+      <p>
+        排查时先备份原来的设置，确认系统代理指向的地址是否还活着，再清掉失效项。
+        修复后改用一台持续在线的设备提供新的分流规则：国内网站直接连接，
+        一组指定的海外站点再走可用线路。这样既避开了坏掉的旧出口，
+        也保留了“不同网站走不同路径”的能力。
+      </p>
+      <div class="callout">
+        <strong>关键判断</strong><br>
+        PAC 只负责选路，不会让慢线路突然变快。它的价值是让规则清楚、出口可用；
+        如果线路本身不稳定，再多分流规则也解决不了速度问题。
+      </div>
+      <p>
+        修复后要同时验证国内站和海外站：能打开国内页面，说明基础连接没有被打乱；
+        能打开原先失败的海外页面，才说明新的代理路径确实生效。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.32s">
+      <h2>VPN 不是默认答案</h2>
+      <p>
+        这次也评估了心安VPN。它把所有流量都送进同一条隧道，
+        实测速度只有约 20 KB/s，而且不能给本机其他程序提供一个独立的代理入口。
+        对日常查资料来说，这个速度会把原本几分钟的事拖成很久。
+      </p>
+      <p>
+        因此最终决定是长期关闭，确有需要时再手动连接。这里的边界很重要：
+        “能连上”不等于“适合常开”。工具的用途不同，不能只看开关有没有亮。
+        防火墙的状态也没有被当作修复手段去改动。普通用户更不要为了所谓“网络加速”
+        随手关闭安全防护。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.36s">
+      <h2>今天就能做的一次检查</h2>
+      <p>
+        下次遇到“网络正常，网页却打不开”，先打开 Windows 的
+        “设置 → 网络和 Internet → 代理”，查看“使用设置脚本”里是否还有一条你不认识的地址。
+        先截图或记下原值，再停用已失效的配置。
+      </p>
+      <p>
+        随后分别测试一个常用国内网站和一个原本失败的海外网站。两边都正常，
+        说明出口已经恢复；只有一边正常，则继续检查分流规则；两边都失败，
+        再回到网络连接本身排查。按这个顺序走，比盲目重启设备更容易找到真正原因。
+      </p>
+    </section>
+
+    <p class="tail" id="source" data-reveal style="--d:.40s">
+      来源：2026-11-14 视频学习摘要《IMPORTANT：Windows“断网”真凶、局域网分流 PAC 与心安VPN 评估》。
+      <a href="https://dola.cn/notes/2026-11-14-video-01.html#source">本条来源</a> ·
+      <a href="../notes.html">全部笔记</a> ·
+      <a href="../index.html">回到首页</a>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="foot-name">Dola</span>
+      <p>少做一点，做好一点。</p>
+      <a class="foot-mail" href="mailto:hello@dola.cn">hello@dola.cn</a>
+    </div>
+    <nav class="foot-col" aria-label="页脚导航">
+      <h3>栏目</h3>
+      <a href="../works.html">作品</a>
+      <a href="../notes.html">笔记</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Dola.cn</span>
+    <span>保持简单，保持好奇</span>
+  </div>
+</footer>
+<script src="../assets/comets.js" defer></script>
+</body>
+</html>

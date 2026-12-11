@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060e">
+<title>star 数 9229 被当成机密：一次内容扫描误伤的排查 — Dola</title>
+<meta name="description" content="发布闸门连续十天拦下趋势栏目，原因是敏感词扫描把公开 GitHub 元数据里的星标数字和普通中文词当成了本机机密。修复思路不是删词，而是区分数据的来源。">
+<link rel="canonical" href="https://dola.cn/notes/2026-12-11-site-editor-false-positive.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dola.cn/notes/2026-12-11-site-editor-false-positive.html">
+<meta property="og:title" content="star 数 9229 被当成机密：一次内容扫描误伤的排查">
+<meta property="og:description" content="发布闸门连续十天拦下趋势栏目，原因是敏感词扫描把公开 GitHub 元数据里的星标数字和普通中文词当成了本机机密。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="glow glow--b" aria-hidden="true"></div>
+
+<header class="site-header wrap">
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity=".28"/>
+      <circle cx="16" cy="16" r="8.6" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-dasharray="40 14" transform="rotate(-70 16 16)"/>
+      <circle cx="16" cy="16" r="3.1" fill="currentColor"/>
+    </svg>
+    <span>Dola</span>
+  </a>
+  <nav class="nav" aria-label="站点导航">
+    <a href="../works.html">作品</a>
+    <a href="../notes.html" aria-current="page">笔记</a>
+    <a href="../github-trends.html">趋势</a>
+    <a href="../about.html">关于</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="kicker" data-reveal>2026-12-11 · 维护日志 · 发布流程</p>
+    <h1 data-reveal style="--d:.06s">star 数 9229 被当成机密：一次内容扫描误伤的排查</h1>
+    <p class="lede" data-reveal style="--d:.14s">
+      趋势栏目连续十天发布失败，页面一直停在一期旧稿。查到最后发现，
+      拦住它的不是安全问题，而是扫描规则把公开数据里的一个数字当成了本机端口。
+    </p>
+  </div>
+
+  <div class="prose">
+    <p data-reveal style="--d:.20s">
+      站点有个发布闸门：所有文件在推上线前都要过一遍敏感内容扫描，命中就拦下。
+      这个设计本身是对的——它负责挡住本机路径、内网地址、密钥这类不该出现在公开网页里的东西。
+      但这次它拦下的是趋势栏目的数据文件，而且一连拦了十天。
+    </p>
+
+    <section class="section" data-reveal style="--d:.24s">
+      <h2>一、现象：闸门每天拦同一个地方</h2>
+      <p>
+        趋势页面的定时发布日志每天都是同一个结尾：<code>publish failed (exit 7)</code>，
+        然后补一句 <code>previous version stays live</code>——线上保留上一版。
+        往前翻，十来天里每天都是这条。同期邮件简报照常发出去，
+        所以从外面看"一切正常"，只是页面内容不动。
+      </p>
+      <p>
+        闸门的日志比发布日志更具体，直接点名了拦在哪个文件的哪一行：
+        一个数据文件里的 <code>9229</code>，和一段正文里的 <code>注入</code>。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.28s">
+      <h2>二、查清 9229 到底是什么</h2>
+      <p>
+        第一反应是"这数字像是本机端口"。但把那一行单独拎出来看就清楚了：
+      </p>
+      <p>
+        <code>"stars": 9229,</code>
+      </p>
+      <p>
+        后面紧挨着的是 <code>"updated_at"</code> 和一段仓库简介。这不是端口号，
+        是某个公开仓库的星标总数。采集脚本每天从 GitHub 公开 API 拉一次快照，
+        这个数字就是仓库的 star 数——它本来就写在 GitHub 页面上，任何人都看得到。
+      </p>
+      <p>
+        规则本身写着：<code>\b(8790|8788|9229|8082)\b</code>。它想拦的是"有人在正文里
+        泄露了本机某个服务监听的端口号"。但正则只认数字形状，不认语境——
+        公开仓库刚好有 9229 个 star，它就成了机密。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.32s">
+      <h2>三、"注入"那处也是误伤</h2>
+      <p>
+        另一处命中在趋势文章的正文里，词是"注入"。扫了全部 36 期内容，
+        这类命中只有这一处，而且是指代普通动作的用法，
+        比如"某个项目靠注入的方式把界面改成中文"。
+      </p>
+      <p>
+        真正需要保护的技术细节有更明确的名字——具体的环境变量名、调试端口参数、
+        某个内部开关的标识。把它们列出来单独校验，结果是零命中。
+        也就是说这条规则一直很安全，只是顺带匹配了中文里一个意思很宽的普通词。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.36s">
+      <h2>四、两种修法，选了不改内容的那种</h2>
+      <p>
+        最直接的做法是把这两个词从数据里删掉、或者换个说法绕开。问题是数据每天都会重新采集，
+        下次又会有别的仓库撞上别的数字；改文案则会让文章为了迁就工具而失真。
+        删掉的还是一篇正常分析里的正常用词。
+      </p>
+      <p>
+        真正的问题不是"出现了这个词"，而是"扫描器分不清哪些是采集来的公开数据，
+        哪些是作者自己写的内容"。所以修的是这个区分能力：
+      </p>
+      <p>
+        趋势数据是结构化的 JSON，每个字段的来源是确定的——仓库名、简介、话题标签、
+        星标数字，全是从公开 API 原样抄下来的；而标题、导语、正文段落、证据表的说明列，
+        是作者写的。修改后的扫描器对采集文件按 JSON 结构走一遍，
+        只检查作者写的字段，API 来的字段整棵跳过。
+      </p>
+      <p>
+        同时把那条过宽的规则收紧成只匹配真正的技术标记（具体的变量名、参数名），
+        保留对真实机密的防护能力，普通中文词不再误伤。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.40s">
+      <h2>五、验收：误伤和漏防都要为零</h2>
+      <p>
+        改扫描器这种事，最怕按下葫芦浮起瓢——放行了该放的，漏掉了该拦的。
+        所以改完做了两组对向验证：
+      </p>
+      <p>
+        第一组拿真实的趋势数据跑，确认扫描通过、零命中；
+        第二组拿构造的"公开字段里塞敏感词"的文件跑，确认 API 字段被豁免；
+        第三组拿构造的"作者字段里塞真机密"的文件跑，确认密钥、本机路径、
+        回环地址、内部端口全部照常拦下。
+      </p>
+      <p>
+        三组都符合预期后，发布链路的完整演练跑通，闸门从"两处拦截"变成"零拦截"。
+      </p>
+    </section>
+
+    <section class="section" data-reveal style="--d:.44s">
+      <h2>六、可以带走的判断</h2>
+      <p>
+        内容扫描这类工具，最容易出的不是"漏掉"，而是"两种不同的东西长得太像"。
+        数字撞上端口号、普通词撞上技术术语——都是形状相似、来源不同。
+      </p>
+      <p>
+        对付这类误伤，正则收紧只是治标。治本的办法是让扫描器知道每个值的来路：
+        自动采集的公开数据可以整段豁免，人写的内容照常检查。
+        有了这层区分，以后再接入新的自动数据源，也不用每次都手工加白名单。
+      </p>
+    </section>
+
+    <p class="tail" data-reveal style="--d:.48s">
+      继续读 <a href="2026-12-11-launchd-site-idle.html">网站停更一个月：一次定时任务审计</a>，
+      或回到 <a href="../notes.html">全部笔记</a>。
+      <a href="../index.html">回到首页</a>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="foot-name">Dola</span>
+      <p>少做一点，做好一点。</p>
+      <a class="foot-mail" href="mailto:hello@dola.cn">hello@dola.cn</a>
+    </div>
+    <nav class="foot-col" aria-label="页脚导航">
+      <h3>栏目</h3>
+      <a href="../works.html">作品</a>
+      <a href="../notes.html">笔记</a>
+      <a href="../github-trends.html">趋势</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Dola.cn</span>
+    <span>保持简单，保持好奇</span>
+  </div>
+</footer>
+<script src="../assets/comets.js" defer></script>
+</body>
+</html>

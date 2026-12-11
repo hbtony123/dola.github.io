@@ -59,6 +59,49 @@
 
 
 
+
+
+
+<article class="note" data-reveal style="--d:.02s">
+    <time datetime="2026-12-11">2026 年 12 月 11 日 · 技术笔记 · 系统维护</time>
+    <h2>照片 App 卡在「正在准备从 iPhone 导入」：图库在哪儿决定了它转不转得动</h2>
+    <p>
+      导入卡住不一定是线的问题。查清照片 App 实际打开的是哪个图库，才知道它是在慢慢干活还是真的停住了。
+    </p>
+    <a class="link" href="notes/2026-12-11-photos-import-stuck-external-library.html">读全文 <span aria-hidden="true">→</span></a>
+  </article>
+
+<article class="note" data-reveal style="--d:.04s">
+    <time datetime="2026-12-11">2026 年 12 月 11 日 · 维护日志 · 系统维护</time>
+    <h2>钥匙串锁着的那几天：为什么定时任务会集体安静地失败</h2>
+    <p>
+      自动登录重启后钥匙串一直锁着，依赖它的定时任务逐个失败，不弹窗、不报警、也不会自愈。排查与加固。
+    </p>
+    <a class="link" href="notes/2026-12-11-keychain-quiet-failures.html">读全文 <span aria-hidden="true">→</span></a>
+  </article>
+
+<article class="note" data-reveal style="--d:.02s">
+    <time datetime="2026-12-11">2026 年 12 月 11 日 · 维护日志 · 发布流程</time>
+    <h2>star 数 9229 被当成机密：一次内容扫描误伤的排查</h2>
+    <p>
+      趋势栏目连续十天发布失败，页面一直停在一期旧稿。查到最后发现，
+      拦住它的不是安全问题，而是扫描规则把公开 GitHub 元数据里的星标数字
+      和一个普通中文词当成了本机机密。
+    </p>
+    <a class="link" href="notes/2026-12-11-site-editor-false-positive.html">读全文 <span aria-hidden="true">→</span></a>
+  </article>
+
+<article class="note" data-reveal style="--d:.02s">
+    <time datetime="2026-12-11">2026 年 12 月 11 日 · 维护日志 · 自动化</time>
+    <h2>网站停更一个月：一次定时任务审计</h2>
+    <p>
+      笔记列表停在一个月前，趋势页面停在两期以前。查下来不是一个故障，
+      而是一串各自看起来合理的小停摆累积到了一起。以及怎么用一次审计
+      把它们找出来。
+    </p>
+    <a class="link" href="notes/2026-12-11-launchd-site-idle.html">读全文 <span aria-hidden="true">→</span></a>
+  </article>
+
 <article class="note" data-reveal style="--d:.02s">
     <time datetime="2026-11-14">2026 年 11 月 14 日 · 技术笔记 · 网络</time>
     <h2>每个新网页都慢 2 秒：一次 VPN 接管 DNS 的排查记录</h2>
@@ -115,46 +158,6 @@
       网页能打开、远程设备却找不到：先分清访问路径，再把已经停用的旧工具彻底退场。
     </p>
     <a class="link" href="notes/2026-11-12-network-exit-old-settings.html">读全文 <span aria-hidden="true">→</span></a>
-  </article>
-
-<article class="note" data-reveal style="--d:.02s">
-    <time datetime="2026-11-01">2026 年 11 月 1 日 · 技术笔记 · 系统维护</time>
-    <h2>差 11 秒：桌面应用总在代理之后才正常</h2>
-    <p>
-      停电重启后，桌面应用比本地代理早启动 11 秒，界面报“检测不到代理”。
-      根因不是代理坏了，是没有人管启动顺序。改由 LaunchAgent 等端口就绪再拉起后的实测。
-    </p>
-    <a class="link" href="notes/2026-11-01-startup-order-proxy.html">读全文 <span aria-hidden="true">→</span></a>
-  </article>
-
-<article class="note" data-reveal style="--d:.02s">
-    <time datetime="2026-11-01">2026 年 11 月 1 日 · 维护日志 · 系统维护</time>
-    <h2>断电重启的隐藏故障：锁着的钥匙串</h2>
-    <p>
-      自动登录重启跳过了输密码这一步，登录钥匙串保持锁定，
-      依赖它取密码的定时任务每分钟失败一次且不会自愈。排查过程与两层修复。
-    </p>
-    <a class="link" href="notes/2026-11-01-locked-keychain-reboot.html">读全文 <span aria-hidden="true">→</span></a>
-  </article>
-
-<article class="note" data-reveal style="--d:.02s">
-    <time datetime="2026-10-31">2026 年 10 月 31 日 · 技术笔记 · 系统维护</time>
-    <h2>48 GiB 到 60 GiB：一次 Mac 磁盘清理的实测清单</h2>
-    <p>
-      只删缓存、可重建物和重复文件，没有碰任何用户文档，
-      可用空间从 48 GiB 拉到 60 GiB。清单与每一项的依据。
-    </p>
-    <a class="link" href="notes/2026-10-31-mac-disk-cleanup.html">读全文 <span aria-hidden="true">→</span></a>
-  </article>
-
-<article class="note" data-reveal style="--d:.02s">
-    <time datetime="2026-10-31">2026 年 10 月 31 日 · 技术笔记 · 系统维护</time>
-    <h2>临时目录里的 5 GiB：签名克隆与补丁残留</h2>
-    <p>
-      /private/var/folders 一个会话目录占了 8 GiB。
-      拆开看，大头是两次一次性任务留下的签名克隆和中文化补丁副本。
-    </p>
-    <a class="link" href="notes/2026-10-31-hidden-cache-forensics.html">读全文 <span aria-hidden="true">→</span></a>
   </article>
 
 <nav class="pager" aria-label="笔记分页">

@@ -83,4 +83,8 @@
   <url><loc>https://dola.cn/github-trends-archive.html</loc><lastmod>2026-11-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://dola.cn/notes/2026-11-14-vpn-dns-hijack.html</loc><lastmod>2026-11-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://dola.cn/notes/2026-11-14-router-dhcp-stale-dns.html</loc><lastmod>2026-11-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://dola.cn/notes/2026-12-11-site-editor-false-positive.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://dola.cn/notes/2026-12-11-launchd-site-idle.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://dola.cn/notes/2026-12-11-photos-import-stuck-external-library.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://dola.cn/notes/2026-12-11-keychain-quiet-failures.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
 </urlset>
