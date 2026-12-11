@@ -1,5 +1,1179 @@
 [
   {
+    "date": "2026-12-11",
+    "issue": 37,
+    "title": "增速榜头号是代理舰队，第二名信号存疑",
+    "lede": "今天的24小时Star增速榜被stablyai/orca带走，它新增3315个Star，几乎是第二名的两倍多。这不是某个单一技能的涨星，而是一个主张“用自己的订阅运行Claude Code、Grok、Codex等机器人舰队”的项目，说明注意力正在从单兵工具转向能统摄多个代理的宿主层。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "为什么今天是“舰队”而非“单兵”",
+        "paragraphs": [
+          "从话题标签看，代理类项目今天明显集中。标记ai-agents的仓库有11个，24小时增量合计7528；claude-code标签有9个仓库，增量7277；codex标签有6个仓库，增量4953。这三个标签的仓库数和增量都高于其他话题，说明今天的榜单不是零散技能在刷星，而是围绕能编排多个代理、多个宿主的项目在聚集。",
+          "去年12月2日的期号已经讨论“多代理入口”之争，今天的新证据在于第一名本身就是一个多机器人运行层。stablyai/orca支持桌面、移动端和远程运行时，用户用自己的订阅号召Claude Code、Grok、Agy、Codex等机器人组队。竞争尺度似乎又前移了一步，从“哪个入口先被用到”变成“一支机器人舰队能不能先跑通”。"
+        ]
+      },
+      {
+        "heading": "例外与不确定性",
+        "paragraphs": [
+          "不是每个靠前的名字都值得照单全收。增速第二的larpcity/larp新增1498个Star，但它是HLSL语言的镜像仓库，简介里只放了一条“只读镜像”链接，标签为空，无法从事实文件里判断它真在做什么；这一涨更像镜像流量或偶然关注，不应被算进代理趋势。同处前十的covex-neuron简介为空，只能写“简介为空，先观察”，不许补任何功能猜测。",
+          "还有两个中等体量的仓库值得留意，但证据不足。HKUDS/Game-Anything增了1113个Star，主打“玩游戏、学任何东西”，带着agentic-ai和game-based-learning标签，可能是教育场景与代理的边缘尝试，也可能只是单次事件。NousResearch的hermes-agent增了536个Star，自称“会随着你成长的代理”，背景是知名模型团队，但功能描述只有八个字，目前仍不足以判断它是工具还是概念展示。"
+        ]
+      },
+      {
+        "heading": "插件与逆向只是边缘信号",
+        "paragraphs": [
+          "深度学习和逆向方向也有小幅跟风，还不足以成为第二条主线。deepseek-ai/deepseek-harness增了409个Star，自称“一切皆插件”，带ai-agents和dsh-plugin标签；morluto/rea增了1025个Star，主打从应用行为到原生二进制的逆向，也沾了claude-code和agent-skills标签。代理话题正在向插件体系和逆向工程蔓延，但增量规模比舰队层小得多，先观察是否持续。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "12-10 08:05 → 12-11 08:05",
+      "rows": [
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 3315,
+          "stars": 172649,
+          "note": "自带订阅运行机器人舰队，代理-IDE方向"
+        },
+        {
+          "repo": "larpcity/larp",
+          "url": "https://github.com/larpcity/larp",
+          "gain": 1498,
+          "stars": 15596,
+          "note": "HLSL只读镜像仓库，简介仅含镜像链接，信号存疑"
+        },
+        {
+          "repo": "HKUDS/Game-Anything",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "gain": 1113,
+          "stars": 5780,
+          "note": "以代理方式玩游戏学习，偏教育场景"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1025,
+          "stars": 495726,
+          "note": "逆向工程工具，带代理与claude-code标签"
+        },
+        {
+          "repo": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "gain": 536,
+          "stars": 270206,
+          "note": "会随着用户成长的代理，功能描述简短"
+        },
+        {
+          "repo": "Covex-Code/covex-neuron",
+          "url": "https://github.com/Covex-Code/covex-neuron",
+          "gain": 530,
+          "stars": 2920,
+          "note": "简介为空，无法判断功能，先观察"
+        },
+        {
+          "repo": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "gain": 409,
+          "stars": 293127,
+          "note": "一切皆插件，带dsh-plugin标签"
+        },
+        {
+          "repo": "heydamir/unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "gain": 474,
+          "stars": 28752,
+          "note": "把AI生成的UI改成设计界面的Claude技能"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天重点看stablyai/orca的3315增量能否延续，以及larpcity/larp的镜像流量是否会消退。同时观察ai-agents标签下的11个仓库是否继续集中涨星，和深度学习插件方向是否有新动作。",
+    "sources": [
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "label": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp"
+      },
+      {
+        "label": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（12-10 08:05 → 12-11 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-12-09",
+    "issue": 36,
+    "title": "代理工具正在结成一条工作链",
+    "lede": "今天的增长没有只落在某个任务技能上，而是沿着调度入口、方法约束、理解能力和知识接入同时展开。比起又多了哪些工具，更值得看的是它们开始像一条可组合的代理工具链。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "榜首把代理队列变成操作对象",
+        "paragraphs": [
+          "今天最显眼的增长不是一个更强的单代理，而是把多个代理当作可调度对象。Orca 的简介把自有订阅、多个机器人以及桌面、移动、远程运行并列，单日增量达到 16999。这个数字说明，入口型产品仍能用组织方式吸引注意力，而不仅是新增一种任务能力。",
+          "但这类项目是否值得投入，不能只看调度画面。用户还要核对订阅如何接入、各端状态是否一致、远程权限怎样隔离，以及任务失败后能否恢复。简介给了产品边界，没有给出这些工程答案，因此 Orca 更适合进入试用清单，而不是直接成为默认工作台。",
+          "入口型项目的优势在于先占住一个日常动作，但也因此承担更重的责任。多端入口一旦成为工作起点，也会同时成为故障起点；订阅、凭证和任务状态如何保存，比多一个控制按钮更影响长期使用。用 Star 增速判断入口吸引力可以，推断使用留存则证据不足。"
+        ]
+      },
+      {
+        "heading": "方法与克制被打包成流程",
+        "paragraphs": [
+          "往下一层看，增长集中在代理如何工作的规则。ECC 把技能、直觉、记忆、安全和研究优先开发写进一套 harness 优化系统，Superpowers 则把技能框架与软件开发方法并列。它们卖的不是某一次生成，而是把调查、执行和约束串成可复用流程。",
+          "Ponytail 的切入点更窄：让代理像尽量少干活的资深开发者，认为最好的代码是没写的代码。这个定位与 ECC 的研究优先、Superpowers 的方法化并不相同，却说明注意力正在奖励能减少无效动作的流程资产。单日 4341 的增量只是热度，效果仍需文档和复现来证实。"
+        ]
+      },
+      {
+        "heading": "知识接入与理解层同时升温",
+        "paragraphs": [
+          "代理要按流程工作，前提是理解输入对象。REA 面向从应用行为到原生二进制的逆向，Graphify 把代码、文档、SQL 结构、配置和 PDF 组织成可查询知识图，Firecrawl 则连接代理与网页知识。三者位置不同，但都在降低代理进入陌生系统时的盲猜比例。",
+          "这一层的增长比单个技能更能说明组合趋势。Firecrawl 已有很大的 Star 基数，仍继续上升；REA 的增量是 7639。高存量项目继续吸星，可能是既有影响力的持续扩散，也可能是当天更集中的曝光，事实文件不足以区分两种原因。"
+        ]
+      },
+      {
+        "heading": "同步上涨仍不是成熟度证明",
+        "paragraphs": [
+          "今天的强势有广度证据。围绕 Claude Code 的样本增量合计 44189，AI Agents 合计 37824，Codex 合计 27233。同一批仓库常带多个标签，这些数不能相加成市场规模，但能说明关注并不只押在榜首一个仓库，工具链的多个接口正被同时讨论。",
+          "反例同样存在。自托管软件清单仍能进入前列，说明样本并未被一条代理叙事吞没；但本期头部已足够集中，不能仅凭这种集中度断言行业共识。更稳妥的判断是，代理工具链的多个层次同时获得关注，供给正在向可组合工作流靠拢，而真实采用、维护成本和长期质量仍未被 Star 数据证明。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "截至 2026-12-09T08:05:05+08:00",
+      "rows": [
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 16999,
+          "stars": 166393,
+          "note": "以自有订阅运行多代理，覆盖多端与远程"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 7639,
+          "stars": 493697,
+          "note": "从应用行为逆向到原生二进制"
+        },
+        {
+          "repo": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "gain": 5708,
+          "stars": 342866,
+          "note": "面向工程师的代理技能集合"
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "gain": 4976,
+          "stars": 319520,
+          "note": "整合技能、记忆、安全与研究式开发"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 4464,
+          "stars": 335026,
+          "note": "代理技能框架与软件开发方法"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 4341,
+          "stars": 207275,
+          "note": "倡导少写代码的代理技能"
+        },
+        {
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "gain": 4230,
+          "stars": 161175,
+          "note": "为多平台 UI/UX 提供设计智能"
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "gain": 3869,
+          "stars": 218381,
+          "note": "连接代理与网页知识的数据入口"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看 Orca 是否继续领跑，并观察 ECC、Superpowers 与 Ponytail 能否维持同步增长。如果知识接入和多宿主项目也跟进，整链信号会更可信；若只剩榜首冲高，就把它当作单点曝光。",
+    "sources": [
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "label": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC"
+      },
+      {
+        "label": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-12-03",
+    "issue": 35,
+    "title": "增速榜更像注意力温度计",
+    "lede": "今天的榜单并不是同量级项目的线性排名。成熟平台、小体量新仓库和简介为空的样本同时冲高，说明短期 Star 增量首先记录注意力怎样聚集，而不是产品成熟度怎样排序。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "榜头尺度并不相同",
+        "paragraphs": [
+          "高增量可以发生在很大的存量之上。Orca 的产品简介把自有订阅、多个代理以及桌面、移动和远程运行放在一起，单日增量为 2,197，同时已有 151,591 Stars。它的位置说明成熟项目仍能获得强关注，但这也让存量规模成为理解增速时不能忽略的背景。",
+          "更强的反差出现在第二行。QuixiAI/nvdriver 日增 1,561，存量却只有 5,628 Stars，而且简介为空。它没有足够字段说明自己解决什么问题，也没有主题可以帮助转述，因此不能因为它排得高就替它补一个故事。先观察，是这里唯一负责的结论。"
+        ]
+      },
+      {
+        "heading": "高速度不等于低迁移成本",
+        "paragraphs": [
+          "Orca 的文字卖点很宽：自己的订阅、多种代理、桌面和移动端、远程运行都在同一个入口里。对开发者来说，真正决定是否投入的不是功能词有多少，而是订阅如何接入、多端状态怎样同步、远程权限怎样收束，以及失败后能否恢复。单日关注度没有回答这些。",
+          "QuixiAI/nvdriver 则把不确定性放大。简介和主题都为空时，仓库名、编程语言和排名都不足以构成用途说明。读者可以把它放进待观察清单，但要判断它是否值得花时间，至少还需要可读说明、明确边界和能复现的行为证据；今天的事实文件没有提供这些。"
+        ]
+      },
+      {
+        "heading": "可复用部件仍在吸星",
+        "paragraphs": [
+          "榜单中段继续出现基础设施型项目。Firecrawl 做代理的网页与知识接入，Superpowers 提供技能框架和软件开发方法，ECC 把技能、直觉、记忆、安全与研究流程放进一个优化系统。它们的共同点不是再展示一次生成能力，而是把反复需要的方法和上下文准备打包。",
+          "这种产品化倾向也解释了为什么新旧项目能同时上涨。稳定工作流一旦被封装，读者会把它当作减少重复劳动的候选，而不是一次性的演示。但封装名称不等于效果，仍需检查文档、边界和失败处理；事实文件只能证明关注在增加，不能证明这些承诺已经兑现。"
+        ]
+      },
+      {
+        "heading": "非代理项目也在升温",
+        "paragraphs": [
+          "榜单也不是代理工具的单一叙事。一个用 Python 脚本向数据经纪商发送退出和删除请求的项目，日增 430，存量为 4,088 Stars。它靠明确任务进入榜单，恰好说明注意力并未完全被代理概念吸走；但隐私与合规工具能否普及，仍取决于用户对流程可执行性的判断，单日增量不能代答。"
+        ]
+      },
+      {
+        "heading": "把榜单当作排队器",
+        "paragraphs": [
+          "证据表更适合回答“今天先看谁”，不适合回答“谁更成熟”。相同日增放在不同存量上，信号并不等价：高存量项目的增长可能只是既有影响面的扩散，小仓库的快速升温可能来自短时曝光。事实文件没有用户数、流量来源或事件信息，因此这些原因都不能被确认。",
+          "所以，本期的结论应当收窄。可以确认的是，注意力同时落在成熟代理平台和证据不足的新样本上；不能确认的是，这种分布会持续多久。把高增速当成阅读队列能节省时间，把它直接当成质量或采用率证明，则会越过数据能支持的范围。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "12-02 08:05 → 12-03 08:05",
+      "rows": [
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 2197,
+          "stars": 151591,
+          "note": "用自有订阅运行多代理，覆盖多端和远程"
+        },
+        {
+          "repo": "QuixiAI/nvdriver",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "gain": 1561,
+          "stars": 5628,
+          "note": "简介为空，先观察"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1244,
+          "stars": 487302,
+          "note": "用代理逆向应用行为与原生二进制"
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "gain": 880,
+          "stars": 215392,
+          "note": "把网页与知识库接入代理"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 855,
+          "stars": 331417,
+          "note": "代理技能框架与软件开发方法论"
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "gain": 766,
+          "stars": 315310,
+          "note": "整合技能、记忆、安全与研究的代理系统"
+        },
+        {
+          "repo": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "gain": 734,
+          "stars": 337892,
+          "note": "面向工程师的代理技能目录"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 714,
+          "stars": 203648,
+          "note": "让代理少写代码，强调克制开发"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看 Orca 的多端入口是否继续获得新增关注，再观察 QuixiAI/nvdriver 是否补上可读简介。若小体量项目接连冲高但仍缺说明，只把它们留在观察区；若基础设施项目同步增长，再把这种组合视为更稳定的趋势。",
+    "sources": [
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "label": "QuixiAI/nvdriver",
+        "url": "https://github.com/QuixiAI/nvdriver"
+      },
+      {
+        "label": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（12-02 08:05 → 12-03 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-12-02",
+    "issue": 34,
+    "title": "Agent 工具开始争夺多代理入口",
+    "lede": "今天靠前的增长不再只奖励某一项更聪明的技能，而是把多个代理、多种宿主和任务运行位置收进同一个入口。技能仍在榜上，但竞争的尺度已经变成谁能先降低组合与启动成本。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "调度入口压过单项能力",
+        "paragraphs": [
+          "最显眼的变化来自榜首。Orca 的简介不是宣称自己会完成某一种任务，而是允许用户用自己的订阅运行一组机器人，并同时覆盖桌面、移动端与远程运行时。它当天增加 2123 Star，说明把多个代理放到一个可操作面板里，本身已经成为明确的产品叙事。",
+          "这与单纯发布技能包不同。技能解决的是代理在某个环节怎么做，调度入口则要先回答有几个代理、各自在哪里运行、共用什么订阅和上下文。前者降低单次操作难度，后者试图降低整条工作流的组织成本，因此更容易被当成长期入口来比较。"
+        ]
+      },
+      {
+        "heading": "兼容矩阵越来越长",
+        "paragraphs": [
+          "兼容范围也在扩张。ECC 把自身定位为跨 Claude Code、Codex、Opencode、Cursor 等宿主的代理 harness 优化系统；Graphify 将代码库资料整理成知识图，并明确面向多种编码代理；OpenGame 的简介更直接把支持范围写成二十多个编码代理。兼容不再是附加说明，而被放到了产品卖点里。",
+          "这能解释一部分增长，却不能直接证明体验。宿主越多，安装差异、权限模型、上下文格式和故障恢复就越难一致；支持列表扩张时，用户反而要检查每个入口是否真正可用。若兼容只是一张矩阵图，维护负担仍会回到使用者身上。"
+        ]
+      },
+      {
+        "heading": "结果型包装更容易看懂",
+        "paragraphs": [
+          "另一侧的上升来自可以直接说清交付物的项目。Firecrawl 把自己放在代理的网页知识入口，Rea 指向从应用行为到原生二进制的逆向，Craft Anything 强调先理解软件再制作自己的版本。它们没有共用同一技术栈，却都把模糊的智能能力收束到一个可验收对象。",
+          "这种包装的价值首先是降低理解成本。开发者不必先研究一整套技能体系，就能判断项目是否贴近自己的工作。当天 skills 类仓库同样保持高位，说明结果型项目并未取代通用能力库；更准确的说法是，两种模式在争夺同一个人对代理工作流的入口认知。"
+        ]
+      },
+      {
+        "heading": "单日增量只能用来排队",
+        "paragraphs": [
+          "反例提醒我们别把主线写成定论。Reloc 是 iOS 外设级定位模拟器，llm.asm 是纯汇编模型与裸机实验，二者分别增加 438 和 386 Star，既不属于通用调度，也不属于代理结果包。注意力的流向仍会被技术跨度与窄需求切开。",
+          "更重要的边界来自证据本身。简介能说明作者如何定位项目，不能说明工作流稳定、权限安全或产出合格；单日涨星也可能来自集中传播。判断是否值得投入，应回到可重复示例、失败处理和长期维护，而不是把一次排名当成采用率。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "12-01 08:05 → 12-02 08:05",
+      "rows": [
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 2123,
+          "stars": 149394,
+          "note": "自有订阅运行多机器人，覆盖桌面移动远程"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1287,
+          "stars": 486058,
+          "note": "用代理逆向分析应用与原生二进制"
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "gain": 873,
+          "stars": 314544,
+          "note": "面向多编码代理的性能优化系统"
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "gain": 762,
+          "stars": 214512,
+          "note": "为代理提供网页与知识接入"
+        },
+        {
+          "repo": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "gain": 751,
+          "stars": 337158,
+          "note": "作者 .agents 目录中的工程师技能"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 677,
+          "stars": 202934,
+          "note": "让代理采用少写代码的资深开发者思路"
+        },
+        {
+          "repo": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything",
+          "gain": 597,
+          "stars": 46921,
+          "note": "先理解软件工作方式，再创作自己的版本"
+        },
+        {
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "gain": 582,
+          "stars": 156945,
+          "note": "为多平台界面提供设计智能技能"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看 Orca 与 OpenGame 的兼容列表是否继续扩张，再核对它们能否公开可重跑的任务示例。若调度入口只停在功能矩阵，而没有权限边界、失败恢复和清晰产出，就把它当作短期关注信号。",
+    "sources": [
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "label": "Graphify-Labs/graphify",
+        "url": "https://github.com/Graphify-Labs/graphify"
+      },
+      {
+        "label": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（12-01 08:05 → 12-02 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-12-01",
+    "issue": 33,
+    "title": "代理能力包开始变成专用工作台",
+    "lede": "今天的高增长仓库里，代理不再只被整理成一篮可复用技能，而是连同逆向、游戏、网页知识和移动运行等任务边界一起打包。技能仍然重要，但读者真正比较的，已经是这些专用工作台能否把一个场景从输入带到可验收结果。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "从技能集合到任务入口",
+        "paragraphs": [
+          "最明显的信号是，项目和简介都开始直接写作业场景。Rea 把目标定为用代理逆向应用行为乃至原生二进制，Craft Anything 把重点放在理解软件如何工作，再制作自己的版本。它们卖的已不是更多提示词，而是一条从理解对象到产出结果的工作路径。",
+          "Orca 也走同一方向。它声称可以运行一组使用自有订阅的机器人，覆盖桌面、移动端和远程运行时；OpenGame 则把多种编码代理接入 Unity 与 Unreal 的游戏制作。能力被放进具体交付物附近，增长因此更容易被理解，也更容易让读者判断是否与自己有关。"
+        ]
+      },
+      {
+        "heading": "专用入口带来广度",
+        "paragraphs": [
+          "主题分布给出了广度证据。当天 claude-code 与 ai-agents 各覆盖 9 个样本仓库，标签对应增量分别为 7104 和 6301；agent-skills 也覆盖 5 个仓库。标签会重叠，不能相加，但多项标签同时靠前，说明关注并非只押在一个孤立的旗舰项目上。",
+          "这更像使用方式变化，而不只是营销词汇换皮。通用技能库仍能提供方法和灵感，却要求读者自己决定何时调用、接到哪一步；专用工作台先把目标、素材和产出方式放在一起，降低了第一次试用的理解成本。热度因此从“收藏一份清单”转向“进入一个任务”。"
+        ]
+      },
+      {
+        "heading": "运行环境也写进产品",
+        "paragraphs": [
+          "专用工作台还要回答代理在哪里执行、能接触什么数据。Orca 把桌面、移动和远程运行时与自有订阅并列，dsh-Go 直接描述手机本机运行与遥控电脑，Firecrawl 则把网页与知识资料接成代理的外部输入。运行位置和资料入口不再只是安装细节。",
+          "对开发者而言，这会改变试用顺序。先确认任务在哪个环境执行、权限从哪里来，再看技能是否足够聪明；同一套技能放在本地、远端或外部知识接入之后，失败恢复与审计成本并不相同。简介能证明作者这样定位，不能证明这些路径已经同样稳定。"
+        ]
+      },
+      {
+        "heading": "热度仍需用结果校正",
+        "paragraphs": [
+          "最强的注意力仍可能来自覆盖面最宽的通用平台。Orca 的增长位居前列，Rea 已有很大的存量却仍在吸引新增关注，但两者简介都没有给出可重复的测试样例、能力上限或失败方式。高增长能证明需求被看见，不能证明逆向和应用运行结果可靠。",
+          "反例同样清楚。VIctory NVIDIA 与 llm.asm 的增量靠前，但前者是面向 NVIDIA RTX 的 Xbox Series 兼容层，后者是纯汇编的模型与裸机实验，并不属于专用代理工作台。当天的主线因此是结构性信号，不是所有涨得快的仓库都被同一叙事吸收。",
+          "值得投入的顺序应是先选一个明确任务，再用仓库文档验证输入、边界与产出；若只剩能力口号，收藏比迁移更合适。一天的数据能指出概念正在成形，不能替读者完成技术尽调，尤其不能把 Star 增长误读为项目质量或实际使用人数。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "11-30 08:05 → 12-01 08:05",
+      "rows": [
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 2203,
+          "stars": 147271,
+          "note": "用自有订阅运行跨端机器人集群"
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+          "gain": 1506,
+          "stars": 10864,
+          "note": "面向 NVIDIA RTX 的 Xbox Series 兼容层"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1446,
+          "stars": 484771,
+          "note": "用代理逆向应用与原生二进制"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 908,
+          "stars": 330782,
+          "note": "代理技能框架与软件开发方法"
+        },
+        {
+          "repo": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "gain": 837,
+          "stars": 336407,
+          "note": "来自作者代理目录的工程技能"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 811,
+          "stars": 202257,
+          "note": "让代理采用少写代码的技能"
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "gain": 798,
+          "stars": 213750,
+          "note": "让代理接入网页与知识资料"
+        },
+        {
+          "repo": "heydamir/unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "gain": 680,
+          "stars": 24248,
+          "note": "把AI味界面改成经过设计的界面"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看 Orca、Rea 与 OpenGame 能否保持增长，并检查它们是否公开可重复的任务示例。再看 Firecrawl 和 dsh-Go 的入口是否继续升温；若专用工作台只剩概念标签，而没有输入、边界与产出的验证路径，就把它当作短期关注信号。",
+    "sources": [
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "label": "morluto/rea",
+        "url": "https://github.com/morluto/rea"
+      },
+      {
+        "label": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（11-30 08:05 → 12-01 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-11-30",
+    "issue": 32,
+    "title": "Agent 工具转入生成后的收尾竞争",
+    "lede": "今天的高增长不只在展示代理还能写什么，也在回答写出来之后怎样少返工。设计修正、代码克制和知识约束同时靠前，但技术奇观仍能凭单个项目抢走注意力。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "从生成走向验收",
+        "paragraphs": [
+          "值得注意的变化是，一批项目的卖点不再停在“生成更多”，而是减少生成后的返工。Ponytail 把最好的代码说成从未写过的代码，Unslop 则直接把有 AI 味的界面改成经过设计的界面。它们都在给代理补上停止条件、审美判断和修正步骤。",
+          "这类需求并不抽象。代理越容易批量产出，命名、布局、交互和多余抽象就越需要被筛掉。Craft Anything 的简介也把重点放在理解软件如何工作、再自行构建，而不是只生成表面相似的结果。当天它增加 472 Star，说明“先理解、再重做”仍有市场。"
+        ]
+      },
+      {
+        "heading": "设计判断开始模块化",
+        "paragraphs": [
+          "更具体的一簇出现在界面质量上。Unslop 面向“看起来像 AI 生成的界面”，UI UX Pro Max Skill 则宣称能为多平台提供设计和交互智能。一个负责修正，一个负责前置指导，方向都是把原本依赖个人品味的判断写成可调用的模块。",
+          "它们同一天分别增加 445 和 380 Star，却不能被当成质量已经过验证。仓库简介只能证明作者如何定位项目，不能证明设计结果真的更好，也不能说明已有多少团队采用。它们是值得试读的信号，不是可以直接相信的质量认证。"
+        ]
+      },
+      {
+        "heading": "上下文先变成约束",
+        "paragraphs": [
+          "如果只看生成端，很容易把问题理解成模型不够强。OpenGame 的定位更接近模板与工作流：它声称能把多种编码代理变成全栈游戏生成器，并提供可重混的游戏。重点不在从空白开始，而在已有素材、开发代理和产出流程之间建立可复用连接。",
+          "Graphify 走向另一端，把代码库、文档、SQL 结构、配置与 PDF 整理成可查询知识图。两者都没有增加一个更会写的模型，而是在整理输入和模板。收尾能力因此也包含前置工作：上下文越清楚，代理越少靠猜测补齐结构，人工复核才有机会落到具体位置。",
+          "这些项目也暴露了一个边界：模板和知识图能缩小搜索范围，却不保证代理理解业务目标。若整理出来的结构本身过时，代理只会更快地依赖旧答案。读者若要试用，应先检查知识如何更新、权限如何划分，以及结果能否被测试，而不是只看调用入口有多顺手。"
+        ]
+      },
+      {
+        "heading": "技术奇观仍是反例",
+        "paragraphs": [
+          "当天最强的两个单点增长提醒我们不要把主线讲得过满。VIctory NVIDIA 描述的是面向 NVIDIA RTX 显卡的 Xbox Series 兼容层，增加 2468 Star；纯汇编项目 llm.asm 也增加了 742 Star。它们提供的是另一种吸引力：把技术跨度直接摆到台前，而不是谈少返工。",
+          "这足以说明样本里同时存在两种增长逻辑：一种把代理做得更像可交付工具，另一种仍奖励罕见的工程演示。一天的数据无法判断哪一种会持续，尤其 Star 只能记录关注。更稳妥的结论是，收尾层已经形成多项目信号，但还没有足够证据宣布它成为行业共识。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "11-29 08:05 → 11-30 08:05",
+      "rows": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+          "gain": 2468,
+          "stars": 9358,
+          "note": "面向 NVIDIA RTX 的 Xbox Series 兼容层"
+        },
+        {
+          "repo": "alesha-pro/llm.asm",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "gain": 742,
+          "stars": 3690,
+          "note": "纯 x86-64 汇编的 LLM 与裸机实验"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 632,
+          "stars": 201446,
+          "note": "让代理像资深开发者般少写代码"
+        },
+        {
+          "repo": "nexu-io/opengame",
+          "url": "https://github.com/nexu-io/opengame",
+          "gain": 571,
+          "stars": 3533,
+          "note": "把编码代理变成全栈游戏生成器"
+        },
+        {
+          "repo": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything",
+          "gain": 472,
+          "stars": 45690,
+          "note": "理解软件工作原理并自行重建"
+        },
+        {
+          "repo": "heydamir/unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "gain": 445,
+          "stars": 23568,
+          "note": "把“AI 味”界面改成有设计感的界面"
+        },
+        {
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "gain": 380,
+          "stars": 155937,
+          "note": "为多平台提供 UI/UX 设计智能"
+        },
+        {
+          "repo": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "gain": 377,
+          "stars": 154994,
+          "note": "把代码、文档等整理成知识图"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看 Unslop、ui-ux-pro-max-skill 与 Ponytail 是否继续同步增长，再看 Graphify 和 Craft Anything 的文档能否展示可复现流程。若热度只剩兼容层或汇编演示，就保留今天为短期信号。",
+    "sources": [
+      {
+        "label": "heydamir/unslop",
+        "url": "https://github.com/heydamir/unslop"
+      },
+      {
+        "label": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "label": "Graphify-Labs/graphify",
+        "url": "https://github.com/Graphify-Labs/graphify"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（11-29 08:05 → 11-30 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-11-29",
+    "issue": 31,
+    "title": "Agent 工具开始争夺运行控制层",
+    "lede": "今天的高增仓库并非都在增加更聪明的提示词。技能框架之外，记忆、安全、知识接入和插件边界正被打包成代理运行所需的基础设施。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "技能包不是终点",
+        "paragraphs": [
+          "先看增长最集中的一层，变化已经不只发生在会不会写提示词。Superpowers 把自己描述为代理技能框架和软件开发方法，ECC 则把技能、直觉、记忆、安全与研究流程放进一套 harness 优化系统。",
+          "这两类项目的共同点不是多提供几条规则，而是试图规定代理怎样获取上下文、何时展开研究、如何避免越界，以及把经验留在何处。关注从可复制的技巧，转向可运行、可约束的流程。ECC 当日增加 641 Star，只是这条线索的一个证据。"
+        ]
+      },
+      {
+        "heading": "知识与插件构成新底座",
+        "paragraphs": [
+          "控制层要真正工作，代理还必须有外部知识入口和稳定的扩展方式。Firecrawl 将自身定位为让代理更聪明的知识基础设施，提供搜索、抓取与数据源接入；DeepSeek Harness 则把一切皆插件写进产品定位。",
+          "这说明增长不只来自给代理加能力，也来自把能力组织成统一接口。抓取、检索、插件和 harness 原本属于不同工程问题，现在被放到同一张部署图里。Firecrawl 增加 632 Star、DeepSeek Harness 增加 385 Star，规模不算同量级，却指向相近问题：接入成本决定代理能否进入真实工作流。"
+        ]
+      },
+      {
+        "heading": "少写代码仍是强卖点",
+        "paragraphs": [
+          "另一条稳定信号是克制。Ponytail 的简介把目标说得很直白：让 AI 代理像房间里最懒的资深开发者那样思考，最好的代码是从未写过的代码。它并不承诺更复杂的生成，而是把少做、少改包装成技能。",
+          "这与 Superpowers 的软件方法、Rea 的逆向理解相互呼应：先弄清系统，再决定是否动手。对开发者而言，这类项目的阅读价值高于直接安装价值，因为真正可复用的不是口号，而是它们如何把调查、验收与停止条件写进流程。Rea 当日增加 1120 Star，表明理解系统仍有很强吸引力。"
+        ]
+      },
+      {
+        "heading": "榜头异常，趋势仍要打折",
+        "paragraphs": [
+          "当天最大的单点增长来自 VIctory-NVIDIA，描述指向 NVIDIA 显卡上的 Xbox Series 兼容层，并给出了分辨率、帧率和帧生成等具体说法。它与代理基础设施没有直接关系，更像游戏兼容话题带来的独立冲高。单日增加 3749 Star，足以改变整张榜单的观感，却不能证明同类项目一起进入主流。",
+          "Mandy 作为 GTA VI 的 Xbox 到 PC 移植界面续作也靠前，但它体量较小，单日跃升更容易被放大。更稳妥的判断是：代理控制层是多项仓库共同出现的结构性信号，游戏兼容是当天的显著噪声。至于这些仓库是否真能长期使用，Star 增量给不出答案，仍需看文档、接口稳定性和实际复现。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "11-28 08:05 → 11-29 08:05",
+      "rows": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+          "gain": 3749,
+          "stars": 6890,
+          "note": "面向 NVIDIA 显卡的 Xbox 兼容层"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1120,
+          "stars": 482240,
+          "note": "用代理逆向分析应用与原生二进制"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 837,
+          "stars": 329130,
+          "note": "代理技能框架与软件开发方法"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 701,
+          "stars": 200814,
+          "note": "引导代理少写代码的资深开发者式技能"
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "gain": 641,
+          "stars": 312491,
+          "note": "整合技能、记忆、安全与研究流程"
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "gain": 632,
+          "stars": 212305,
+          "note": "统一 API 提供搜索、抓取与数据源接入"
+        },
+        {
+          "repo": "ProjectLeonida/mandy",
+          "url": "https://github.com/ProjectLeonida/mandy",
+          "gain": 507,
+          "stars": 3262,
+          "note": "GTA VI 的 Xbox 到 PC 移植界面续作"
+        },
+        {
+          "repo": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "gain": 385,
+          "stars": 288425,
+          "note": "以插件组织一切的 DeepSeek Harness"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天重点看代理基础设施是否继续保持广度：Firecrawl、ECC 与 DeepSeek Harness 若同时维持增长，控制层线索更可信；若只剩首个游戏兼容项目冲高，就把它当作孤立热点，不急着推导行业趋势。",
+    "sources": [
+      {
+        "label": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC"
+      },
+      {
+        "label": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      {
+        "label": "deepseek-ai/deepseek-harness",
+        "url": "https://github.com/deepseek-ai/deepseek-harness"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（11-28 08:05 → 11-29 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-11-28",
+    "issue": 30,
+    "title": "代理工具从生成代码转向理解系统",
+    "lede": "今天的头部增长不再只奖励更会写代码的代理。逆向、规格管理、克制式开发和运行位置同时靠前，指向同一变化：代理正在被要求先理解边界，再执行任务。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "理解系统成了代理的新入口",
+        "paragraphs": [
+          "rea 把目标写成从应用行为一直逆向到原生二进制，craft-anything 则强调理解软件如何工作，再制作自己的版本。两者关注的都不是生成速度，而是能否先拆开一个陌生系统。当天前者以 1370 的增量居首，后者也有 551，说明专业知识仍能形成清晰入口。",
+          "但范围宽不等于能力已经兑现。事实只给出简介和主题，没有覆盖上限、失败方式或测试记录；因此可以把增长读成读者对系统理解的需求，却不能据此认定逆向或复刻已经成熟。是否值得投入，取决于仓库能否交付可复查的分析过程，而不只是给出一个宽泛承诺。"
+        ]
+      },
+      {
+        "heading": "约束正在被做成产品",
+        "paragraphs": [
+          "另一条线索是把“少做”写成能力。ponytail 的简介要让代理像最懒的资深开发者那样思考，并强调最好的代码是从未写过的代码；它当天增加 758。spec-kit 则提供规格驱动开发的起步工具，增加 673。二者共同把评价标准从产出多少，推向动手前是否划清范围。",
+          "这个方法转向有吸引力，也容易停在口号层面。仓库简介没有说明约束如何触发、冲突如何处理，或流程能否适配已有团队。superpowers 和 mattpocock/skills 仍靠前，说明技能框架与工程材料依然是重要入口；但材料被公开，并不等于进入真实工作流后就能稳定复现。"
+        ]
+      },
+      {
+        "heading": "运行位置也开始影响选择",
+        "paragraphs": [
+          "代理工具不只在争桌面窗口。dsh-Go 的简介同时提到在手机本机运行和遥控电脑，当天增加 640；deepseek-harness 把自身概括为“一切都是插件”。一个在扩展执行终端，另一个在强调可组合的运行结构，读者会因此先问代理究竟在哪里跑、能接到哪些环境。",
+          "这会改变试用时的边界。移动端、远端机器和插件入口带来的权限与失败方式并不相同，主题标签也不能替代安装说明。事实能证明这些定位存在，不能证明跨设备体验一致；把运行位置纳入验收清单，比只看一次增长更可靠。"
+        ]
+      },
+      {
+        "heading": "GTA VI 热度是一个清楚反例",
+        "paragraphs": [
+          "前五还有两个 GTA VI 相关仓库。portwatch-vi 说自己在持续追踪社区重编译与模拟进展，当天增加 968；VIctory 则把自己描述为在 PC 上运行 GTA VI 的尝试。它们靠极窄的问题获得明确入口，与今天“先理解系统”的主线互相补充，却不是同一种能力展示。",
+          "追踪器降低复查成本，运行尝试提供想象空间，但两者都没有在事实文件中给出已经完成何种目标的结论。它们更像关注尖峰：目标具体，传播也集中。不能把它扩写成全行业技术突破，也不能因为项目集中出现，就假定它们共享同一原因。"
+        ]
+      },
+      {
+        "heading": "按可核验结果决定是否投入",
+        "paragraphs": [
+          "今天更值得带走的是筛选顺序。面对逆向与理解类项目，先看它是否保留分析过程、能否用同一样本重跑；面对规格与约束类工具，先看规则冲突时是否可解释；面对移动端或插件化代理，先确认权限边界和失败恢复，再看界面是否顺手。",
+          "这并不意味着生成式开发退场。相反，约束、理解与运行位置变热，说明生成能力正在进入需要工程判断的阶段。单日 Star 只能帮助排队，不能代替验收；真正的信号是这些项目能否把模糊承诺变成可重复的结果。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "11-27 08:05 → 11-28 08:05",
+      "rows": [
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1370,
+          "stars": 481120,
+          "note": "代理做应用行为到原生二进制的逆向"
+        },
+        {
+          "repo": "4lwayz/portwatch-vi",
+          "url": "https://github.com/4lwayz/portwatch-vi",
+          "gain": 968,
+          "stars": 6727,
+          "note": "追踪社区重编译与模拟进展"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 820,
+          "stars": 328293,
+          "note": "代理技能框架与软件开发方法"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 758,
+          "stars": 200113,
+          "note": "让代理采用更克制的开发方式"
+        },
+        {
+          "repo": "github/spec-kit",
+          "url": "https://github.com/github/spec-kit",
+          "gain": 673,
+          "stars": 152306,
+          "note": "帮助团队落地规格驱动流程"
+        },
+        {
+          "repo": "ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "gain": 640,
+          "stars": 33308,
+          "note": "手机本机运行并遥控电脑"
+        },
+        {
+          "repo": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything",
+          "gain": 551,
+          "stars": 44674,
+          "note": "理解软件后再制作自己的版本"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看 rea、craft-anything 与规格类工具能否连续靠前，验证“先理解、再执行”是否形成持续关注；再看 GTA VI 相关项目是继续同步升温，还是回到单日尖峰。",
+    "sources": [
+      {
+        "label": "morluto/rea",
+        "url": "https://github.com/morluto/rea"
+      },
+      {
+        "label": "github/spec-kit",
+        "url": "https://github.com/github/spec-kit"
+      },
+      {
+        "label": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（11-27 08:05 → 11-28 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-11-27",
+    "issue": 29,
+    "title": "Agent 技能开始跨代理客户端分发",
+    "lede": "榜首仍被 GTA VI 相关项目抢走，但 Agent 这一侧更值得看的信号是，同一批技能与工具开始同时面向 Claude Code、Codex、Cursor 等客户端。关注点正从“内容能不能复用”推进到“能不能跨宿主复用”。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "榜首尖峰先单独看",
+        "paragraphs": [
+          "当天前五里有两个游戏项目，一个追踪社区重编译与模拟进展，一个自称是让 GTA VI 在 PC 上运行的尝试。portwatch-vi 的增量为 1658，是榜单最高值；但窄目标容易把好奇心压缩成一个明确入口，不能直接代表整个技术生态。",
+          "两个仓库的简介分别描述追踪和尝试，没有给出成功结论。读者能判断它是否与自己的游戏兴趣有关，却无法据此判断可运行范围；把它视为关注尖峰，而不是 Agent 趋势样本，才更符合证据边界。"
+        ]
+      },
+      {
+        "heading": "跨客户端露出正在变清晰",
+        "paragraphs": [
+          "在今天的代理工具里，跨客户端支持已经从标签变成简介里的明确卖点。ECC 面向 Claude Code、Codex、Opencode 与 Cursor 等工具提供代理运行优化；Graphify 则把自身定位为跨 Claude Code、Cursor、Codex 与 Gemini CLI 的代码知识图谱技能。",
+          "设计类技能也在扩大入口。ui-ux-pro-max-skill 强调跨多个平台提供专业界面能力，主题覆盖多个代理工具；ponytail 同样带有 Claude、Claude Code 与 Cursor 规则相关主题。这组定位不再只围绕单一客户端展开。",
+          "这说明技能作者不再只回答“给哪个客户端用”，而是把同一个仓库摆到多个代理入口前。对读者，迁移成本看起来更低；对作者，内容可以在不同客户端之间共享分发。事实能证明这种定位存在，尚不能证明每个入口都同样成熟。"
+        ]
+      },
+      {
+        "heading": "兼容声明不等于兼容验收",
+        "paragraphs": [
+          "支持列表必须和验证分开看。仓库可以列出多个客户端，也可能只是在主题和简介里覆盖多个入口；事实文件没有安装说明、版本记录或测试样本，无法判断同一技能在不同客户端中的权限、触发条件和输出是否一致。",
+          "反例同样存在。superpowers 仍把自己定位为代理技能框架与软件开发方法，mattpocock/skills 强调材料来自作者的 .agents 目录，anthropics/skills 则是 Agent Skills 的公共仓库。它们靠前，说明方法内容本身仍有吸引力，却没有全部把跨客户端支持写成明确承诺。",
+          "因此，今天更像分发方向露出，而非全行业已经统一。claude-code、ai-agents 与 mcp 标签覆盖多个仓库，但一个仓库可同时带多个标签，合计数不能相加，也不能由此推导生态规模。"
+        ]
+      },
+      {
+        "heading": "先从边界清楚的项目试",
+        "paragraphs": [
+          "如果工作流横跨多个代理客户端，ECC 的描述最直接指向这个需求，Graphify 则把跨代码库、文档、SQL、配置与 PDF 的查询作为目标。两者都值得先做小样本试用，检查同一输入在各客户端能否得到可复查结果。",
+          "如果主要做界面，可从 ui-ux-pro-max-skill 的设计能力定位切入，但仍要拿具体页面验证，而不是把“跨平台”当成成品保证。若只固定使用一个客户端，跨端卖点就不是第一优先级，方法框架能否进入现有流程反而更重要。"
+        ]
+      },
+      {
+        "heading": "还没到可以下结论的时候",
+        "paragraphs": [
+          "最大不确定性来自窗口。单日关注变化只能说明读者在关注或收藏，无法区分真实试用、一次传播还是榜单二次曝光；不同仓库存量相差很大，相同的绝对增量也不代表相同的相对速度。",
+          "跨客户端定位今天很集中，但可能只是项目在用更广的标签覆盖入口；GTA VI 尖峰也可能很快回落。下一步应看这些仓库是否连续出现，以及支持列表能否对应到可重复的操作与结果。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "11-26 08:05 → 11-27 08:05",
+      "rows": [
+        {
+          "repo": "4lwayz/portwatch-vi",
+          "url": "https://github.com/4lwayz/portwatch-vi",
+          "gain": 1658,
+          "stars": 5759,
+          "note": "GTA VI PC 运行社区追踪器，每日更新"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1298,
+          "stars": 479750,
+          "note": "用代理逆向应用行为与原生二进制"
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "gain": 915,
+          "stars": 210926,
+          "note": "统一搜索、抓取并提供 550+ 数据源入口"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 878,
+          "stars": 327473,
+          "note": "面向软件开发流程的技能框架与方法论"
+        },
+        {
+          "repo": "Marvisak/VIctory",
+          "url": "https://github.com/Marvisak/VIctory",
+          "gain": 751,
+          "stars": 13346,
+          "note": "尝试在 PC 上运行 GTA VI"
+        },
+        {
+          "repo": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "gain": 715,
+          "stars": 333588,
+          "note": "整理自作者 .agents 目录的工程技能"
+        },
+        {
+          "repo": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything",
+          "gain": 651,
+          "stars": 44123,
+          "note": "理解软件原理并制作自己的版本"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 637,
+          "stars": 199355,
+          "note": "让代理采用更克制的开发方式"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "看跨客户端项目能否连续获得关注，也看它们是否补出各客户端的实际验证路径。若只有标签继续扩散而缺少可重复结果，更适合把它当作分发信号；若 GTA VI 热度回落，也不必据此否定游戏社区。",
+    "sources": [
+      {
+        "label": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC"
+      },
+      {
+        "label": "Graphify-Labs/graphify",
+        "url": "https://github.com/Graphify-Labs/graphify"
+      },
+      {
+        "label": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（11-26 08:05 → 11-27 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
+    "date": "2026-11-26",
+    "issue": 28,
+    "title": "兼容层升温：热度先奖励可运行证明",
+    "lede": "今天的关注不只流向更会写代码的代理，也同时压向“能不能运行、能不能复刻”这类可观察结果。两个 GTA VI 相关仓库、两个平台兼容层和两个逆向项目一起靠前，但 Star 只能证明围观，不能替它们宣布成功。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "两个 GTA VI 项目同时升温",
+        "paragraphs": [
+          "前列出现一组直接对照。VIctory 把自己描述为在 PC 上运行 GTA VI 的尝试，portwatch-vi 则每天跟踪社区重编译与模拟进展。一个用尝试回答结果，另一个用持续记录回答过程，目标都很窄，读者无需先理解整套代理生态就能判断是否与兴趣相符。",
+          "这种配对比单个展示更容易形成关注入口。持续追踪降低复查成本，运行尝试则给出更高的想象空间；但简介没有说明已经运行到哪一步，也没有给成功率和覆盖范围。把两者当成同一项目生态并不准确，它们只是围绕同一目标提供不同层次的观察面。",
+          "两项当天分别出现 1323 和 1278 的增量，接近榜首，却没有证据说明它们共享同一次触发。事实文件没有新闻、版本或发布记录，所以更稳妥的结论是需求表达足够具体，传播原因仍然未知。读者若只想知道有没有进展，追踪器更轻；若要判断技术是否兑现，则必须继续检查代码与结果。"
+        ]
+      },
+      {
+        "heading": "系统兼容层给出清晰边界",
+        "paragraphs": [
+          "同类关注也出现在游戏之外。xcl 把目标写成在 Windows 原生运行 Xbox 主机代码，并说明会重实现系统库、把 RDNA2 着色器重编译为 DXIL；xnulinux 则把 XNU 作为 Linux 内可加载内核模块，提供面向 arm64 Linux 的 macOS 兼容环境。两者都把“兼容”拆到具体边界。",
+          "这比泛泛宣称跨平台更容易评估。一个明确到图形与系统库，另一个明确到内核模块与硬件架构，工程读者可以据此判断风险落在哪一层。对应增长为 498 和 583，说明系统实验在当天并不只是陪跑，但它仍只反映关注，不代表兼容范围已经完整。",
+          "值不值得花时间取决于目的。若想研究平台迁移，先看各自如何定义失败与测试范围；若只寻找可直接使用的替代方案，仓库简介还不足以做决定。兼容层通常牵涉深水区，单凭一句原生运行或兼容环境的描述，不能推出稳定性，更不能推出性能。"
+        ]
+      },
+      {
+        "heading": "逆向与复刻试图补上结构",
+        "paragraphs": [
+          "更大的目标出现在 rea 与 craft-anything。前者用代理逆向从应用行为直到原生二进制，后者强调理解软件如何工作，再制作自己的版本。它们与兼容层都反对只看表面结果，但一个偏向分析现有对象，一个偏向重做实现，不能因名称相似就视为同一路线。",
+          "这种路线对开发者有天然吸引力，因为输出可以被拆成过程、结构与验收样本。rea 的 1363 和 craft-anything 的 648，说明“理解后再做”仍有市场；然而两者都使用范围很宽的表述，事实文件没有覆盖上限、失败模式和维护成本，关注量无法回答这些关键问题。",
+          "对读者而言，先看它是否能交付可复现的分析记录，比看一句逆向或复刻更有意义。还要区分理解现有系统与绕开保护边界，前者更容易形成工程经验，后者则涉及授权和合规，简介没有交代的内容不能自行补全。这个方向值得观察，却不值得因为一天增长就直接采用。"
+        ]
+      },
+      {
+        "heading": "Agent 技能仍是背景但不是全部",
+        "paragraphs": [
+          "技能与代理框架依旧占据多个靠前位置。superpowers 把自己定位为代理技能框架与软件开发方法，mattpocock/skills 提供来自作者 .agents 目录的技能，ponytail 试图让代理采用更克制的开发方式；firecrawl 和 deepseek-harness 则分别提供知识入口与插件化运行思路。",
+          "这提醒我们不要把当天增长写成兼容层的全面胜利。rea 本身也带代理和技能标签，说明逆向工作与代理生态并非互斥；而 GTA VI 相关仓库与内核实验显然属于另一条关注链。真正发生的是多个具体任务同时吸引注意，不是所有项目在同一技术路线上升温。",
+          "筛选时可以按交付物分开：技能仓库看能否进入现有流程，兼容层看能否重复验证目标程序，逆向项目看分析记录是否可复查。Star 高只能说明入口醒目；对懂技术的读者，边界清楚、样本可重复，才比增长曲线更值得花时间。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "11-25 08:05 → 11-26 08:05",
+      "rows": [
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 1363,
+          "stars": 478452,
+          "note": "用代理做应用行为到原生二进制逆向"
+        },
+        {
+          "repo": "Marvisak/VIctory",
+          "url": "https://github.com/Marvisak/VIctory",
+          "gain": 1323,
+          "stars": 12595,
+          "note": "尝试在 PC 上运行 GTA VI"
+        },
+        {
+          "repo": "4lwayz/portwatch-vi",
+          "url": "https://github.com/4lwayz/portwatch-vi",
+          "gain": 1278,
+          "stars": 4101,
+          "note": "每日跟踪社区重编译与模拟进展"
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "gain": 1097,
+          "stars": 210011,
+          "note": "统一搜索、抓取并接入 550 多家数据源"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 812,
+          "stars": 326595,
+          "note": "代理技能框架与软件开发方法"
+        },
+        {
+          "repo": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything",
+          "gain": 648,
+          "stars": 43472,
+          "note": "理解软件并制作自己的版本"
+        },
+        {
+          "repo": "AFK-surf/xnulinux",
+          "url": "https://github.com/AFK-surf/xnulinux",
+          "gain": 583,
+          "stars": 3929,
+          "note": "把 XNU 作为 Linux 可加载内核模块"
+        },
+        {
+          "repo": "xcl-dev/xcl",
+          "url": "https://github.com/xcl-dev/xcl",
+          "gain": 498,
+          "stars": 8311,
+          "note": "在 Windows 原生运行 Xbox 主机代码"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看 GTA VI 相关项目是否继续同步增长，以及系统兼容层能否保持关注；再看 Agent 技能仓的增量是否仍分散。若只剩单日冲高、缺少连续证据，应把它当关注波动而非技术结论。",
+    "sources": [
+      {
+        "label": "morluto/rea",
+        "url": "https://github.com/morluto/rea"
+      },
+      {
+        "label": "4lwayz/portwatch-vi",
+        "url": "https://github.com/4lwayz/portwatch-vi"
+      },
+      {
+        "label": "xcl-dev/xcl",
+        "url": "https://github.com/xcl-dev/xcl"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（11-25 08:05 → 11-26 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
     "date": "2026-11-25",
     "issue": 27,
     "title": "Agent 技能正在变成可复用材料",
