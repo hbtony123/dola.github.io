@@ -1,5 +1,127 @@
 [
   {
+    "date": "2026-12-12",
+    "issue": 38,
+    "title": "增速榜换了问题：代理在哪运行，比会什么更要紧",
+    "lede": "今天的增速榜换了个问题。前三名讨论的不是代理会做什么，而是它能被放在哪里运行：一个把另一套系统搬进 Android，一个把编码工具装进口袋并遥控电脑，还有一个把桌面、移动端与远程运行收进同一层。运行位置正在接替技能，成为新的注意力焦点。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "前三名在问同一个问题",
+        "paragraphs": [
+          "把今天前三名的简介连起来读，会发现它们卖的不是新能力，而是新的落脚点。一个让你在手机上打开另一套系统，一个让你用自己的订阅驱动一群机器人，一个直接写着装进口袋、本地运行、也能遥控电脑。三个项目的语言、体量、主题几乎不搭界，指向却高度一致：代理该在哪里运行，正在被重新讨论。",
+          "主题统计把这个判断放大了。android 单日增量超过七千，参与仓库六个，超过 claude-code 与 ai-agents，是当天最高的一条话题。名次上同样是一道明显的坎：第三名还有两千七百四十，第四名只剩九百三十七，只有前者的三分之一。注意力从能力层挪到运行层，是断层，不是渐变。"
+        ]
+      },
+      {
+        "heading": "手机不是同一种手机",
+        "paragraphs": [
+          "但把前三名笼统说成搬上手机会漏掉关键差别。第一名的主题是虚拟机，强调的是在 Android 里跑另一套系统；第三名带的是 android-app 与 coding-agent，本体是个应用，顺带提供遥控电脑；第二名自己写明覆盖桌面、移动端和远程运行。三条路径的技术假设并不相同，共同的只是同一个抱怨：代理不该只绑在桌面进程里。",
+          "顺着这条还能看到插件主线的延伸。带 dsh-plugin 主题的三个仓库分别来自手机端、主张一切皆插件的项目和逆向工具方向，合计拿到的增量超过除前三名之外榜上任何单项。插件语义能跨设备成立，意味着能力包可以连同运行位置一起迁移，这比单个仓库的排名更值得记住。"
+        ]
+      },
+      {
+        "heading": "技能层让出前排，但没退场",
+        "paragraphs": [
+          "技能与方法方向并没有消失，只是不再领跑。ponytail 主张让代理少写代码，mattpocock/skills 从个人 agents 目录里拿出工程技能，obra/superpowers 讲一套能用的代理方法，affaan-m/ECC 覆盖多个宿主，再加上两个专门收拾界面观感的项目，都还在几百的量级平稳上涨，其中多数仍挂在 claude-code 这类宿主主题下。它们增速稳定，叙事也不再新鲜，今天的变化只在于前排换了人。"
+        ]
+      },
+      {
+        "heading": "读比例比读名次可靠",
+        "paragraphs": [
+          "更难误读的是比例。第一名一天添上四成，存量刚过八千；技能层那些仓库一天多出几百个 Star，换算下来只有千分之几的浮动。同一张表里混着两种时间尺度，只看绝对增量会把平稳读成停滞，把一次事件读成普及。",
+          "这也限制了今天的结论强度。前三名里两个是小体量项目，都可能在下一个窗口回落；后段几百级的增量更像复利。二十四小时窗口对事件最敏感，对趋势最没耐心，所以这一期能确认的是注意力换了方向，还不能确认谁真的被采用了。"
+        ]
+      },
+      {
+        "heading": "几个还不能当结论的信号",
+        "paragraphs": [
+          "最该打折的是那个 HLSL 只读镜像。它的简介只剩一条镜像链接，主题为空，语言写的是 HLSL，事实文件里没有任何关于它做什么的证据。存量一万六千的小仓库，单日几百的涨落本来就在噪声范围内，今天它仍留在前十，但留下和说明问题之间还差一步。",
+          "第七名证据同样稀薄，简介只有一句会随你成长，主题全是通用词，看不出它和榜上其他代理项目差在哪里。游戏学习那个项目基数只有几千，单日几百的增量足以让排名大幅摆动，这种位置对小仓库更像放大器，不是确认。明天更好的判断方式是看它们是否原样留在榜上，而不是看今天排第几。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "12-11 08:05 → 12-12 08:05",
+      "rows": [
+        {
+          "repo": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "gain": 3262,
+          "stars": 8034,
+          "note": "简介只有一句：打开应用即进入 iOS；主题为虚拟机"
+        },
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 3099,
+          "stars": 175748,
+          "note": "用自有订阅跑机器人舰队，覆盖桌面、移动端与远程运行"
+        },
+        {
+          "repo": "ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "gain": 2740,
+          "stars": 46855,
+          "note": "DeepSeek Harness 手机端：本地运行，也能遥控电脑"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 937,
+          "stars": 496663,
+          "note": "从应用行为到原生二进制的逆向工具"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 850,
+          "stars": 209378,
+          "note": "让代理像最懒的资深工程师那样少写代码"
+        },
+        {
+          "repo": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "gain": 630,
+          "stars": 345046,
+          "note": "来自个人 agents 目录的工程技能，主题为空"
+        },
+        {
+          "repo": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "gain": 492,
+          "stars": 270698,
+          "note": "自称会随你成长的代理，功能描述极短"
+        },
+        {
+          "repo": "larpcity/larp",
+          "url": "https://github.com/larpcity/larp",
+          "gain": 490,
+          "stars": 16086,
+          "note": "HLSL 只读镜像仓库，简介与主题均无有效信息"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天先看三件事：第一名能否守住三千量级，还是回落成一次性事件；手机端项目能否连续两天排在前面，而不是只出现一天；dsh-plugin 主题下的仓库数是否继续增加。三项都成立，运行位置这条线才算立住。",
+    "sources": [
+      {
+        "label": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid"
+      },
+      {
+        "label": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go"
+      },
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（12-11 08:05 → 12-12 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
     "date": "2026-12-11",
     "issue": 37,
     "title": "增速榜头号是代理舰队，第二名信号存疑",

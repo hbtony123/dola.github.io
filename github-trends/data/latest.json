@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "is_sample": false,
-  "generated_at": "2026-12-11T08:05:05+08:00",
-  "data_through": "2026-12-11T08:05:05+08:00",
+  "generated_at": "2026-12-12T08:05:05+08:00",
+  "data_through": "2026-12-12T08:05:05+08:00",
   "baseline_ready": true,
   "queries": [
-    "created:>=2026-12-04 stars:>=100",
-    "pushed:>=2026-12-04 stars:>=1000"
+    "created:>=2026-12-05 stars:>=100",
+    "pushed:>=2026-12-05 stars:>=1000"
   ],
   "windows": {
     "24h": {
@@ -26,10 +26,10 @@
             "tutorial-exercises",
             "tutorials"
           ],
-          "stars": 568539,
+          "stars": 568730,
           "updated_at": "2026-11-19T05:32:02Z",
           "why": "Master programming by recreating your favorite technologies from scratch.",
-          "star_gain": 169
+          "star_gain": 191
         },
         {
           "id": 54346799,
@@ -52,10 +52,10 @@
             "resources",
             "software"
           ],
-          "stars": 504169,
-          "updated_at": "2026-12-10T19:30:31Z",
+          "stars": 504343,
+          "updated_at": "2026-12-11T19:46:46Z",
           "why": "A collective list of free APIs",
-          "star_gain": 170
+          "star_gain": 174
         },
         {
           "id": 1209966933,
@@ -85,10 +85,10 @@
             "touhou",
             "typescript"
           ],
-          "stars": 495726,
-          "updated_at": "2026-12-11T00:01:49Z",
+          "stars": 496663,
+          "updated_at": "2026-12-12T00:03:01Z",
           "why": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-          "star_gain": 1025
+          "star_gain": 937
         },
         {
           "id": 28457823,
@@ -113,10 +113,10 @@
             "react",
             "teachers"
           ],
-          "stars": 460150,
-          "updated_at": "2026-12-10T16:51:44Z",
+          "stars": 460188,
+          "updated_at": "2026-12-11T20:17:09Z",
           "why": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-          "star_gain": 25
+          "star_gain": 38
         },
         {
           "id": 13491895,
@@ -131,10 +131,10 @@
             "list",
             "resource"
           ],
-          "stars": 403600,
+          "stars": 403648,
           "updated_at": "2026-12-10T03:17:26Z",
           "why": ":books: Freely available programming books",
-          "star_gain": 40
+          "star_gain": 48
         },
         {
           "id": 1103012935,
@@ -151,10 +151,10 @@
             "own-your-data",
             "personal"
           ],
-          "stars": 395980,
-          "updated_at": "2026-12-11T00:02:52Z",
+          "stars": 396020,
+          "updated_at": "2026-12-12T00:04:56Z",
           "why": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-          "star_gain": 44
+          "star_gain": 40
         },
         {
           "id": 85077558,
@@ -182,10 +182,10 @@
             "software-architect-roadmap",
             "vue-roadmap"
           ],
-          "stars": 373639,
-          "updated_at": "2026-12-10T16:21:03Z",
+          "stars": 373703,
+          "updated_at": "2026-12-11T23:38:25Z",
           "why": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-          "star_gain": 23
+          "star_gain": 64
         },
         {
           "id": 60493101,
@@ -207,10 +207,10 @@
             "software-engineering",
             "study-plan"
           ],
-          "stars": 365617,
+          "stars": 365651,
           "updated_at": "2026-11-07T16:03:02Z",
           "why": "A complete computer science study plan to become a software engineer.",
-          "star_gain": 22
+          "star_gain": 34
         },
         {
           "id": 36633370,
@@ -228,10 +228,10 @@
             "self-hosted",
             "selfhosted"
           ],
-          "stars": 345055,
-          "updated_at": "2026-12-10T23:03:48Z",
+          "stars": 345353,
+          "updated_at": "2026-12-11T14:08:06Z",
           "why": "A list of Free Software network services and web applications which can be hosted on your own servers",
-          "star_gain": 322
+          "star_gain": 298
         },
         {
           "id": 1148788086,
@@ -240,10 +240,10 @@
           "description": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
           "topics": [],
-          "stars": 344416,
-          "updated_at": "2026-12-10T09:16:14Z",
+          "stars": 345046,
+          "updated_at": "2026-12-11T13:50:02Z",
           "why": "Skills for Real Engineers. Straight from my .agents directory.",
-          "star_gain": 795
+          "star_gain": 630
         },
         {
           "id": 21289110,
@@ -259,10 +259,10 @@
             "python-libraries",
             "python-tools"
           ],
-          "stars": 339252,
+          "stars": 339476,
           "updated_at": "2026-12-10T19:51:30Z",
           "why": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-          "star_gain": 177
+          "star_gain": 224
         },
         {
           "id": 1073224795,
@@ -280,10 +280,10 @@
             "subagent-driven-development",
             "superpowers"
           ],
-          "stars": 335989,
-          "updated_at": "2026-12-10T21:57:11Z",
+          "stars": 336443,
+          "updated_at": "2026-12-12T00:03:16Z",
           "why": "An agentic skills framework & software development methodology that works.",
-          "star_gain": 502
+          "star_gain": 454
         },
         {
           "id": 1136590548,
@@ -301,10 +301,10 @@
             "mcp",
             "productivity"
           ],
-          "stars": 320878,
+          "stars": 321348,
           "updated_at": "2026-12-10T04:25:46Z",
           "why": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "star_gain": 650
+          "star_gain": 470
         },
         {
           "id": 1333065091,
@@ -318,10 +318,10 @@
             "dsh",
             "dsh-plugin"
           ],
-          "stars": 293127,
-          "updated_at": "2026-12-05T14:05:59Z",
+          "stars": 293577,
+          "updated_at": "2026-12-11T13:38:09Z",
           "why": "DeepSeek Harness: Everything is a Plugin.",
-          "star_gain": 409
+          "star_gain": 450
         },
         {
           "id": 88011908,
@@ -339,10 +339,10 @@
             "tutorial",
             "webdevelopment"
           ],
-          "stars": 291342,
+          "stars": 291384,
           "updated_at": "2026-12-07T06:42:19Z",
           "why": "Curated list of project-based tutorials",
-          "star_gain": 48
+          "star_gain": 42
         },
         {
           "id": 1024554267,
@@ -365,10 +365,10 @@
             "nous-research",
             "openai"
           ],
-          "stars": 270206,
-          "updated_at": "2026-12-11T00:01:40Z",
+          "stars": 270698,
+          "updated_at": "2026-12-12T00:04:53Z",
           "why": "The agent that grows with you",
-          "star_gain": 536
+          "star_gain": 492
         },
         {
           "id": 2325298,
@@ -377,10 +377,10 @@
           "description": "Linux kernel source tree",
           "language": "C",
           "topics": [],
-          "stars": 257722,
-          "updated_at": "2026-12-10T20:42:22Z",
+          "stars": 257724,
+          "updated_at": "2026-12-11T23:45:22Z",
           "why": "Linux kernel source tree",
-          "star_gain": 98
+          "star_gain": 2
         },
         {
           "id": 10270250,
@@ -396,10 +396,10 @@
             "react",
             "ui"
           ],
-          "stars": 252509,
-          "updated_at": "2026-12-10T22:21:51Z",
+          "stars": 252537,
+          "updated_at": "2026-12-11T23:31:12Z",
           "why": "The library for web and native user interfaces.",
-          "star_gain": 14
+          "star_gain": 28
         },
         {
           "id": 975734319,
@@ -408,10 +408,10 @@
           "description": "The open source coding agent.",
           "language": "TypeScript",
           "topics": [],
-          "stars": 232317,
-          "updated_at": "2026-12-10T23:59:48Z",
+          "stars": 232519,
+          "updated_at": "2026-12-12T00:00:41Z",
           "why": "The open source coding agent.",
-          "star_gain": 251
+          "star_gain": 202
         },
         {
           "id": 63476337,
@@ -435,10 +435,10 @@
             "sorting-algorithms",
             "sorts"
           ],
-          "stars": 226746,
+          "stars": 226763,
           "updated_at": "2026-12-08T10:48:34Z",
           "why": "All Algorithms implemented in Python",
-          "star_gain": 14
+          "star_gain": 17
         },
         {
           "id": 787076358,
@@ -467,10 +467,10 @@
             "web-search",
             "webscraping"
           ],
-          "stars": 219039,
-          "updated_at": "2026-12-10T22:29:24Z",
+          "stars": 219466,
+          "updated_at": "2026-12-11T19:20:37Z",
           "why": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "star_gain": 359
+          "star_gain": 427
         },
         {
           "id": 307260205,
@@ -487,10 +487,10 @@
             "youtube-downloader",
             "yt-dlp"
           ],
-          "stars": 214505,
-          "updated_at": "2026-12-10T23:26:05Z",
+          "stars": 214740,
+          "updated_at": "2026-12-11T22:34:50Z",
           "why": "A feature-rich command-line audio/video downloader",
-          "star_gain": 257
+          "star_gain": 235
         },
         {
           "id": 193215554,
@@ -520,10 +520,10 @@
             "workflow",
             "workflow-automation"
           ],
-          "stars": 213757,
-          "updated_at": "2026-12-10T23:20:47Z",
+          "stars": 213878,
+          "updated_at": "2026-12-11T23:54:41Z",
           "why": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "star_gain": 170
+          "star_gain": 121
         },
         {
           "id": 19415064,
@@ -537,10 +537,10 @@
             "courses",
             "curriculum"
           ],
-          "stars": 212454,
+          "stars": 212745,
           "updated_at": "2026-12-09T03:50:07Z",
           "why": "🎓 Path to a free self-taught education in Computer Science!",
-          "star_gain": 21
+          "star_gain": 291
         },
         {
           "id": 1266797999,
@@ -560,10 +560,10 @@
             "prompt-engineering",
             "yagni"
           ],
-          "stars": 208528,
-          "updated_at": "2026-12-10T22:45:09Z",
+          "stars": 209378,
+          "updated_at": "2026-12-11T23:24:13Z",
           "why": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "star_gain": 649
+          "star_gain": 850
         },
         {
           "id": 1061953414,
@@ -574,10 +574,10 @@
           "topics": [
             "agent-skills"
           ],
-          "stars": 206754,
+          "stars": 207104,
           "updated_at": "2026-12-04T17:29:03Z",
           "why": "Public repository for Agent Skills",
-          "star_gain": 379
+          "star_gain": 350
         },
         {
           "id": 233472199,
@@ -603,10 +603,10 @@
             "windows-10",
             "windows-11"
           ],
-          "stars": 202812,
+          "stars": 202927,
           "updated_at": "2026-11-11T14:30:12Z",
           "why": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
-          "star_gain": 126
+          "star_gain": 115
         },
         {
           "id": 45717250,
@@ -624,10 +624,10 @@
             "python",
             "tensorflow"
           ],
-          "stars": 201389,
-          "updated_at": "2026-12-10T23:41:03Z",
+          "stars": 201314,
+          "updated_at": "2026-12-12T00:05:10Z",
           "why": "An Open Source Machine Learning Framework for Everyone",
-          "star_gain": 12
+          "star_gain": 0
         },
         {
           "id": 888092115,
@@ -644,10 +644,10 @@
             "openai",
             "pdf"
           ],
-          "stars": 200802,
+          "stars": 201005,
           "updated_at": "2026-12-03T04:59:30Z",
           "why": "Python tool for converting files and office documents to Markdown.",
-          "star_gain": 186
+          "star_gain": 203
         },
         {
           "id": 21540759,
@@ -663,10 +663,10 @@
             "golang-library",
             "hacktoberfest"
           ],
-          "stars": 198838,
-          "updated_at": "2026-12-10T14:02:14Z",
+          "stars": 199036,
+          "updated_at": "2026-12-11T23:50:16Z",
           "why": "A curated list of awesome Go frameworks, libraries and software",
-          "star_gain": 160
+          "star_gain": 198
         },
         {
           "id": 41881900,
@@ -681,10 +681,10 @@
             "typescript",
             "visual-studio-code"
           ],
-          "stars": 195587,
-          "updated_at": "2026-12-11T00:04:51Z",
+          "stars": 195539,
+          "updated_at": "2026-12-11T23:55:48Z",
           "why": "Visual Studio Code",
-          "star_gain": 25
+          "star_gain": 0
         },
         {
           "id": 1197021090,
@@ -693,8 +693,8 @@
           "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
           "language": "Rust",
           "topics": [],
-          "stars": 194628,
-          "updated_at": "2026-12-10T09:00:59Z",
+          "stars": 194621,
+          "updated_at": "2026-12-11T22:59:34Z",
           "why": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
           "star_gain": 0
         },
@@ -710,10 +710,10 @@
             "hellogithub",
             "python"
           ],
-          "stars": 194303,
+          "stars": 194502,
           "updated_at": "2026-11-27T12:50:49Z",
           "why": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-          "star_gain": 213
+          "star_gain": 199
         },
         {
           "id": 291137,
@@ -738,10 +738,10 @@
             "zsh",
             "zsh-configuration"
           ],
-          "stars": 191214,
+          "stars": 191168,
           "updated_at": "2026-12-10T19:52:18Z",
           "why": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker...",
-          "star_gain": 17
+          "star_gain": 0
         },
         {
           "id": 658928958,
@@ -765,10 +765,10 @@
             "ollama",
             "qwen"
           ],
-          "stars": 189864,
-          "updated_at": "2026-12-11T00:02:21Z",
+          "stars": 189894,
+          "updated_at": "2026-12-11T23:08:17Z",
           "why": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "star_gain": 111
+          "star_gain": 30
         },
         {
           "id": 614765452,
@@ -798,10 +798,10 @@
             "self-hosted",
             "workflow-automation"
           ],
-          "stars": 188428,
-          "updated_at": "2026-12-11T00:03:19Z",
+          "stars": 188460,
+          "updated_at": "2026-12-11T23:51:57Z",
           "why": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "star_gain": 34
+          "star_gain": 32
         },
         {
           "id": 121395510,
@@ -819,10 +819,10 @@
             "python",
             "system-design"
           ],
-          "stars": 186694,
+          "stars": 186699,
           "updated_at": "2026-11-27T19:44:25Z",
           "why": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-          "star_gain": 3
+          "star_gain": 5
         },
         {
           "id": 14440270,
@@ -877,10 +877,10 @@
             "web-framework",
             "windows"
           ],
-          "stars": 181640,
-          "updated_at": "2026-12-10T23:56:33Z",
+          "stars": 181591,
+          "updated_at": "2026-12-12T00:00:38Z",
           "why": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-          "star_gain": 14
+          "star_gain": 0
         },
         {
           "id": 574523116,
@@ -908,10 +908,10 @@
             "prompts-chat",
             "typescript"
           ],
-          "stars": 179791,
-          "updated_at": "2026-12-10T07:06:46Z",
+          "stars": 179857,
+          "updated_at": "2026-12-11T15:22:07Z",
           "why": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-          "star_gain": 90
+          "star_gain": 66
         },
         {
           "id": 1062897,
@@ -923,42 +923,10 @@
             "git",
             "gitignore"
           ],
-          "stars": 176502,
-          "updated_at": "2026-12-04T21:49:55Z",
+          "stars": 176508,
+          "updated_at": "2026-12-11T21:20:32Z",
           "why": "A collection of useful .gitignore templates",
-          "star_gain": 0
-        },
-        {
-          "id": 2126244,
-          "full_name": "twbs/bootstrap",
-          "url": "https://github.com/twbs/bootstrap",
-          "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-          "language": "JavaScript",
-          "topics": [
-            "bootstrap",
-            "css",
-            "css-framework",
-            "html",
-            "javascript",
-            "sass",
-            "scss"
-          ],
-          "stars": 175184,
-          "updated_at": "2026-12-10T05:55:17Z",
-          "why": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-          "star_gain": 7
-        },
-        {
-          "id": 1075372545,
-          "full_name": "msitarzewski/agency-agents",
-          "url": "https://github.com/msitarzewski/agency-agents",
-          "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
-          "language": "Shell",
-          "topics": [],
-          "stars": 174073,
-          "updated_at": "2026-12-03T17:06:38Z",
-          "why": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
-          "star_gain": 195
+          "star_gain": 6
         },
         {
           "id": 1183888342,
@@ -988,10 +956,42 @@
             "worktrees",
             "yc-backed"
           ],
-          "stars": 172649,
-          "updated_at": "2026-12-11T00:05:05Z",
+          "stars": 175748,
+          "updated_at": "2026-12-12T00:04:50Z",
           "why": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "star_gain": 3315
+          "star_gain": 3099
+        },
+        {
+          "id": 2126244,
+          "full_name": "twbs/bootstrap",
+          "url": "https://github.com/twbs/bootstrap",
+          "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "language": "JavaScript",
+          "topics": [
+            "bootstrap",
+            "css",
+            "css-framework",
+            "html",
+            "javascript",
+            "sass",
+            "scss"
+          ],
+          "stars": 175189,
+          "updated_at": "2026-12-11T06:52:55Z",
+          "why": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "star_gain": 5
+        },
+        {
+          "id": 1075372545,
+          "full_name": "msitarzewski/agency-agents",
+          "url": "https://github.com/msitarzewski/agency-agents",
+          "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
+          "language": "Shell",
+          "topics": [],
+          "stars": 174246,
+          "updated_at": "2026-12-03T17:06:38Z",
+          "why": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
+          "star_gain": 173
         },
         {
           "id": 155220641,
@@ -1020,10 +1020,10 @@
             "transformer",
             "vlm"
           ],
-          "stars": 169776,
-          "updated_at": "2026-12-10T23:21:25Z",
+          "stars": 169729,
+          "updated_at": "2026-12-11T23:52:19Z",
           "why": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-          "star_gain": 49
+          "star_gain": 0
         },
         {
           "id": 721767116,
@@ -1041,10 +1041,10 @@
             "tauri-app",
             "windows"
           ],
-          "stars": 163624,
-          "updated_at": "2026-12-10T17:49:36Z",
+          "stars": 163811,
+          "updated_at": "2026-12-11T23:31:44Z",
           "why": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-          "star_gain": 185
+          "star_gain": 187
         },
         {
           "id": 626805178,
@@ -1073,10 +1073,10 @@
             "skills",
             "workflow"
           ],
-          "stars": 162796,
-          "updated_at": "2026-12-10T23:56:05Z",
+          "stars": 162868,
+          "updated_at": "2026-12-11T22:31:56Z",
           "why": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to...",
-          "star_gain": 59
+          "star_gain": 72
         },
         {
           "id": 1106996539,
@@ -1105,10 +1105,10 @@
             "uikit",
             "windsurf-ai"
           ],
-          "stars": 162186,
+          "stars": 162604,
           "updated_at": "2026-12-10T07:06:18Z",
           "why": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-          "star_gain": 488
+          "star_gain": 418
         },
         {
           "id": 701547123,
@@ -1133,10 +1133,10 @@
             "ui",
             "webui"
           ],
-          "stars": 160755,
-          "updated_at": "2026-12-10T19:24:25Z",
+          "stars": 160840,
+          "updated_at": "2026-12-11T18:09:54Z",
           "why": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "star_gain": 90
+          "star_gain": 85
         },
         {
           "id": 1031912724,
@@ -1165,36 +1165,10 @@
             "tauri",
             "wsl-support"
           ],
-          "stars": 160358,
-          "updated_at": "2026-12-10T14:47:35Z",
+          "stars": 160558,
+          "updated_at": "2026-12-11T23:51:59Z",
           "why": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-          "star_gain": 186
-        },
-        {
-          "id": 132464395,
-          "full_name": "Snailclimb/JavaGuide",
-          "url": "https://github.com/Snailclimb/JavaGuide",
-          "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-          "language": "JavaScript",
-          "topics": [
-            "agent",
-            "ai",
-            "context-engineering",
-            "deepseek",
-            "interview",
-            "java",
-            "mcp",
-            "mysql",
-            "redis",
-            "redisson",
-            "skills",
-            "springai",
-            "system-design"
-          ],
-          "stars": 159846,
-          "updated_at": "2026-12-10T08:23:33Z",
-          "why": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-          "star_gain": 7
+          "star_gain": 200
         },
         {
           "id": 1200597263,
@@ -1224,10 +1198,36 @@
             "skills",
             "tree-sitter"
           ],
-          "stars": 159531,
+          "stars": 159909,
           "updated_at": "2026-12-09T01:27:19Z",
           "why": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deter...",
-          "star_gain": 428
+          "star_gain": 378
+        },
+        {
+          "id": 132464395,
+          "full_name": "Snailclimb/JavaGuide",
+          "url": "https://github.com/Snailclimb/JavaGuide",
+          "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "ai",
+            "context-engineering",
+            "deepseek",
+            "interview",
+            "java",
+            "mcp",
+            "mysql",
+            "redis",
+            "redisson",
+            "skills",
+            "springai",
+            "system-design"
+          ],
+          "stars": 159853,
+          "updated_at": "2026-12-11T11:22:55Z",
+          "why": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+          "star_gain": 7
         },
         {
           "id": 937253475,
@@ -1236,10 +1236,10 @@
           "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and...",
           "language": "TypeScript",
           "topics": [],
-          "stars": 158863,
-          "updated_at": "2026-12-10T22:25:04Z",
+          "stars": 159010,
+          "updated_at": "2026-12-11T19:54:56Z",
           "why": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and...",
-          "star_gain": 176
+          "star_gain": 147
         },
         {
           "id": 599320067,
@@ -1255,10 +1255,10 @@
             "multiagent",
             "react-flow"
           ],
-          "stars": 157216,
-          "updated_at": "2026-12-10T20:54:11Z",
+          "stars": 157247,
+          "updated_at": "2026-12-11T23:09:39Z",
           "why": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-          "star_gain": 32
+          "star_gain": 31
         },
         {
           "id": 111583593,
@@ -1278,10 +1278,10 @@
             "sdl3",
             "virtualdisplay"
           ],
-          "stars": 157068,
-          "updated_at": "2026-12-10T22:26:48Z",
+          "stars": 157131,
+          "updated_at": "2026-12-11T23:53:58Z",
           "why": "Display and control your Android device",
-          "star_gain": 86
+          "star_gain": 63
         },
         {
           "id": 1042367133,
@@ -1298,10 +1298,10 @@
             "spec",
             "spec-driven"
           ],
-          "stars": 154979,
-          "updated_at": "2026-12-10T21:53:35Z",
+          "stars": 155176,
+          "updated_at": "2026-12-11T20:40:56Z",
           "why": "💫 Toolkit to help you get started with SDD or any other process!",
-          "star_gain": 160
+          "star_gain": 197
         },
         {
           "id": 589831718,
@@ -1317,10 +1317,10 @@
             "pytorch",
             "stable-diffusion"
           ],
-          "stars": 150799,
-          "updated_at": "2026-12-10T23:35:31Z",
+          "stars": 150927,
+          "updated_at": "2026-12-11T22:25:21Z",
           "why": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-          "star_gain": 134
+          "star_gain": 128
         },
         {
           "id": 552661142,
@@ -1350,10 +1350,10 @@
             "rag",
             "typescript"
           ],
-          "stars": 150621,
-          "updated_at": "2026-12-10T23:52:20Z",
+          "stars": 150673,
+          "updated_at": "2026-12-11T23:54:23Z",
           "why": "The agent engineering platform.",
-          "star_gain": 35
+          "star_gain": 52
         },
         {
           "id": 770153867,
@@ -1377,10 +1377,10 @@
             "workflow-automation",
             "youtube-shorts"
           ],
-          "stars": 148718,
-          "updated_at": "2026-12-09T10:10:07Z",
+          "stars": 148826,
+          "updated_at": "2026-12-11T23:18:05Z",
           "why": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-          "star_gain": 149
+          "star_gain": 108
         },
         {
           "id": 793375104,
@@ -1394,10 +1394,10 @@
             "python",
             "rag"
           ],
-          "stars": 147565,
-          "updated_at": "2026-12-08T21:44:42Z",
+          "stars": 147655,
+          "updated_at": "2026-12-11T20:29:35Z",
           "why": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-          "star_gain": 106
+          "star_gain": 90
         },
         {
           "id": 157616880,
@@ -1412,10 +1412,10 @@
             "streams",
             "tv"
           ],
-          "stars": 146404,
-          "updated_at": "2026-12-10T14:18:02Z",
+          "stars": 146453,
+          "updated_at": "2026-12-11T19:12:29Z",
           "why": "Collection of publicly available IPTV channels from all over the world",
-          "star_gain": 96
+          "star_gain": 49
         },
         {
           "id": 32484381,
@@ -1427,10 +1427,10 @@
             "awesome-list",
             "free-for-developers"
           ],
-          "stars": 145286,
-          "updated_at": "2026-12-10T15:37:40Z",
+          "stars": 145336,
+          "updated_at": "2026-12-11T19:48:38Z",
           "why": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-          "star_gain": 82
+          "star_gain": 50
         },
         {
           "id": 70107786,
@@ -1454,28 +1454,10 @@
             "universal",
             "vercel"
           ],
-          "stars": 144058,
-          "updated_at": "2026-12-11T00:04:40Z",
+          "stars": 143994,
+          "updated_at": "2026-12-11T23:59:52Z",
           "why": "The React Framework",
           "star_gain": 0
-        },
-        {
-          "id": 1179264259,
-          "full_name": "garrytan/gstack",
-          "url": "https://github.com/garrytan/gstack",
-          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-          "language": "TypeScript",
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "claude-code",
-            "code-review",
-            "codex"
-          ],
-          "stars": 143415,
-          "updated_at": "2026-12-10T23:42:58Z",
-          "why": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-          "star_gain": null
         },
         {
           "id": 1440956372,
@@ -1484,10 +1466,10 @@
           "description": "Craft Anything: understand how any software works, and craft your own.",
           "language": "Rust",
           "topics": [],
-          "stars": 51431,
-          "updated_at": "2026-12-11T00:01:55Z",
+          "stars": 51798,
+          "updated_at": "2026-12-11T23:06:27Z",
           "why": "Craft Anything: understand how any software works, and craft your own.",
-          "star_gain": 379
+          "star_gain": 367
         },
         {
           "id": 1432967563,
@@ -1508,10 +1490,10 @@
             "flutter",
             "llm"
           ],
-          "stars": 44115,
-          "updated_at": "2026-12-10T23:59:48Z",
+          "stars": 46855,
+          "updated_at": "2026-12-11T23:58:24Z",
           "why": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "star_gain": null
+          "star_gain": 2740
         },
         {
           "id": 1438623288,
@@ -1520,10 +1502,10 @@
           "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
           "language": "JavaScript",
           "topics": [],
-          "stars": 28752,
-          "updated_at": "2026-12-10T23:46:25Z",
+          "stars": 29204,
+          "updated_at": "2026-12-11T13:43:48Z",
           "why": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-          "star_gain": 474
+          "star_gain": 452
         },
         {
           "id": 1440705679,
@@ -1532,10 +1514,31 @@
           "description": "Towards a More Autonomous Agent System",
           "language": "TypeScript",
           "topics": [],
-          "stars": 25393,
+          "stars": 25423,
           "updated_at": "2026-11-03T09:29:14Z",
           "why": "Towards a More Autonomous Agent System",
-          "star_gain": 34
+          "star_gain": 30
+        },
+        {
+          "id": 1481116531,
+          "full_name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "language": "Rust",
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf",
+            "mcp",
+            "rust",
+            "step"
+          ],
+          "stars": 18467,
+          "updated_at": "2026-12-11T23:56:28Z",
+          "why": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "star_gain": null
         },
         {
           "id": 1484590534,
@@ -1544,10 +1547,10 @@
           "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
           "language": "HLSL",
           "topics": [],
-          "stars": 15596,
-          "updated_at": "2026-12-10T23:56:35Z",
+          "stars": 16086,
+          "updated_at": "2026-12-12T00:02:11Z",
           "why": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-          "star_gain": 1498
+          "star_gain": 490
         },
         {
           "id": 1426780056,
@@ -1556,10 +1559,10 @@
           "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
           "language": "Kotlin",
           "topics": [],
-          "stars": 14468,
+          "stars": 14543,
           "updated_at": "2026-12-10T12:02:27Z",
           "why": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-          "star_gain": 71
+          "star_gain": 75
         },
         {
           "id": 1439372976,
@@ -1577,10 +1580,10 @@
             "sprite-sheet",
             "vfx"
           ],
-          "stars": 12188,
+          "stars": 12307,
           "updated_at": "2026-11-13T08:43:39Z",
           "why": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-          "star_gain": 128
+          "star_gain": 119
         },
         {
           "id": 1427126014,
@@ -1595,10 +1598,10 @@
             "day-trading",
             "stock-market"
           ],
-          "stars": 11679,
+          "stars": 11793,
           "updated_at": "2026-10-20T14:18:00Z",
           "why": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-          "star_gain": 101
+          "star_gain": 114
         },
         {
           "id": 1438540053,
@@ -1616,21 +1619,49 @@
             "llm",
             "mobile-agent"
           ],
-          "stars": 11221,
-          "updated_at": "2026-12-10T20:56:57Z",
+          "stars": 11277,
+          "updated_at": "2026-12-11T16:39:17Z",
           "why": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-          "star_gain": 64
+          "star_gain": 56
         },
         {
-          "id": 1474889702,
-          "full_name": "nvdriver/nvdriver",
-          "url": "https://github.com/nvdriver/nvdriver",
-          "description": "",
-          "language": "Rust",
+          "id": 1450963843,
+          "full_name": "huami1314/GestaltX",
+          "url": "https://github.com/huami1314/GestaltX",
+          "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+          "language": "Swift",
           "topics": [],
-          "stars": 7944,
-          "updated_at": "2026-12-10T23:56:31Z",
-          "why": "仓库暂未提供简介，先看 README 和最近提交，再判断是否值得跟进。",
+          "stars": 9509,
+          "updated_at": "2026-12-03T05:31:49Z",
+          "why": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+          "star_gain": null
+        },
+        {
+          "id": 1489890511,
+          "full_name": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "description": "Open an app. You're in iOS.",
+          "language": "C++",
+          "topics": [
+            "android",
+            "ios",
+            "virtual-machine"
+          ],
+          "stars": 8034,
+          "updated_at": "2026-12-11T14:28:56Z",
+          "why": "Open an app. You're in iOS.",
+          "star_gain": 3262
+        },
+        {
+          "id": 1480450111,
+          "full_name": "mxhm11cr/WSM",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+          "language": "C++",
+          "topics": [],
+          "stars": 7099,
+          "updated_at": "2026-12-11T22:16:23Z",
+          "why": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
           "star_gain": null
         },
         {
@@ -1651,52 +1682,35 @@
             "reinforcement-learning",
             "rl-environment"
           ],
-          "stars": 5780,
-          "updated_at": "2026-12-10T12:08:04Z",
+          "stars": 6214,
+          "updated_at": "2026-12-11T18:09:00Z",
           "why": "Game-Anything: Play Games. Learn Anything",
-          "star_gain": 1113
+          "star_gain": 434
         },
         {
-          "id": 1473500322,
-          "full_name": "gary23w/f-ck_data_brokers",
-          "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "id": 1491559010,
+          "full_name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "language": "Python",
           "topics": [
-            "ccpa",
+            "abliterated",
             "cli",
-            "data-brokers",
-            "data-deletion",
-            "gdpr",
-            "lgpd",
-            "mcp",
-            "mcp-server",
-            "opt-out",
-            "personal-data",
-            "pipeda",
+            "gguf",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "offline-ai",
+            "ollama",
             "privacy",
-            "privacy-tools",
-            "python"
+            "python",
+            "self-hosted",
+            "uncensored",
+            "uncensored-ai"
           ],
-          "stars": 5265,
-          "updated_at": "2026-12-10T23:18:34Z",
-          "why": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-          "star_gain": null
-        },
-        {
-          "id": 1489890511,
-          "full_name": "tiann/iDroid",
-          "url": "https://github.com/tiann/iDroid",
-          "description": "Open an app. You're in iOS.",
-          "language": "C++",
-          "topics": [
-            "android",
-            "ios",
-            "virtual-machine"
-          ],
-          "stars": 4772,
-          "updated_at": "2026-12-10T23:20:04Z",
-          "why": "Open an app. You're in iOS.",
+          "stars": 4945,
+          "updated_at": "2026-12-10T23:26:39Z",
+          "why": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "star_gain": null
         },
         {
@@ -1709,10 +1723,10 @@
             "algorithmic-trading",
             "claude"
           ],
-          "stars": 4190,
+          "stars": 4353,
           "updated_at": "2026-12-09T10:21:23Z",
           "why": "Curated list of awesome Claude trading resources.",
-          "star_gain": 606
+          "star_gain": 163
         },
         {
           "id": 1490501084,
@@ -1728,49 +1742,57 @@
             "quant-interview",
             "quantitative-finance"
           ],
-          "stars": 3023,
+          "stars": 3427,
           "updated_at": "2026-12-10T17:31:23Z",
           "why": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "star_gain": null
-        },
-        {
-          "id": 1484743156,
-          "full_name": "Covex-Code/covex-neuron",
-          "url": "https://github.com/Covex-Code/covex-neuron",
-          "description": "",
-          "language": "Python",
-          "topics": [],
-          "stars": 2920,
-          "updated_at": "2026-12-10T19:15:55Z",
-          "why": "仓库暂未提供简介，先看 README 和最近提交，再判断是否值得跟进。",
-          "star_gain": 530
+          "star_gain": 404
         }
       ],
       "topics": [
         {
-          "name": "ai-agents",
-          "repo_count": 11,
-          "star_gain": 7528,
+          "name": "android",
+          "repo_count": 6,
+          "star_gain": 7058,
           "representative_repos": [
-            "stablyai/orca",
-            "HKUDS/Game-Anything",
-            "affaan-m/ECC"
+            "tiann/iDroid",
+            "ccch1mneyyy/dsh-Go",
+            "morluto/rea"
           ]
         },
         {
           "name": "claude-code",
-          "repo_count": 9,
-          "star_gain": 7277,
+          "repo_count": 8,
+          "star_gain": 6844,
           "representative_repos": [
             "stablyai/orca",
             "morluto/rea",
-            "affaan-m/ECC"
+            "DietrichGebert/ponytail"
+          ]
+        },
+        {
+          "name": "ai-agents",
+          "repo_count": 11,
+          "star_gain": 6684,
+          "representative_repos": [
+            "stablyai/orca",
+            "DietrichGebert/ponytail",
+            "NousResearch/hermes-agent"
+          ]
+        },
+        {
+          "name": "llm",
+          "repo_count": 17,
+          "star_gain": 6292,
+          "representative_repos": [
+            "ccch1mneyyy/dsh-Go",
+            "DietrichGebert/ponytail",
+            "NousResearch/hermes-agent"
           ]
         },
         {
           "name": "codex",
-          "repo_count": 6,
-          "star_gain": 4953,
+          "repo_count": 5,
+          "star_gain": 4587,
           "representative_repos": [
             "stablyai/orca",
             "NousResearch/hermes-agent",
@@ -1778,29 +1800,19 @@
           ]
         },
         {
-          "name": "uncategorized",
-          "repo_count": 13,
-          "star_gain": 4501,
+          "name": "dsh-plugin",
+          "repo_count": 3,
+          "star_gain": 4127,
           "representative_repos": [
-            "larpcity/larp",
-            "mattpocock/skills",
-            "Covex-Code/covex-neuron"
-          ]
-        },
-        {
-          "name": "llm",
-          "repo_count": 16,
-          "star_gain": 4416,
-          "representative_repos": [
-            "HKUDS/Game-Anything",
-            "affaan-m/ECC",
-            "DietrichGebert/ponytail"
+            "ccch1mneyyy/dsh-Go",
+            "morluto/rea",
+            "deepseek-ai/deepseek-harness"
           ]
         },
         {
           "name": "hermes-agent",
           "repo_count": 2,
-          "star_gain": 3851,
+          "star_gain": 3591,
           "representative_repos": [
             "stablyai/orca",
             "NousResearch/hermes-agent"
@@ -1809,7 +1821,7 @@
         {
           "name": "openclaw",
           "repo_count": 3,
-          "star_gain": 3787,
+          "star_gain": 3517,
           "representative_repos": [
             "stablyai/orca",
             "Graphify-Labs/graphify",
@@ -1819,17 +1831,17 @@
         {
           "name": "automation",
           "repo_count": 5,
-          "star_gain": 3642,
+          "star_gain": 3380,
           "representative_repos": [
             "stablyai/orca",
             "n8n-io/n8n",
-            "wangzan101/Mika"
+            "langgenius/dify"
           ]
         },
         {
           "name": "opencode",
           "repo_count": 2,
-          "star_gain": 3501,
+          "star_gain": 3299,
           "representative_repos": [
             "stablyai/orca",
             "farion1231/cc-switch"
@@ -1838,28 +1850,20 @@
         {
           "name": "pi",
           "repo_count": 2,
-          "star_gain": 3501,
+          "star_gain": 3299,
           "representative_repos": [
             "stablyai/orca",
             "farion1231/cc-switch"
           ]
         },
         {
-          "name": "muse",
-          "repo_count": 2,
-          "star_gain": 3426,
+          "name": "ai-agent",
+          "repo_count": 3,
+          "star_gain": 3288,
           "representative_repos": [
-            "stablyai/orca",
-            "ollama/ollama"
-          ]
-        },
-        {
-          "name": "terminal",
-          "repo_count": 2,
-          "star_gain": 3332,
-          "representative_repos": [
-            "stablyai/orca",
-            "ohmyzsh/ohmyzsh"
+            "ccch1mneyyy/dsh-Go",
+            "NousResearch/hermes-agent",
+            "wangzan101/Mika"
           ]
         }
       ]
@@ -1881,7 +1885,7 @@
             "tutorial-exercises",
             "tutorials"
           ],
-          "stars": 568539,
+          "stars": 568730,
           "updated_at": "2026-11-19T05:32:02Z",
           "why": "Master programming by recreating your favorite technologies from scratch.",
           "star_gain": null
@@ -1907,8 +1911,8 @@
             "resources",
             "software"
           ],
-          "stars": 504169,
-          "updated_at": "2026-12-10T19:30:31Z",
+          "stars": 504343,
+          "updated_at": "2026-12-11T19:46:46Z",
           "why": "A collective list of free APIs",
           "star_gain": null
         },
@@ -1940,8 +1944,8 @@
             "touhou",
             "typescript"
           ],
-          "stars": 495726,
-          "updated_at": "2026-12-11T00:01:49Z",
+          "stars": 496663,
+          "updated_at": "2026-12-12T00:03:01Z",
           "why": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
           "star_gain": null
         },
@@ -1968,8 +1972,8 @@
             "react",
             "teachers"
           ],
-          "stars": 460150,
-          "updated_at": "2026-12-10T16:51:44Z",
+          "stars": 460188,
+          "updated_at": "2026-12-11T20:17:09Z",
           "why": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
           "star_gain": null
         },
@@ -1986,7 +1990,7 @@
             "list",
             "resource"
           ],
-          "stars": 403600,
+          "stars": 403648,
           "updated_at": "2026-12-10T03:17:26Z",
           "why": ":books: Freely available programming books",
           "star_gain": null
@@ -2006,8 +2010,8 @@
             "own-your-data",
             "personal"
           ],
-          "stars": 395980,
-          "updated_at": "2026-12-11T00:02:52Z",
+          "stars": 396020,
+          "updated_at": "2026-12-12T00:04:56Z",
           "why": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
           "star_gain": null
         },
@@ -2037,8 +2041,8 @@
             "software-architect-roadmap",
             "vue-roadmap"
           ],
-          "stars": 373639,
-          "updated_at": "2026-12-10T16:21:03Z",
+          "stars": 373703,
+          "updated_at": "2026-12-11T23:38:25Z",
           "why": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
           "star_gain": null
         },
@@ -2062,7 +2066,7 @@
             "software-engineering",
             "study-plan"
           ],
-          "stars": 365617,
+          "stars": 365651,
           "updated_at": "2026-11-07T16:03:02Z",
           "why": "A complete computer science study plan to become a software engineer.",
           "star_gain": null
@@ -2083,8 +2087,8 @@
             "self-hosted",
             "selfhosted"
           ],
-          "stars": 345055,
-          "updated_at": "2026-12-10T23:03:48Z",
+          "stars": 345353,
+          "updated_at": "2026-12-11T14:08:06Z",
           "why": "A list of Free Software network services and web applications which can be hosted on your own servers",
           "star_gain": null
         },
@@ -2095,8 +2099,8 @@
           "description": "Skills for Real Engineers. Straight from my .agents directory.",
           "language": "Shell",
           "topics": [],
-          "stars": 344416,
-          "updated_at": "2026-12-10T09:16:14Z",
+          "stars": 345046,
+          "updated_at": "2026-12-11T13:50:02Z",
           "why": "Skills for Real Engineers. Straight from my .agents directory.",
           "star_gain": null
         },
@@ -2114,7 +2118,7 @@
             "python-libraries",
             "python-tools"
           ],
-          "stars": 339252,
+          "stars": 339476,
           "updated_at": "2026-12-10T19:51:30Z",
           "why": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
           "star_gain": null
@@ -2135,8 +2139,8 @@
             "subagent-driven-development",
             "superpowers"
           ],
-          "stars": 335989,
-          "updated_at": "2026-12-10T21:57:11Z",
+          "stars": 336443,
+          "updated_at": "2026-12-12T00:03:16Z",
           "why": "An agentic skills framework & software development methodology that works.",
           "star_gain": null
         },
@@ -2156,7 +2160,7 @@
             "mcp",
             "productivity"
           ],
-          "stars": 320878,
+          "stars": 321348,
           "updated_at": "2026-12-10T04:25:46Z",
           "why": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "star_gain": null
@@ -2173,8 +2177,8 @@
             "dsh",
             "dsh-plugin"
           ],
-          "stars": 293127,
-          "updated_at": "2026-12-05T14:05:59Z",
+          "stars": 293577,
+          "updated_at": "2026-12-11T13:38:09Z",
           "why": "DeepSeek Harness: Everything is a Plugin.",
           "star_gain": null
         },
@@ -2194,7 +2198,7 @@
             "tutorial",
             "webdevelopment"
           ],
-          "stars": 291342,
+          "stars": 291384,
           "updated_at": "2026-12-07T06:42:19Z",
           "why": "Curated list of project-based tutorials",
           "star_gain": null
@@ -2220,8 +2224,8 @@
             "nous-research",
             "openai"
           ],
-          "stars": 270206,
-          "updated_at": "2026-12-11T00:01:40Z",
+          "stars": 270698,
+          "updated_at": "2026-12-12T00:04:53Z",
           "why": "The agent that grows with you",
           "star_gain": null
         },
@@ -2232,8 +2236,8 @@
           "description": "Linux kernel source tree",
           "language": "C",
           "topics": [],
-          "stars": 257722,
-          "updated_at": "2026-12-10T20:42:22Z",
+          "stars": 257724,
+          "updated_at": "2026-12-11T23:45:22Z",
           "why": "Linux kernel source tree",
           "star_gain": null
         },
@@ -2251,8 +2255,8 @@
             "react",
             "ui"
           ],
-          "stars": 252509,
-          "updated_at": "2026-12-10T22:21:51Z",
+          "stars": 252537,
+          "updated_at": "2026-12-11T23:31:12Z",
           "why": "The library for web and native user interfaces.",
           "star_gain": null
         },
@@ -2263,8 +2267,8 @@
           "description": "The open source coding agent.",
           "language": "TypeScript",
           "topics": [],
-          "stars": 232317,
-          "updated_at": "2026-12-10T23:59:48Z",
+          "stars": 232519,
+          "updated_at": "2026-12-12T00:00:41Z",
           "why": "The open source coding agent.",
           "star_gain": null
         },
@@ -2290,7 +2294,7 @@
             "sorting-algorithms",
             "sorts"
           ],
-          "stars": 226746,
+          "stars": 226763,
           "updated_at": "2026-12-08T10:48:34Z",
           "why": "All Algorithms implemented in Python",
           "star_gain": null
@@ -2322,8 +2326,8 @@
             "web-search",
             "webscraping"
           ],
-          "stars": 219039,
-          "updated_at": "2026-12-10T22:29:24Z",
+          "stars": 219466,
+          "updated_at": "2026-12-11T19:20:37Z",
           "why": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "star_gain": null
         },
@@ -2342,8 +2346,8 @@
             "youtube-downloader",
             "yt-dlp"
           ],
-          "stars": 214505,
-          "updated_at": "2026-12-10T23:26:05Z",
+          "stars": 214740,
+          "updated_at": "2026-12-11T22:34:50Z",
           "why": "A feature-rich command-line audio/video downloader",
           "star_gain": null
         },
@@ -2375,8 +2379,8 @@
             "workflow",
             "workflow-automation"
           ],
-          "stars": 213757,
-          "updated_at": "2026-12-10T23:20:47Z",
+          "stars": 213878,
+          "updated_at": "2026-12-11T23:54:41Z",
           "why": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
           "star_gain": null
         },
@@ -2392,7 +2396,7 @@
             "courses",
             "curriculum"
           ],
-          "stars": 212454,
+          "stars": 212745,
           "updated_at": "2026-12-09T03:50:07Z",
           "why": "🎓 Path to a free self-taught education in Computer Science!",
           "star_gain": null
@@ -2415,8 +2419,8 @@
             "prompt-engineering",
             "yagni"
           ],
-          "stars": 208528,
-          "updated_at": "2026-12-10T22:45:09Z",
+          "stars": 209378,
+          "updated_at": "2026-12-11T23:24:13Z",
           "why": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "star_gain": null
         },
@@ -2429,7 +2433,7 @@
           "topics": [
             "agent-skills"
           ],
-          "stars": 206754,
+          "stars": 207104,
           "updated_at": "2026-12-04T17:29:03Z",
           "why": "Public repository for Agent Skills",
           "star_gain": null
@@ -2458,7 +2462,7 @@
             "windows-10",
             "windows-11"
           ],
-          "stars": 202812,
+          "stars": 202927,
           "updated_at": "2026-11-11T14:30:12Z",
           "why": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
           "star_gain": null
@@ -2479,8 +2483,8 @@
             "python",
             "tensorflow"
           ],
-          "stars": 201389,
-          "updated_at": "2026-12-10T23:41:03Z",
+          "stars": 201314,
+          "updated_at": "2026-12-12T00:05:10Z",
           "why": "An Open Source Machine Learning Framework for Everyone",
           "star_gain": null
         },
@@ -2499,7 +2503,7 @@
             "openai",
             "pdf"
           ],
-          "stars": 200802,
+          "stars": 201005,
           "updated_at": "2026-12-03T04:59:30Z",
           "why": "Python tool for converting files and office documents to Markdown.",
           "star_gain": null
@@ -2518,8 +2522,8 @@
             "golang-library",
             "hacktoberfest"
           ],
-          "stars": 198838,
-          "updated_at": "2026-12-10T14:02:14Z",
+          "stars": 199036,
+          "updated_at": "2026-12-11T23:50:16Z",
           "why": "A curated list of awesome Go frameworks, libraries and software",
           "star_gain": null
         },
@@ -2536,8 +2540,8 @@
             "typescript",
             "visual-studio-code"
           ],
-          "stars": 195587,
-          "updated_at": "2026-12-11T00:04:51Z",
+          "stars": 195539,
+          "updated_at": "2026-12-11T23:55:48Z",
           "why": "Visual Studio Code",
           "star_gain": null
         },
@@ -2548,8 +2552,8 @@
           "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
           "language": "Rust",
           "topics": [],
-          "stars": 194628,
-          "updated_at": "2026-12-10T09:00:59Z",
+          "stars": 194621,
+          "updated_at": "2026-12-11T22:59:34Z",
           "why": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
           "star_gain": null
         },
@@ -2565,7 +2569,7 @@
             "hellogithub",
             "python"
           ],
-          "stars": 194303,
+          "stars": 194502,
           "updated_at": "2026-11-27T12:50:49Z",
           "why": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
           "star_gain": null
@@ -2593,7 +2597,7 @@
             "zsh",
             "zsh-configuration"
           ],
-          "stars": 191214,
+          "stars": 191168,
           "updated_at": "2026-12-10T19:52:18Z",
           "why": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker...",
           "star_gain": null
@@ -2620,8 +2624,8 @@
             "ollama",
             "qwen"
           ],
-          "stars": 189864,
-          "updated_at": "2026-12-11T00:02:21Z",
+          "stars": 189894,
+          "updated_at": "2026-12-11T23:08:17Z",
           "why": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
           "star_gain": null
         },
@@ -2653,8 +2657,8 @@
             "self-hosted",
             "workflow-automation"
           ],
-          "stars": 188428,
-          "updated_at": "2026-12-11T00:03:19Z",
+          "stars": 188460,
+          "updated_at": "2026-12-11T23:51:57Z",
           "why": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
           "star_gain": null
         },
@@ -2674,7 +2678,7 @@
             "python",
             "system-design"
           ],
-          "stars": 186694,
+          "stars": 186699,
           "updated_at": "2026-11-27T19:44:25Z",
           "why": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
           "star_gain": null
@@ -2732,8 +2736,8 @@
             "web-framework",
             "windows"
           ],
-          "stars": 181640,
-          "updated_at": "2026-12-10T23:56:33Z",
+          "stars": 181591,
+          "updated_at": "2026-12-12T00:00:38Z",
           "why": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
           "star_gain": null
         },
@@ -2763,8 +2767,8 @@
             "prompts-chat",
             "typescript"
           ],
-          "stars": 179791,
-          "updated_at": "2026-12-10T07:06:46Z",
+          "stars": 179857,
+          "updated_at": "2026-12-11T15:22:07Z",
           "why": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
           "star_gain": null
         },
@@ -2778,41 +2782,9 @@
             "git",
             "gitignore"
           ],
-          "stars": 176502,
-          "updated_at": "2026-12-04T21:49:55Z",
+          "stars": 176508,
+          "updated_at": "2026-12-11T21:20:32Z",
           "why": "A collection of useful .gitignore templates",
-          "star_gain": null
-        },
-        {
-          "id": 2126244,
-          "full_name": "twbs/bootstrap",
-          "url": "https://github.com/twbs/bootstrap",
-          "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-          "language": "JavaScript",
-          "topics": [
-            "bootstrap",
-            "css",
-            "css-framework",
-            "html",
-            "javascript",
-            "sass",
-            "scss"
-          ],
-          "stars": 175184,
-          "updated_at": "2026-12-10T05:55:17Z",
-          "why": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-          "star_gain": null
-        },
-        {
-          "id": 1075372545,
-          "full_name": "msitarzewski/agency-agents",
-          "url": "https://github.com/msitarzewski/agency-agents",
-          "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
-          "language": "Shell",
-          "topics": [],
-          "stars": 174073,
-          "updated_at": "2026-12-03T17:06:38Z",
-          "why": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
           "star_gain": null
         },
         {
@@ -2843,9 +2815,41 @@
             "worktrees",
             "yc-backed"
           ],
-          "stars": 172649,
-          "updated_at": "2026-12-11T00:05:05Z",
+          "stars": 175748,
+          "updated_at": "2026-12-12T00:04:50Z",
           "why": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "star_gain": null
+        },
+        {
+          "id": 2126244,
+          "full_name": "twbs/bootstrap",
+          "url": "https://github.com/twbs/bootstrap",
+          "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "language": "JavaScript",
+          "topics": [
+            "bootstrap",
+            "css",
+            "css-framework",
+            "html",
+            "javascript",
+            "sass",
+            "scss"
+          ],
+          "stars": 175189,
+          "updated_at": "2026-12-11T06:52:55Z",
+          "why": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "star_gain": null
+        },
+        {
+          "id": 1075372545,
+          "full_name": "msitarzewski/agency-agents",
+          "url": "https://github.com/msitarzewski/agency-agents",
+          "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
+          "language": "Shell",
+          "topics": [],
+          "stars": 174246,
+          "updated_at": "2026-12-03T17:06:38Z",
+          "why": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with pe...",
           "star_gain": null
         },
         {
@@ -2875,8 +2879,8 @@
             "transformer",
             "vlm"
           ],
-          "stars": 169776,
-          "updated_at": "2026-12-10T23:21:25Z",
+          "stars": 169729,
+          "updated_at": "2026-12-11T23:52:19Z",
           "why": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
           "star_gain": null
         },
@@ -2896,8 +2900,8 @@
             "tauri-app",
             "windows"
           ],
-          "stars": 163624,
-          "updated_at": "2026-12-10T17:49:36Z",
+          "stars": 163811,
+          "updated_at": "2026-12-11T23:31:44Z",
           "why": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
           "star_gain": null
         },
@@ -2928,8 +2932,8 @@
             "skills",
             "workflow"
           ],
-          "stars": 162796,
-          "updated_at": "2026-12-10T23:56:05Z",
+          "stars": 162868,
+          "updated_at": "2026-12-11T22:31:56Z",
           "why": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to...",
           "star_gain": null
         },
@@ -2960,7 +2964,7 @@
             "uikit",
             "windsurf-ai"
           ],
-          "stars": 162186,
+          "stars": 162604,
           "updated_at": "2026-12-10T07:06:18Z",
           "why": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "star_gain": null
@@ -2988,8 +2992,8 @@
             "ui",
             "webui"
           ],
-          "stars": 160755,
-          "updated_at": "2026-12-10T19:24:25Z",
+          "stars": 160840,
+          "updated_at": "2026-12-11T18:09:54Z",
           "why": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
           "star_gain": null
         },
@@ -3020,35 +3024,9 @@
             "tauri",
             "wsl-support"
           ],
-          "stars": 160358,
-          "updated_at": "2026-12-10T14:47:35Z",
+          "stars": 160558,
+          "updated_at": "2026-12-11T23:51:59Z",
           "why": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-          "star_gain": null
-        },
-        {
-          "id": 132464395,
-          "full_name": "Snailclimb/JavaGuide",
-          "url": "https://github.com/Snailclimb/JavaGuide",
-          "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-          "language": "JavaScript",
-          "topics": [
-            "agent",
-            "ai",
-            "context-engineering",
-            "deepseek",
-            "interview",
-            "java",
-            "mcp",
-            "mysql",
-            "redis",
-            "redisson",
-            "skills",
-            "springai",
-            "system-design"
-          ],
-          "stars": 159846,
-          "updated_at": "2026-12-10T08:23:33Z",
-          "why": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
           "star_gain": null
         },
         {
@@ -3079,9 +3057,35 @@
             "skills",
             "tree-sitter"
           ],
-          "stars": 159531,
+          "stars": 159909,
           "updated_at": "2026-12-09T01:27:19Z",
           "why": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deter...",
+          "star_gain": null
+        },
+        {
+          "id": 132464395,
+          "full_name": "Snailclimb/JavaGuide",
+          "url": "https://github.com/Snailclimb/JavaGuide",
+          "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "ai",
+            "context-engineering",
+            "deepseek",
+            "interview",
+            "java",
+            "mcp",
+            "mysql",
+            "redis",
+            "redisson",
+            "skills",
+            "springai",
+            "system-design"
+          ],
+          "stars": 159853,
+          "updated_at": "2026-12-11T11:22:55Z",
+          "why": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
           "star_gain": null
         },
         {
@@ -3091,8 +3095,8 @@
           "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and...",
           "language": "TypeScript",
           "topics": [],
-          "stars": 158863,
-          "updated_at": "2026-12-10T22:25:04Z",
+          "stars": 159010,
+          "updated_at": "2026-12-11T19:54:56Z",
           "why": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and...",
           "star_gain": null
         },
@@ -3110,8 +3114,8 @@
             "multiagent",
             "react-flow"
           ],
-          "stars": 157216,
-          "updated_at": "2026-12-10T20:54:11Z",
+          "stars": 157247,
+          "updated_at": "2026-12-11T23:09:39Z",
           "why": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
           "star_gain": null
         },
@@ -3133,8 +3137,8 @@
             "sdl3",
             "virtualdisplay"
           ],
-          "stars": 157068,
-          "updated_at": "2026-12-10T22:26:48Z",
+          "stars": 157131,
+          "updated_at": "2026-12-11T23:53:58Z",
           "why": "Display and control your Android device",
           "star_gain": null
         },
@@ -3153,8 +3157,8 @@
             "spec",
             "spec-driven"
           ],
-          "stars": 154979,
-          "updated_at": "2026-12-10T21:53:35Z",
+          "stars": 155176,
+          "updated_at": "2026-12-11T20:40:56Z",
           "why": "💫 Toolkit to help you get started with SDD or any other process!",
           "star_gain": null
         },
@@ -3172,8 +3176,8 @@
             "pytorch",
             "stable-diffusion"
           ],
-          "stars": 150799,
-          "updated_at": "2026-12-10T23:35:31Z",
+          "stars": 150927,
+          "updated_at": "2026-12-11T22:25:21Z",
           "why": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
           "star_gain": null
         },
@@ -3205,8 +3209,8 @@
             "rag",
             "typescript"
           ],
-          "stars": 150621,
-          "updated_at": "2026-12-10T23:52:20Z",
+          "stars": 150673,
+          "updated_at": "2026-12-11T23:54:23Z",
           "why": "The agent engineering platform.",
           "star_gain": null
         },
@@ -3232,8 +3236,8 @@
             "workflow-automation",
             "youtube-shorts"
           ],
-          "stars": 148718,
-          "updated_at": "2026-12-09T10:10:07Z",
+          "stars": 148826,
+          "updated_at": "2026-12-11T23:18:05Z",
           "why": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
           "star_gain": null
         },
@@ -3249,8 +3253,8 @@
             "python",
             "rag"
           ],
-          "stars": 147565,
-          "updated_at": "2026-12-08T21:44:42Z",
+          "stars": 147655,
+          "updated_at": "2026-12-11T20:29:35Z",
           "why": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
           "star_gain": null
         },
@@ -3267,8 +3271,8 @@
             "streams",
             "tv"
           ],
-          "stars": 146404,
-          "updated_at": "2026-12-10T14:18:02Z",
+          "stars": 146453,
+          "updated_at": "2026-12-11T19:12:29Z",
           "why": "Collection of publicly available IPTV channels from all over the world",
           "star_gain": null
         },
@@ -3282,8 +3286,8 @@
             "awesome-list",
             "free-for-developers"
           ],
-          "stars": 145286,
-          "updated_at": "2026-12-10T15:37:40Z",
+          "stars": 145336,
+          "updated_at": "2026-12-11T19:48:38Z",
           "why": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
           "star_gain": null
         },
@@ -3309,27 +3313,9 @@
             "universal",
             "vercel"
           ],
-          "stars": 144058,
-          "updated_at": "2026-12-11T00:04:40Z",
+          "stars": 143994,
+          "updated_at": "2026-12-11T23:59:52Z",
           "why": "The React Framework",
-          "star_gain": null
-        },
-        {
-          "id": 1179264259,
-          "full_name": "garrytan/gstack",
-          "url": "https://github.com/garrytan/gstack",
-          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-          "language": "TypeScript",
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "claude-code",
-            "code-review",
-            "codex"
-          ],
-          "stars": 143415,
-          "updated_at": "2026-12-10T23:42:58Z",
-          "why": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
           "star_gain": null
         },
         {
@@ -3339,8 +3325,8 @@
           "description": "Craft Anything: understand how any software works, and craft your own.",
           "language": "Rust",
           "topics": [],
-          "stars": 51431,
-          "updated_at": "2026-12-11T00:01:55Z",
+          "stars": 51798,
+          "updated_at": "2026-12-11T23:06:27Z",
           "why": "Craft Anything: understand how any software works, and craft your own.",
           "star_gain": null
         },
@@ -3363,8 +3349,8 @@
             "flutter",
             "llm"
           ],
-          "stars": 44115,
-          "updated_at": "2026-12-10T23:59:48Z",
+          "stars": 46855,
+          "updated_at": "2026-12-11T23:58:24Z",
           "why": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
           "star_gain": null
         },
@@ -3375,8 +3361,8 @@
           "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
           "language": "JavaScript",
           "topics": [],
-          "stars": 28752,
-          "updated_at": "2026-12-10T23:46:25Z",
+          "stars": 29204,
+          "updated_at": "2026-12-11T13:43:48Z",
           "why": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
           "star_gain": null
         },
@@ -3387,9 +3373,30 @@
           "description": "Towards a More Autonomous Agent System",
           "language": "TypeScript",
           "topics": [],
-          "stars": 25393,
+          "stars": 25423,
           "updated_at": "2026-11-03T09:29:14Z",
           "why": "Towards a More Autonomous Agent System",
+          "star_gain": null
+        },
+        {
+          "id": 1481116531,
+          "full_name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "language": "Rust",
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf",
+            "mcp",
+            "rust",
+            "step"
+          ],
+          "stars": 18467,
+          "updated_at": "2026-12-11T23:56:28Z",
+          "why": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "star_gain": null
         },
         {
@@ -3399,8 +3406,8 @@
           "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
           "language": "HLSL",
           "topics": [],
-          "stars": 15596,
-          "updated_at": "2026-12-10T23:56:35Z",
+          "stars": 16086,
+          "updated_at": "2026-12-12T00:02:11Z",
           "why": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
           "star_gain": null
         },
@@ -3411,7 +3418,7 @@
           "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
           "language": "Kotlin",
           "topics": [],
-          "stars": 14468,
+          "stars": 14543,
           "updated_at": "2026-12-10T12:02:27Z",
           "why": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
           "star_gain": null
@@ -3432,7 +3439,7 @@
             "sprite-sheet",
             "vfx"
           ],
-          "stars": 12188,
+          "stars": 12307,
           "updated_at": "2026-11-13T08:43:39Z",
           "why": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
           "star_gain": null
@@ -3450,7 +3457,7 @@
             "day-trading",
             "stock-market"
           ],
-          "stars": 11679,
+          "stars": 11793,
           "updated_at": "2026-10-20T14:18:00Z",
           "why": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
           "star_gain": null
@@ -3471,21 +3478,49 @@
             "llm",
             "mobile-agent"
           ],
-          "stars": 11221,
-          "updated_at": "2026-12-10T20:56:57Z",
+          "stars": 11277,
+          "updated_at": "2026-12-11T16:39:17Z",
           "why": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
           "star_gain": null
         },
         {
-          "id": 1474889702,
-          "full_name": "nvdriver/nvdriver",
-          "url": "https://github.com/nvdriver/nvdriver",
-          "description": "",
-          "language": "Rust",
+          "id": 1450963843,
+          "full_name": "huami1314/GestaltX",
+          "url": "https://github.com/huami1314/GestaltX",
+          "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+          "language": "Swift",
           "topics": [],
-          "stars": 7944,
-          "updated_at": "2026-12-10T23:56:31Z",
-          "why": "仓库暂未提供简介，先看 README 和最近提交，再判断是否值得跟进。",
+          "stars": 9509,
+          "updated_at": "2026-12-03T05:31:49Z",
+          "why": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+          "star_gain": null
+        },
+        {
+          "id": 1489890511,
+          "full_name": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "description": "Open an app. You're in iOS.",
+          "language": "C++",
+          "topics": [
+            "android",
+            "ios",
+            "virtual-machine"
+          ],
+          "stars": 8034,
+          "updated_at": "2026-12-11T14:28:56Z",
+          "why": "Open an app. You're in iOS.",
+          "star_gain": null
+        },
+        {
+          "id": 1480450111,
+          "full_name": "mxhm11cr/WSM",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+          "language": "C++",
+          "topics": [],
+          "stars": 7099,
+          "updated_at": "2026-12-11T22:16:23Z",
+          "why": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
           "star_gain": null
         },
         {
@@ -3506,52 +3541,35 @@
             "reinforcement-learning",
             "rl-environment"
           ],
-          "stars": 5780,
-          "updated_at": "2026-12-10T12:08:04Z",
+          "stars": 6214,
+          "updated_at": "2026-12-11T18:09:00Z",
           "why": "Game-Anything: Play Games. Learn Anything",
           "star_gain": null
         },
         {
-          "id": 1473500322,
-          "full_name": "gary23w/f-ck_data_brokers",
-          "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "id": 1491559010,
+          "full_name": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "language": "Python",
           "topics": [
-            "ccpa",
+            "abliterated",
             "cli",
-            "data-brokers",
-            "data-deletion",
-            "gdpr",
-            "lgpd",
-            "mcp",
-            "mcp-server",
-            "opt-out",
-            "personal-data",
-            "pipeda",
+            "gguf",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "offline-ai",
+            "ollama",
             "privacy",
-            "privacy-tools",
-            "python"
+            "python",
+            "self-hosted",
+            "uncensored",
+            "uncensored-ai"
           ],
-          "stars": 5265,
-          "updated_at": "2026-12-10T23:18:34Z",
-          "why": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-          "star_gain": null
-        },
-        {
-          "id": 1489890511,
-          "full_name": "tiann/iDroid",
-          "url": "https://github.com/tiann/iDroid",
-          "description": "Open an app. You're in iOS.",
-          "language": "C++",
-          "topics": [
-            "android",
-            "ios",
-            "virtual-machine"
-          ],
-          "stars": 4772,
-          "updated_at": "2026-12-10T23:20:04Z",
-          "why": "Open an app. You're in iOS.",
+          "stars": 4945,
+          "updated_at": "2026-12-10T23:26:39Z",
+          "why": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "star_gain": null
         },
         {
@@ -3564,7 +3582,7 @@
             "algorithmic-trading",
             "claude"
           ],
-          "stars": 4190,
+          "stars": 4353,
           "updated_at": "2026-12-09T10:21:23Z",
           "why": "Curated list of awesome Claude trading resources.",
           "star_gain": null
@@ -3583,21 +3601,9 @@
             "quant-interview",
             "quantitative-finance"
           ],
-          "stars": 3023,
+          "stars": 3427,
           "updated_at": "2026-12-10T17:31:23Z",
           "why": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "star_gain": null
-        },
-        {
-          "id": 1484743156,
-          "full_name": "Covex-Code/covex-neuron",
-          "url": "https://github.com/Covex-Code/covex-neuron",
-          "description": "",
-          "language": "Python",
-          "topics": [],
-          "stars": 2920,
-          "updated_at": "2026-12-10T19:15:55Z",
-          "why": "仓库暂未提供简介，先看 README 和最近提交，再判断是否值得跟进。",
           "star_gain": null
         }
       ],
@@ -3614,7 +3620,7 @@
         },
         {
           "name": "llm",
-          "repo_count": 16,
+          "repo_count": 17,
           "star_gain": null,
           "representative_repos": [
             "affaan-m/ECC",
@@ -3663,16 +3669,6 @@
           ]
         },
         {
-          "name": "claude-code",
-          "repo_count": 9,
-          "star_gain": null,
-          "representative_repos": [
-            "morluto/rea",
-            "affaan-m/ECC",
-            "NousResearch/hermes-agent"
-          ]
-        },
-        {
           "name": "claude",
           "repo_count": 9,
           "star_gain": null,
@@ -3680,6 +3676,16 @@
             "affaan-m/ECC",
             "NousResearch/hermes-agent",
             "DietrichGebert/ponytail"
+          ]
+        },
+        {
+          "name": "claude-code",
+          "repo_count": 8,
+          "star_gain": null,
+          "representative_repos": [
+            "morluto/rea",
+            "affaan-m/ECC",
+            "NousResearch/hermes-agent"
           ]
         },
         {
@@ -3730,7 +3736,7 @@
     "ranking": "window_star_delta",
     "request_authentication": "anonymous_public_api",
     "max_repositories": 80,
-    "previous_24h_snapshot": "2026-12-10T08:05:03+08:00",
+    "previous_24h_snapshot": "2026-12-11T08:05:05+08:00",
     "previous_7d_snapshot": null
   }
 }
