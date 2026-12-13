@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-13",
+    "issue": 39,
+    "title": "AI代理的竞争正从技能转向技能体系",
+    "lede": "今天的增速榜出现了一个新的聚焦点：不再是单一的代理技能火了，而是一整套“技能体系”项目一起抬头。技能的组合、记忆、本能和安全约束开始被当作一个独立层来打包和推广。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "技能体系成为独立赛道",
+        "paragraphs": [
+          "今天的榜单上，mattpocock/skills、affaan-m/ECC、obra/superpowers 和 anthropics/skills 都出现在净增星数前列。它们共同的主题是把“技能”从单个功能点升级成可管理的体系。",
+          "这些项目不再只解决某一项任务，而是在思考如何让代理拥有可复用、可组合、可版本化的技能集合。affaan-m/ECC 提到“本能、记忆、安全和研究优先”，obra/superpowers 强调“面向软件开发方法论”。",
+          "anthropics/skills 是“公开的 Agent Skills 仓库”。这说明开发者开始把注意力从“代理能做什么”转向“代理技能该如何管理与演进”。"
+        ]
+      },
+      {
+        "heading": "运行位置项目依然占据头部",
+        "paragraphs": [
+          "与此同时，榜单前三依然是运行位置相关的项目。tiann/iDroid 把 iOS 体系搬进 Android，作为虚拟机项目运行另一套系统，净增了 2010 星，主题涉及 android、ios 和虚拟机。",
+          "stablyai/orca 主张用自己的订阅在桌面、移动端与远程运行上统摄 Claude Code、Grok、Codex 等机器人舰队，净增了 1972 星。这个多代理调度宿主让多个代理共享同一入口。",
+          "DietrichGebert/ponytail 主打让 AI 代理“像最懒的资深开发者一样思考”，避免写不必要的代码，净增了 1211 星。这款代码生成策略工具减少冗余输出。",
+          "这三个项目分别落在虚拟化运行、多代理调度宿主和代码生成策略上，共同指向同一个信号：代理被放在哪里运行、以什么形式运行，仍然是今天最吸引注意力的维度。"
+        ]
+      },
+      {
+        "heading": "局部信号与不确定性",
+        "paragraphs": [
+          "51bodila/all-uncensored-ai 描述为在本机或手机上部署未经过滤的 AI 模型，主题包含离线 AI、Ollama 等。这个仓库体量较小，涨星可能来自单一话题的短期关注，证据不足以判断其是否代表更广泛的趋势，建议先观察。",
+          "morluto/rea 描述涉及从应用行为到原生二进制的逆向工程，其增长动机不完全透明。mattpocock/skills 描述为“来自我的 .agents 目录”，简介信息有限，也属于先观察的范畴。上述信号不应被过度解读，需要更多天的数据才能确认方向。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "12-12 08:05 → 12-13 08:05",
+      "rows": [
+        {
+          "repo": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "gain": 2010,
+          "stars": 10044,
+          "note": "把 iOS 体系搬进 Android 的虚拟机项目"
+        },
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 1972,
+          "stars": 177720,
+          "note": "用自己的订阅统摄多个代理机器人的宿主层"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 1211,
+          "stars": 210589,
+          "note": "让 AI 代理避免写不必要的代码的工具"
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "gain": 481,
+          "stars": 321829,
+          "note": "代理本能、记忆、安全与研究优先的体系"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 433,
+          "stars": 336876,
+          "note": "面向软件开发的代理技能框架与方法论"
+        },
+        {
+          "repo": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "gain": 327,
+          "stars": 207431,
+          "note": "Anthropic 官方 Agent Skills 仓库"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天重点看技能体系项目的星数是否继续集中上升，以及 iDroid、orca 等运行位置项目的增速是否出现回落或分化。",
+    "sources": [
+      {
+        "label": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid"
+      },
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "label": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（12-12 08:05 → 12-13 08:05，Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
     "date": "2026-12-12",
     "issue": 38,
     "title": "增速榜换了问题：代理在哪运行，比会什么更要紧",
