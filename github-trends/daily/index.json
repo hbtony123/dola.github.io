@@ -1,5 +1,121 @@
 [
   {
+    "date": "2026-12-16",
+    "issue": 40,
+    "title": "claude-code 话题领跑增速，成熟大仓库同步抬头",
+    "lede": "今天的 Star 增速被 claude-code 话题下的 AI 编码 Agent 项目占据，九个仓库合计净增接近五万星。涨星的不只是新面孔，几个百万级大仓库也在同步抬头，说明这是 AI 编码基础设施的类别级关注回升，而非单一新工具的突围。",
+    "reading_time": 6,
+    "sections": [
+      {
+        "heading": "头部被 claude-code 话题包围",
+        "paragraphs": [
+          "claude-code 话题的九个仓库合计净增四万八千零二十三个 Star，遥遥领先于 ai-agents 和 llm 两个话题。其中 stablyai/orca 一家净增一万九千五百七十六个 Star，是当天单仓库涨幅最大的项目。它主张用自己的订阅运行 Claude Code、Grok 等机器人舰队，把多个 Agent 收到一个宿主层，让用户不必在不同工具之间切换。",
+          "这个结果说明开发者注意力正在从单兵工具转向能统摄多个代理的宿主层。单一技能项目的增速已难以独占头部，能把多个 Agent 整合在一起的平台层才更容易聚集关注，这本身就是一类值得关注的信号，值得后续持续追踪。"
+        ]
+      },
+      {
+        "heading": "成熟大仓库也在抬头",
+        "paragraphs": [
+          "涨星榜不全是新项目。morluto/rea 已有五十万零五百六十九个 Star，仍净增六千八百七十二个；mattpocock/skills 三十四万八千两百五十四个 Star，净增五千三百八十八个。这些百万级大仓库每天仍能吸引数千个新关注，说明增长里有成熟项目的持续发酵。",
+          "它们的基础设施地位正在被越来越多开发者重新确认，不再仅仅是新项目的天下。旧仓库只要功能契合当前 Agent 趋势，依然能在增速榜上占有一席之地，说明旧项目也能承接新一轮注意力，这一现象此前并不常见。"
+        ]
+      },
+      {
+        "heading": "信号里也有偶然与不确定",
+        "paragraphs": [
+          "也有需要留疑的地方。stablyai/orca 的涨星远高于第二名，这种悬殊差距可能是一次快照的偶然，能否延续还有待观察。单日数据波动较大，不足以直接判定它已稳坐头把交椅，更不能据此断言它已超越其他竞争对手，结论尚早。",
+          "morluto/rea 的简介写的是“逆向任何东西”，信息比较笼统，它的涨星可能更多反映对逆向工程的泛关注，而非某个明确产品的爆发，证据尚不充分，先观察再下定论更为稳妥，不要过度解读。"
+        ]
+      },
+      {
+        "heading": "值得持续观察",
+        "paragraphs": [
+          "明天重点看两点。一是 claude-code 话题的总净增是否继续领跑，若持续高位则说明 AI 编码 Agent 基础设施进入类别级关注期。二是 stablyai/orca 的涨星能否回落到正常区间，若依然远高于其他项目，则更可能是单一快照异常。",
+          "这两点的进展将决定本期主线是否成立。若 claude-code 话题持续领跑，后续可进一步拆解哪类 Agent 项目在其中贡献最大；若 orca 涨星回落，则本期关注点需相应调整，避免被单日噪声误导，保持判断的谨慎，同时留意 ai-agents 话题是否有追趋迹象。"
+        ]
+      }
+    ],
+    "evidence": {
+      "label": "当天的数字",
+      "window": "",
+      "rows": [
+        {
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "gain": 19576,
+          "stars": 185969,
+          "note": "用订阅运行Claude Code等机器人舰队。"
+        },
+        {
+          "repo": "ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "gain": 15842,
+          "stars": 56723,
+          "note": "DeepSeek Harness移动端运行并远程控制电脑。"
+        },
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "gain": 6872,
+          "stars": 500569,
+          "note": "逆向工程工具，从App行为到原生二进制。"
+        },
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "gain": 6642,
+          "stars": 213917,
+          "note": "让AI Agent像资深开发者一样少写代码。"
+        },
+        {
+          "repo": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "gain": 5388,
+          "stars": 348254,
+          "note": "来自开发者.agents目录的工程技能集合。"
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "gain": 3954,
+          "stars": 323474,
+          "note": "Agent性能优化系统，涵盖技能、本能、安全。"
+        },
+        {
+          "repo": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "gain": 3658,
+          "stars": 273006,
+          "note": "与用户共同成长的AI Agent。"
+        },
+        {
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "gain": 3473,
+          "stars": 338499,
+          "note": "Agentic技能框架与软件开发方法论。"
+        }
+      ],
+      "total_note": "样本为 80 个近期活跃、Star 100 以上的仓库；上面是按 24 小时净增量排序的前几名。"
+    },
+    "watch": "明天继续追踪 claude-code 话题的总净增是否保持领先，以及 stablyai/orca 的涨星是否回落到正常区间。若前者持续高位，说明 AI 编码 Agent 基础设施进入类别级关注期；若后者异常走高，则更可能是单一快照噪声。同时留意 ai-agents 话题是否有追趋之势。",
+    "sources": [
+      {
+        "label": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "label": "morluto/rea",
+        "url": "https://github.com/morluto/rea"
+      },
+      {
+        "label": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      }
+    ],
+    "footnote": "口径：Star 增量 = 相邻两次 GitHub 公开 API 快照的 Star 差值（Asia/Shanghai）。样本为 80 个近期活跃、Star 100 以上的公开仓库，只反映关注变化，不代表项目质量或实际使用人数。"
+  },
+  {
     "date": "2026-12-13",
     "issue": 39,
     "title": "AI代理的竞争正从技能转向技能体系",
