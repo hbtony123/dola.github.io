@@ -857,3 +857,86 @@ h1 {
   .foot-grid { grid-template-columns: 1fr; }
   .foot-base { justify-content: flex-start; }
 }
+
+/* ---------- 首页推荐位：WorkBuddy AI ---------- */
+.promo {
+  position: relative;
+  margin-top: clamp(18px, 3.4vh, 26px);
+  padding: clamp(24px, 4.4vw, 34px) clamp(22px, 4.4vw, 34px);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--glass-radius);
+  box-shadow: var(--shadow-sm);
+}
+.promo .kicker { margin-bottom: 10px; }
+.promo h2 {
+  margin: 0;
+  font-size: clamp(1.3rem, 3.4vw, 1.62rem);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-snug);
+  color: var(--text);
+}
+.promo-lead {
+  margin: 12px 0 0;
+  max-width: var(--measure);
+  font-size: var(--fs-body);
+  line-height: var(--lh-relaxed);
+  color: var(--body);
+  text-wrap: pretty;
+}
+.promo-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px 24px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-body-sm);
+  color: var(--body);
+}
+.promo-list li {
+  position: relative;
+  padding-left: 16px;
+  line-height: var(--lh-body);
+  text-wrap: pretty;
+}
+.promo-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.promo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin: 22px 0 0;
+  font-size: var(--fs-body-sm);
+}
+.promo-actions .link { margin-top: 0; }
+.promo-note {
+  margin: 18px 0 0;
+  max-width: var(--measure);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-body);
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.promo-note a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--accent-line);
+}
+.promo-note a:hover { color: var(--text); text-decoration-color: var(--accent); }
+
+@media print {
+  .promo { background: none !important; border-color: #d8dbe6 !important; box-shadow: none !important; color: #111 !important; }
+  .promo h2, .promo p, .promo li { color: #111 !important; -webkit-text-fill-color: #111 !important; }
+}
