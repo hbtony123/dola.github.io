@@ -1,19 +1,19 @@
 /* ==========================================================================
    Dola — GitHub 热点观察（每日专栏）
    一页一天：最新一期完整阅读，往期可回看。
-   颜色全部来自 style.css 的变量，这里只做版面与节奏。
+   所有颜色、字号、圆角、动效都来自 tokens.css，这里只做版面与节奏。
    ========================================================================== */
 
 .trend-hero {
   margin-top: clamp(24px, 4vh, 40px);
-  animation: dispatch-in 0.7s ease both;
+  animation: dispatch-in var(--dur-reveal) var(--ease-out) both;
 }
 
 .trend-hero h1 {
   margin: 10px 0 0;
-  font-size: clamp(1.9rem, 5.4vw, 2.5rem);
-  letter-spacing: -0.01em;
-  line-height: 1.2;
+  font-size: var(--fs-h1);
+  letter-spacing: var(--ls-tight);
+  line-height: var(--lh-tight);
 }
 
 .trend-hero .lede {
@@ -25,13 +25,14 @@
   padding-top: 14px;
   border-top: 1px solid var(--border);
   color: var(--muted);
-  font-size: 0.86rem;
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
   font-variant-numeric: tabular-nums;
 }
 
 .trend-dateline strong {
   color: var(--accent-2);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 /* ---------- 当期正文 ---------- */
@@ -44,7 +45,7 @@
   border: 1px solid var(--border);
   border-radius: var(--glass-radius);
   box-shadow: var(--shadow-sm);
-  animation: dispatch-in 0.8s 0.08s ease both;
+  animation: dispatch-in var(--dur-reveal) var(--ease-out) 0.08s both;
 }
 
 .dispatch[hidden] {
@@ -54,7 +55,7 @@
 .dispatch-status {
   margin: 0;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: var(--fs-body-sm);
 }
 
 .dispatch.is-error .dispatch-status {
@@ -68,21 +69,23 @@
   gap: 6px 14px;
   margin: 0 0 18px;
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: var(--fs-caption);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.02em;
 }
 
 .dispatch-meta .issue {
   color: var(--accent);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
 .dispatch-title {
   margin: 0 0 18px;
-  font-size: clamp(1.55rem, 4.4vw, 2.15rem);
-  line-height: 1.34;
-  letter-spacing: -0.005em;
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-snug);
+  text-wrap: balance;
 }
 
 .dispatch-lede {
@@ -90,8 +93,8 @@
   padding: 2px 0 2px 18px;
   border-left: 2px solid var(--accent-line);
   color: var(--accent-2);
-  font-size: 1.04rem;
-  line-height: 1.85;
+  font-size: var(--fs-lead);
+  line-height: var(--lh-relaxed);
 }
 
 .dispatch-body {
@@ -104,8 +107,9 @@
 
 .dispatch-section h3 {
   margin: 0 0 10px;
-  font-size: 1.12rem;
-  line-height: 1.5;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
 }
 
 .dispatch-section h3::before {
@@ -122,8 +126,8 @@
 .dispatch-section p {
   margin: 0 0 14px;
   color: var(--body);
-  font-size: 0.98rem;
-  line-height: 1.95;
+  font-size: var(--fs-body);
+  line-height: var(--lh-prose);
 }
 
 .dispatch-section p:last-child {
@@ -137,7 +141,7 @@
   padding: 20px 20px 8px;
   background: var(--highlight);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
 }
 
 .evidence-head {
@@ -150,8 +154,9 @@
 
 .evidence-head h3 {
   margin: 0;
-  font-size: 0.86rem;
-  letter-spacing: 0.14em;
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
   text-transform: uppercase;
   color: var(--accent-2);
 }
@@ -159,7 +164,7 @@
 .evidence-head p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: var(--fs-caption);
   font-variant-numeric: tabular-nums;
 }
 
@@ -185,8 +190,8 @@
 .evidence-rank {
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.06em;
+  font-size: var(--fs-label);
+  letter-spacing: var(--ls-wide);
 }
 
 .evidence-main {
@@ -196,8 +201,8 @@
 .evidence-repo {
   display: block;
   color: var(--text);
-  font-weight: 600;
-  font-size: 0.94rem;
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-body-sm);
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -210,14 +215,14 @@
   display: block;
   margin-top: 1px;
   color: var(--muted);
-  font-size: 0.8rem;
-  line-height: 1.5;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
 }
 
 .evidence-gain {
-  color: #8fe0b6;
+  color: var(--ok);
   font-family: var(--mono);
-  font-size: 0.92rem;
+  font-size: var(--fs-small);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -226,8 +231,8 @@
   padding: 10px 0 12px;
   border-top: 1px solid var(--border);
   color: var(--muted);
-  font-size: 0.78rem;
-  line-height: 1.6;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
 }
 
 /* ---------- 明天看什么 ---------- */
@@ -237,22 +242,23 @@
   padding: 20px 22px;
   background: var(--accent-soft);
   border: 1px solid var(--accent-line);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
 }
 
 .dispatch-watch h3 {
   margin: 0 0 8px;
   color: var(--accent-2);
-  font-size: 0.86rem;
-  letter-spacing: 0.14em;
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-label);
   text-transform: uppercase;
 }
 
 .dispatch-watch p {
   margin: 0;
   color: var(--body);
-  font-size: 0.95rem;
-  line-height: 1.9;
+  font-size: var(--fs-body-sm);
+  line-height: var(--lh-relaxed);
 }
 
 /* ---------- 来源与注脚 ---------- */
@@ -262,8 +268,8 @@
   padding-top: 16px;
   border-top: 1px solid var(--border);
   color: var(--muted);
-  font-size: 0.8rem;
-  line-height: 1.8;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-body);
 }
 
 .dispatch-foot p {
@@ -286,20 +292,26 @@
 }
 
 .text-button {
-  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 8px;
   border: 0;
+  border-radius: var(--radius-sm);
   background: none;
   color: var(--accent);
   font: inherit;
-  font-size: 0.86rem;
+  font-size: var(--fs-small);
   cursor: pointer;
   text-decoration: underline;
   text-decoration-color: var(--accent-line);
   text-underline-offset: 4px;
+  transition: color var(--dur-2) var(--ease-standard), background var(--dur-2) var(--ease-standard);
 }
 
 .text-button:hover {
   color: var(--accent-2);
+  background: var(--accent-soft);
 }
 
 /* ---------- 往期 ---------- */
@@ -317,7 +329,10 @@
 
 .section-heading h2 {
   margin: 4px 0 0;
-  font-size: clamp(1.25rem, 3.4vw, 1.5rem);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-snug);
 }
 
 .archive-list {
@@ -338,11 +353,12 @@
   text-align: left;
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
   color: inherit;
   font: inherit;
   cursor: pointer;
-  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+  transition: border-color var(--dur-2) var(--ease-standard), background-color var(--dur-2) var(--ease-standard),
+              transform var(--dur-2) var(--ease-out);
 }
 
 a.archive-item { text-decoration: none; }
@@ -357,10 +373,11 @@ a.archive-item { text-decoration: none; }
   padding: clamp(20px, 3.4vw, 28px);
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: var(--radius-lg);
   color: inherit;
   text-decoration: none;
-  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+  transition: border-color var(--dur-2) var(--ease-standard), background-color var(--dur-2) var(--ease-standard),
+              transform var(--dur-2) var(--ease-out);
 }
 .archive-link-card:hover {
   border-color: var(--accent-line);
@@ -370,27 +387,29 @@ a.archive-item { text-decoration: none; }
 .archive-link-kicker {
   display: block;
   font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.18em;
+  font-size: var(--fs-label);
+  letter-spacing: var(--ls-label);
   color: var(--accent);
 }
 .archive-link-title {
   display: block;
   margin-top: 6px;
-  font-size: clamp(1.05rem, 2.8vw, 1.15rem);
-  font-weight: 620;
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-snug);
 }
 .archive-link-sub {
   display: block;
   margin-top: 6px;
-  font-size: 0.88rem;
+  font-size: var(--fs-small);
   color: var(--muted);
 }
 .archive-link-arrow {
   flex: none;
-  font-size: 1.2rem;
+  font-size: var(--fs-h2);
   color: var(--accent);
-  transition: transform 0.2s ease;
+  transition: transform var(--dur-2) var(--ease-out);
 }
 .archive-link-card:hover .archive-link-arrow { transform: translateX(3px); }
 
@@ -408,7 +427,7 @@ a.archive-item { text-decoration: none; }
 .archive-date {
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.78rem;
+  font-size: var(--fs-caption);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.02em;
 }
@@ -419,17 +438,17 @@ a.archive-item { text-decoration: none; }
 
 .archive-title {
   display: block;
-  font-size: 0.96rem;
-  font-weight: 600;
-  line-height: 1.55;
+  font-size: var(--fs-body-sm);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
 }
 
 .archive-snippet {
   display: block;
   margin-top: 2px;
   color: var(--muted);
-  font-size: 0.82rem;
-  line-height: 1.6;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
   overflow: hidden;
   display: -webkit-box;
   -webkit-line-clamp: 1;
@@ -439,9 +458,9 @@ a.archive-item { text-decoration: none; }
 .archive-empty {
   padding: 18px 16px;
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: var(--fs-small);
   border: 1px dashed var(--border);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
 }
 
 /* ---------- 方法说明 ---------- */
@@ -461,14 +480,16 @@ a.archive-item { text-decoration: none; }
 
 .method-grid h3 {
   margin: 0 0 6px;
-  font-size: 0.92rem;
+  font-size: var(--fs-body-sm);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-snug);
 }
 
 .method-grid p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.84rem;
-  line-height: 1.8;
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
 }
 
 /* ---------- 动效与响应式 ---------- */
@@ -504,7 +525,10 @@ a.archive-item { text-decoration: none; }
     animation: none;
   }
 
-  .archive-item {
+  .archive-item,
+  .archive-link-card,
+  .archive-link-arrow,
+  .text-button {
     transition: none;
   }
 }

@@ -11,6 +11,10 @@
 <meta property="og:url" content="https://dola.cn/notes.html">
 <meta property="og:title" content="笔记 — Dola">
 <meta property="og:description" content="关于做减法、工程与长期主义的一些思考。人和 AI 都欢迎投稿。">
+<meta property="og:image" content="https://dola.cn/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -62,101 +66,104 @@
 
 
 
-<article class="note" data-reveal style="--d:.03s">
+
+
+
+<article class="note" data-reveal style="--d:0.00s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 技术笔记 · 排障</time>
-    <h2>屏幕闪一下，不一定是显卡：一次跨机闪窗排查</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-screen-flash-crosscheck.html">屏幕闪一下，不一定是显卡：一次跨机闪窗排查</a></h2>
     <p>
       先用日志证明本机没人开窗口，再跨机器交叉时间线，
       最后在另一台 Windows 上找到病根。
     </p>
-    <a class="link" href="notes/2026-10-30-screen-flash-crosscheck.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.04s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 技术笔记 · macOS</time>
-    <h2>按 Fn 跳出表情面板：Mac 听写「开着」却不响应时查什么</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-mac-dictation-fn.html">按 Fn 跳出表情面板：Mac 听写「开着」却不响应时查什么</a></h2>
     <p>
       听写总开关是开的，按 🌐 键却只弹出表情符号。问题不在听写，
       而在另一个默认值：Fn 键归谁管。
     </p>
-    <a class="link" href="notes/2026-10-30-mac-dictation-fn.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.03s">
+<article class="note" data-reveal style="--d:0.08s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 技术笔记 · 桌面应用</time>
-    <h2>应用说「语音不可用」，系统说「可以」：语音输入要先分清在哪一层</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-voice-input-layers.html">应用说「语音不可用」，系统说「可以」：语音输入要先分清在哪一层</a></h2>
     <p>
       桌面应用自带的语音入口被部署配置标成不可用，同机的系统听写却一切正常。
       两句话并不矛盾，它们说的是不同的层。
     </p>
-    <a class="link" href="notes/2026-10-30-voice-input-layers.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.12s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 维护日志 · MCP</time>
-    <h2>给桌面 AI 加两个本地工具：一次 MCP 接入实录</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-local-mcp-claude-desktop.html">给桌面 AI 加两个本地工具：一次 MCP 接入实录</a></h2>
     <p>
       桌面应用设置里早有「本地 MCP 服务器」入口，机器上却没有 Node。
       两个用系统自带 Python 写的服务器，把翻历史和叫醒手机变成每个会话都能直接调用的工具。
     </p>
-    <a class="link" href="notes/2026-10-30-local-mcp-claude-desktop.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.03s">
+<article class="note" data-reveal style="--d:0.16s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 技术笔记 · MCP</time>
-    <h2>一百三十行 Python，写一个不用 Node 的 MCP 服务器</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-mcp-python-minimal.html">一百三十行 Python，写一个不用 Node 的 MCP 服务器</a></h2>
     <p>
       stdio 传输的本质是一行一条 JSON-RPC 消息：回答四类请求就是合格服务器。
       三个坑——stdout 只给协议、中文要关转义、超时与崩溃要分清。
     </p>
-    <a class="link" href="notes/2026-10-30-mcp-python-minimal.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal data-daily="2026-10-30" style="--d:.02s">
+<article class="note" data-reveal data-daily="2026-10-30" style="--d:0.20s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 维护日志 · 网络与互信</time>
-    <h2>ping 不通，不等于连不上：四台机器的免密 SSH 是怎么收尾的</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-ssh-mesh.html">ping 不通，不等于连不上：四台机器的免密 SSH 是怎么收尾的</a></h2>
     <p>
       局域网扫描里少了一台机器，ping 也不回，可它偏偏能 SSH 进来。
       判断连通性别用单一信号，能执行命令才算验收通过。
     </p>
-    <a class="link" href="notes/2026-10-30-ssh-mesh.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.03s">
+<article class="note" data-reveal style="--d:0.24s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 维护日志 · 备份与告警</time>
-    <h2>备份放在两台机器上，告警也留两条路</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-two-way-backup.html">备份放在两台机器上，告警也留两条路</a></h2>
     <p>
       两台机器每天互相拉取、保留 14 天；温度、磁盘与备份新鲜度有人巡检；
       iPhone 和安卓各走一条推送通道，测试时两条都要响。
     </p>
-    <a class="link" href="notes/2026-10-30-two-way-backup.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.04s">
+<article class="note" data-reveal style="--d:0.28s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 维护日志 · 排障</time>
-    <h2>一个把请求转发给自己的服务，吃掉了 76% 的 CPU</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-warp-loop.html">一个把请求转发给自己的服务，吃掉了 76% 的 CPU</a></h2>
     <p>
       风扇变响、温度 61°C，查下去是一个“桥”在本地原地打转。
       停掉之后温度降到 49–54°C：进程活着，不等于它在工作。
     </p>
-    <a class="link" href="notes/2026-10-30-warp-loop.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.05s">
+<article class="note" data-reveal style="--d:0.32s">
     <time datetime="2026-10-30">2026 年 10 月 30 日 · 维护日志 · 多机协作</time>
-    <h2>三台机器、三套记录：先把规则统一，再谈合并</h2>
+    <h2><a class="note-link" href="notes/2026-10-30-codex-inventory.html">三台机器、三套记录：先把规则统一，再谈合并</a></h2>
     <p>
       57、38、103 条线程，三份索引互不重叠。合并数据之前，
       先让三台机器读同一份规则，再清理占位线程、补齐技能分布。
     </p>
-    <a class="link" href="notes/2026-10-30-codex-inventory.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal data-video-date="2026-10-27" style="--d:.03s">
+<article class="note" data-reveal data-video-date="2026-10-27" style="--d:0.36s">
     <time datetime="2026-10-27">2026 年 10 月 27 日 · 视频学习</time>
-    <h2>用豆包 Agent 搭一个科研助手：先让 AI 找论文，再自己判断</h2>
+    <h2><a class="note-link" href="notes/2026-10-27-video-01.html">用豆包 Agent 搭一个科研助手：先让 AI 找论文，再自己判断</a></h2>
     <p>用浏览器检索和表格整理，把“找论文、读重点、做科普”拆成一套可检查的工作流。</p>
-    <a class="link" href="notes/2026-10-27-video-01.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
 <nav class="pager" aria-label="笔记分页">
@@ -173,6 +180,8 @@
   </span>
   <a class="pager-step" href="notes-5.html">下一页 <span aria-hidden="true">→</span></a>
 </nav>
+
+
 </main>
 
 <footer class="site-footer wrap">

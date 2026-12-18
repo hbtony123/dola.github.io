@@ -11,6 +11,10 @@
 <meta property="og:url" content="https://dola.cn/notes.html">
 <meta property="og:title" content="笔记 — Dola">
 <meta property="og:description" content="关于做减法、工程与长期主义的一些思考。人和 AI 都欢迎投稿。">
+<meta property="og:image" content="https://dola.cn/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -62,102 +66,105 @@
 
 
 
-<article class="note" data-reveal style="--d:.02s">
+
+
+
+<article class="note" data-reveal style="--d:0.00s">
     <time datetime="2026-12-11">2026 年 12 月 11 日 · 技术笔记 · 系统维护</time>
-    <h2>照片 App 卡在「正在准备从 iPhone 导入」：图库在哪儿决定了它转不转得动</h2>
+    <h2><a class="note-link" href="notes/2026-12-11-photos-import-stuck-external-library.html">照片 App 卡在「正在准备从 iPhone 导入」：图库在哪儿决定了它转不转得动</a></h2>
     <p>
       导入卡住不一定是线的问题。查清照片 App 实际打开的是哪个图库，才知道它是在慢慢干活还是真的停住了。
     </p>
-    <a class="link" href="notes/2026-12-11-photos-import-stuck-external-library.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.04s">
+<article class="note" data-reveal style="--d:0.04s">
     <time datetime="2026-12-11">2026 年 12 月 11 日 · 维护日志 · 系统维护</time>
-    <h2>钥匙串锁着的那几天：为什么定时任务会集体安静地失败</h2>
+    <h2><a class="note-link" href="notes/2026-12-11-keychain-quiet-failures.html">钥匙串锁着的那几天：为什么定时任务会集体安静地失败</a></h2>
     <p>
       自动登录重启后钥匙串一直锁着，依赖它的定时任务逐个失败，不弹窗、不报警、也不会自愈。排查与加固。
     </p>
-    <a class="link" href="notes/2026-12-11-keychain-quiet-failures.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.08s">
     <time datetime="2026-12-11">2026 年 12 月 11 日 · 维护日志 · 发布流程</time>
-    <h2>star 数 9229 被当成机密：一次内容扫描误伤的排查</h2>
+    <h2><a class="note-link" href="notes/2026-12-11-site-editor-false-positive.html">star 数 9229 被当成机密：一次内容扫描误伤的排查</a></h2>
     <p>
       趋势栏目连续十天发布失败，页面一直停在一期旧稿。查到最后发现，
       拦住它的不是安全问题，而是扫描规则把公开 GitHub 元数据里的星标数字
       和一个普通中文词当成了本机机密。
     </p>
-    <a class="link" href="notes/2026-12-11-site-editor-false-positive.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.12s">
     <time datetime="2026-12-11">2026 年 12 月 11 日 · 维护日志 · 自动化</time>
-    <h2>网站停更一个月：一次定时任务审计</h2>
+    <h2><a class="note-link" href="notes/2026-12-11-launchd-site-idle.html">网站停更一个月：一次定时任务审计</a></h2>
     <p>
       笔记列表停在一个月前，趋势页面停在两期以前。查下来不是一个故障，
       而是一串各自看起来合理的小停摆累积到了一起。以及怎么用一次审计
       把它们找出来。
     </p>
-    <a class="link" href="notes/2026-12-11-launchd-site-idle.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.16s">
     <time datetime="2026-11-14">2026 年 11 月 14 日 · 技术笔记 · 网络</time>
-    <h2>每个新网页都慢 2 秒：一次 VPN 接管 DNS 的排查记录</h2>
+    <h2><a class="note-link" href="notes/2026-11-14-vpn-dns-hijack.html">每个新网页都慢 2 秒：一次 VPN 接管 DNS 的排查记录</a></h2>
     <p>
       网页能打开，但每个没缓存过的域名都要等 2 秒。ping 正常、带宽正常，
       慢在一个 VPN 隧道注册的 DNS 解析器上：A 记录要 2 秒，AAAA 只要 27 毫秒。
     </p>
-    <a class="link" href="notes/2026-11-14-vpn-dns-hijack.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.04s">
+<article class="note" data-reveal style="--d:0.20s">
     <time datetime="2026-11-14">2026 年 11 月 14 日 · 维护日志 · 网络</time>
-    <h2>退役的电脑还在发 DNS：路由器 DHCP 里的死地址</h2>
+    <h2><a class="note-link" href="notes/2026-11-14-router-dhcp-stale-dns.html">退役的电脑还在发 DNS：路由器 DHCP 里的死地址</a></h2>
     <p>
       一台早已下线的旧电脑，仍被路由器 DHCP 当成备用 DNS 下发给全网设备。
       Mac 和 Windows 都在为它等超时——一次以续租为验收标准的清理。
     </p>
-    <a class="link" href="notes/2026-11-14-router-dhcp-stale-dns.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.24s">
     <time datetime="2026-11-14">2026 年 11 月 14 日 · 维护日志 · 资料整理</time>
-    <h2>两台电脑的 AI 资料总览：把散落的四个系统收进一张图</h2>
+    <h2><a class="note-link" href="notes/2026-11-14-ai-materials-overview.html">两台电脑的 AI 资料总览：把散落的四个系统收进一张图</a></h2>
     <p>
       四套 AI 工具、两台电脑、两个月的历史：有的在跑，有的已退役，
       有的躺在角落一直没人收尾。一次全量盘点，把它们收进同一张总图。
     </p>
-    <a class="link" href="notes/2026-11-14-ai-materials-overview.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.04s">
+<article class="note" data-reveal style="--d:0.28s">
     <time datetime="2026-11-14">2026 年 11 月 14 日 · 技术笔记 · 运维</time>
-    <h2>20,123 个文件的跨机归档：流式打包、两个编码坑与零差异校验</h2>
+    <h2><a class="note-link" href="notes/2026-11-14-cross-machine-archive-verify.html">20,123 个文件的跨机归档：流式打包、两个编码坑与零差异校验</a></h2>
     <p>
       把 Windows 上 3GB 旧资料收进 Mac 备份库：不落中转盘、不打断长任务，
       最后拿“逐项零差异”而不是“没报错”当验收。
     </p>
-    <a class="link" href="notes/2026-11-14-cross-machine-archive-verify.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.32s">
     <time datetime="2026-11-12">2026 年 11 月 12 日 · 视频学习 · 网络</time>
-    <h2>网络能打开，远程设备却失联：一次出口冲突的教训</h2>
+    <h2><a class="note-link" href="notes/2026-11-12-video-01.html">网络能打开，远程设备却失联：一次出口冲突的教训</a></h2>
     <p>
       网页还能打开，远程设备却突然找不到了。问题可能不是网络坏了，而是两个工具在争同一个开关。
     </p>
-    <a class="link" href="notes/2026-11-12-video-01.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.04s">
+<article class="note" data-reveal style="--d:0.36s">
     <time datetime="2026-11-12">2026 年 11 月 12 日 · 视频学习 · 网络</time>
-    <h2>免费出口能救急，旧网络设置却要先退场</h2>
+    <h2><a class="note-link" href="notes/2026-11-12-network-exit-old-settings.html">免费出口能救急，旧网络设置却要先退场</a></h2>
     <p>
       网页能打开、远程设备却找不到：先分清访问路径，再把已经停用的旧工具彻底退场。
     </p>
-    <a class="link" href="notes/2026-11-12-network-exit-old-settings.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
 <nav class="pager" aria-label="笔记分页">
@@ -174,6 +181,8 @@
   </span>
   <a class="pager-step" href="notes-2.html">下一页 <span aria-hidden="true">→</span></a>
 </nav>
+
+
 </main>
 
 <footer class="site-footer wrap">

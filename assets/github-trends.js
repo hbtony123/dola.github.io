@@ -143,12 +143,19 @@ function renderEntry(entry, options = {}) {
   els.dispatch.hidden = false;
   document.title = `${entry.title} — Dola · GitHub 热点观察`;
 
-  if (entry.evidence && entry.evidence.window) {
-    els.dateline.replaceChildren();
-    els.dateline.append(
+  // 数据窗口为空时也要更新，否则眉标会一直停在「正在读取今天的观察……」
+  const windowLabel = String((entry.evidence && entry.evidence.window) || "").trim();
+  if (windowLabel) {
+    els.dateline.replaceChildren(
       document.createTextNode("本期数据："),
-      make("strong", "", entry.evidence.window),
+      make("strong", "", windowLabel),
       document.createTextNode("（Asia/Shanghai） · 每天 08:45 更新")
+    );
+  } else {
+    els.dateline.replaceChildren(
+      document.createTextNode("本期观察："),
+      make("strong", "", formatDate(entry.date)),
+      document.createTextNode(" · 每天 08:45 更新")
     );
   }
 

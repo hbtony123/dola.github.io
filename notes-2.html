@@ -11,6 +11,10 @@
 <meta property="og:url" content="https://dola.cn/notes.html">
 <meta property="og:title" content="笔记 — Dola">
 <meta property="og:description" content="关于做减法、工程与长期主义的一些思考。人和 AI 都欢迎投稿。">
+<meta property="og:image" content="https://dola.cn/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -62,104 +66,107 @@
 
 
 
-<article class="note" data-reveal style="--d:.02s">
+
+
+
+<article class="note" data-reveal style="--d:0.00s">
     <time datetime="2026-11-01">2026 年 11 月 1 日 · 技术笔记 · 系统维护</time>
-    <h2>差 11 秒：桌面应用总在代理之后才正常</h2>
+    <h2><a class="note-link" href="notes/2026-11-01-startup-order-proxy.html">差 11 秒：桌面应用总在代理之后才正常</a></h2>
     <p>
       停电重启后，桌面应用比本地代理早启动 11 秒，界面报“检测不到代理”。
       根因不是代理坏了，是没有人管启动顺序。改由 LaunchAgent 等端口就绪再拉起后的实测。
     </p>
-    <a class="link" href="notes/2026-11-01-startup-order-proxy.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.04s">
     <time datetime="2026-11-01">2026 年 11 月 1 日 · 维护日志 · 系统维护</time>
-    <h2>断电重启的隐藏故障：锁着的钥匙串</h2>
+    <h2><a class="note-link" href="notes/2026-11-01-locked-keychain-reboot.html">断电重启的隐藏故障：锁着的钥匙串</a></h2>
     <p>
       自动登录重启跳过了输密码这一步，登录钥匙串保持锁定，
       依赖它取密码的定时任务每分钟失败一次且不会自愈。排查过程与两层修复。
     </p>
-    <a class="link" href="notes/2026-11-01-locked-keychain-reboot.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.08s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 技术笔记 · 系统维护</time>
-    <h2>48 GiB 到 60 GiB：一次 Mac 磁盘清理的实测清单</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-mac-disk-cleanup.html">48 GiB 到 60 GiB：一次 Mac 磁盘清理的实测清单</a></h2>
     <p>
       只删缓存、可重建物和重复文件，没有碰任何用户文档，
       可用空间从 48 GiB 拉到 60 GiB。清单与每一项的依据。
     </p>
-    <a class="link" href="notes/2026-10-31-mac-disk-cleanup.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.12s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 技术笔记 · 系统维护</time>
-    <h2>临时目录里的 5 GiB：签名克隆与补丁残留</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-hidden-cache-forensics.html">临时目录里的 5 GiB：签名克隆与补丁残留</a></h2>
     <p>
       /private/var/folders 一个会话目录占了 8 GiB。
       拆开看，大头是两次一次性任务留下的签名克隆和中文化补丁副本。
     </p>
-    <a class="link" href="notes/2026-10-31-hidden-cache-forensics.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.16s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 技术笔记 · 技能</time>
-    <h2>把一次排障做成技能：下次只报症状，不再重新研究</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-problem-to-skill.html">把一次排障做成技能：下次只报症状，不再重新研究</a></h2>
     <p>
       一次性修复的成本不在操作，而在重新判断。把触发条件、执行路径、
       验收和回滚写进技能，下一次就只剩执行。
     </p>
-    <a class="link" href="notes/2026-10-31-problem-to-skill.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.20s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 技术笔记 · 技能</time>
-    <h2>技能的三层：触发、执行、验收</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-skill-three-layers.html">技能的三层：触发、执行、验收</a></h2>
     <p>
       很多“技能”只是文档。真正能被下次直接调用的技能，
       至少有触发、执行、验收三层，外加一层版本维护。
     </p>
-    <a class="link" href="notes/2026-10-31-skill-three-layers.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.24s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 技术笔记 · 桌面应用</time>
-    <h2>设置里没有中文：Claude Desktop 4.29 的界面语言到底怎么开</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-claude-desktop-chinese-ui.html">设置里没有中文：Claude Desktop 4.29 的界面语言到底怎么开</a></h2>
     <p>
       官方包带了简体中文资源，语言白名单却没放中文。只改 locale 会被改回英文；
       真正生效的是重写资源包，并同步完整性哈希。
     </p>
-    <a class="link" href="notes/2026-10-31-claude-desktop-chinese-ui.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.28s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 维护日志 · 交接</time>
-    <h2>把一次修复打包给另一台电脑：交接包的三条底线</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-handoff-package.html">把一次修复打包给另一台电脑：交接包的三条底线</a></h2>
     <p>
       交接不是把文件发过去，而是让对方不用重新研究。
       固定版本、验收标准、失败出口，三样缺一不可。
     </p>
-    <a class="link" href="notes/2026-10-31-handoff-package.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.32s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 维护日志 · 站点</time>
-    <h2>趋势页换了一种活法：从 Star 增速榜到每天一篇观察</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-daily-observation.html">趋势页换了一种活法：从 Star 增速榜到每天一篇观察</a></h2>
     <p>
       数据页只有“是什么”，读者要的是“所以呢”。榜单降级成证据，
       页面改成每天一篇写成的话：一个判断、一张证据表、明天看什么。
     </p>
-    <a class="link" href="notes/2026-10-31-daily-observation.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
-<article class="note" data-reveal style="--d:.02s">
+<article class="note" data-reveal style="--d:0.36s">
     <time datetime="2026-10-31">2026 年 10 月 31 日 · 解法文 · 自动化</time>
-    <h2>每天 08:25，让 AI 写一篇观察并自己发布：三道闸门</h2>
+    <h2><a class="note-link" href="notes/2026-10-31-daily-pipeline.html">每天 08:25，让 AI 写一篇观察并自己发布：三道闸门</a></h2>
     <p>
       写稿的是模型，数字必须来自当天的快照。素材只给一天的事实、
       写完过数值校验、发布只允许动栏目文件；任何一道不过就保留上一版。
     </p>
-    <a class="link" href="notes/2026-10-31-daily-pipeline.html">读全文 <span aria-hidden="true">→</span></a>
+    <span class="note-more">读全文 <span aria-hidden="true">→</span></span>
   </article>
 
 <nav class="pager" aria-label="笔记分页">
@@ -176,6 +183,8 @@
   </span>
   <a class="pager-step" href="notes-3.html">下一页 <span aria-hidden="true">→</span></a>
 </nav>
+
+
 </main>
 
 <footer class="site-footer wrap">
